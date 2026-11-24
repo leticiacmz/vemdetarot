@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="0 0 600 700">
+  <defs>
+    <linearGradient id="c2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35145B"/>
+      <stop offset="100%" stop-color="#6D35B5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#c2Grad)"/>
+  <g transform="translate(170, 220)">
+    <rect x="0" y="0" width="260" height="400" rx="24" fill="#FFFFFF" stroke="#D7B875" stroke-width="3"/>
+    <rect x="20" y="30" width="220" height="340" rx="16" fill="#E9DDFB"/>
+    <circle cx="130" cy="160" r="32" fill="#D7B875" opacity="0.95"/>
+    <circle cx="130" cy="280" r="22" fill="#B99AEF" opacity="0.9"/>
+  </g>
+  <g transform="translate(210, 280) rotate(-10)">
+    <rect x="0" y="0" width="220" height="340" rx="24" fill="#FFFFFF" stroke="#D7B875" stroke-width="3" opacity="0.9"/>
+    <rect x="20" y="30" width="180" height="280" rx="16" fill="#FAF7FF" opacity="0.9"/>
+    <circle cx="110" cy="140" r="26" fill="#D7B875" opacity="0.9"/>
+  </g>
+  <g transform="translate(150, 340) rotate(12)">
+    <rect x="0" y="0" width="220" height="340" rx="24" fill="#FFFFFF" stroke="#D7B875" stroke-width="3" opacity="0.85"/>
+    <rect x="20" y="30" width="180" height="280" rx="16" fill="#E9DDFB" opacity="0.85"/>
+    <circle cx="110" cy="140" r="22" fill="#B99AEF" opacity="0.9"/>
+  </g>
+  <g fill="#FFFFFF" opacity="0.5">
+    <circle cx="80" cy="90" r="2"/> <circle cx="520" cy="100" r="2"/>
+    <circle cx="70" cy="560" r="2"/> <circle cx="540" cy="600" r="2"/>
+  </g>
+</svg>

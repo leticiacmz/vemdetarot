@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24113D"/>
+      <stop offset="50%" stop-color="#6D35B5"/>
+      <stop offset="100%" stop-color="#B99AEF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#8955D8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#24113D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#heroGrad)"/>
+  <circle cx="200" cy="200" r="180" fill="url(#glow)"/>
+  <circle cx="1000" cy="600" r="220" fill="url(#glow)"/>
+  <!-- Crescent moon -->
+  <path d="M900 280 a 70 70 0 1 0 140 0 a 70 70 0 1 1 -140 0" fill="#D7B875" opacity="0.9"/>
+  <!-- Stars -->
+  <g fill="#FFFFFF" opacity="0.8">
+    <circle cx="150" cy="120" r="2"/> <circle cx="260" cy="180" r="1.5"/>
+    <circle cx="850" cy="140" r="2"/> <circle cx="1050" cy="220" r="1.5"/>
+    <circle cx="400" cy="300" r="2"/> <circle cx="600" cy="340" r="1.5"/>
+    <circle cx="300" cy="500" r="2"/> <circle cx="1100" cy="500" r="2"/>
+    <circle cx="700" cy="150" r="1.5"/> <circle cx="150" cy="650" r="1.5"/>
+  </g>
+  <!-- Tarot cards fanned -->
+  <g transform="translate(560, 300)">
+    <rect x="0" y="0" width="260" height="420" rx="24" fill="#35145B" stroke="#D7B875" stroke-width="3"/>
+    <rect x="20" y="40" width="220" height="340" rx="16" fill="#24113D" opacity="0.85"/>
+    <circle cx="130" cy="140" r="30" fill="#D7B875" opacity="0.9"/>
+    <circle cx="130" cy="260" r="20" fill="#B99AEF" opacity="0.9"/>
+    <circle cx="130" cy="340" r="16" fill="#E9DDFB" opacity="0.9"/>
+  </g>
+  <g transform="translate(700, 340)">
+    <rect x="0" y="0" width="260" height="420" rx="24" fill="#35145B" stroke="#D7B875" stroke-width="3" transform="rotate(-8)"/>
+    <rect x="20" y="40" width="220" height="340" rx="16" fill="#24113D" opacity="0.85" transform="rotate(-8)"/>
+    <circle cx="130" cy="140" r="30" fill="#D7B875" opacity="0.9" transform="rotate(-8)"/>
+    <circle cx="130" cy="260" r="20" fill="#B99AEF" opacity="0.9" transform="rotate(-8)"/>
+  </g>
+  <g transform="translate(430, 380)">
+    <rect x="0" y="0" width="260" height="420" rx="24" fill="#35145B" stroke="#D7B875" stroke-width="3" transform="rotate(10)"/>
+    <rect x="20" y="40" width="220" height="340" rx="16" fill="#24113D" opacity="0.85" transform="rotate(10)"/>
+    <circle cx="130" cy="140" r="30" fill="#D7B875" opacity="0.9" transform="rotate(10)"/>
+    <circle cx="130" cy="260" r="20" fill="#B99AEF" opacity="0.9" transform="rotate(10)"/>
+  </g>
+</svg>

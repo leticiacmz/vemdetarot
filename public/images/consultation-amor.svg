@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="0 0 600 700">
+  <defs>
+    <linearGradient id="c3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D35B5"/>
+      <stop offset="100%" stop-color="#B99AEF"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#c3Grad)"/>
+  <rect x="170" y="220" width="260" height="400" rx="24" fill="#FFFFFF" stroke="#D7B875" stroke-width="3"/>
+  <rect x="190" y="260" width="220" height="320" rx="16" fill="#FAF7FF"/>
+  <circle cx="300" cy="400" r="36" fill="#D7B875" opacity="0.95"/>
+  <!-- heart -->
+  <path d="M300 400 c -12 -12 -32 0 -32 20 0 20 32 52 32 52 32 0 32 -32 32 -52 0 -20 -20 -32 -32 -32" fill="#E9DDFB"/>
+  <g fill="#D7B875" opacity="0.7">
+    <circle cx="140" cy="140" r="2"/> <circle cx="460" cy="170" r="2"/>
+    <circle cx="120" cy="540" r="2"/> <circle cx="500" cy="580" r="2"/>
+  </g>
+</svg>
