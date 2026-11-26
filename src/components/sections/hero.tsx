@@ -28,7 +28,7 @@ export const Hero = () => {
       <div className="relative z-10 w-full px-6 max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Text content */}
-          <div className="space-y-6 lg:space-y-8">
+          <div className="space-y-6 lg:space-y-8 max-w-lg lg:max-w-none">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {hero.kicker}
             </div>
@@ -38,11 +38,14 @@ export const Hero = () => {
             >
               {hero.headline}
             </h1>
-            <p className="text-lg md:text-xl text-slate-700 leading-relaxed max-w-lg">
+            <p className="text-lg md:text-xl text-slate-700 leading-relaxed">
               {hero.subheadline}
             </p>
+            <p className="text-lg md:text-xl text-slate-700 leading-relaxed mt-4">
+              {hero.subheadlineSecond}
+            </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 pt-4">
+            <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 pt-6">
               <Button
                 asChild
                 variant="gold"
@@ -58,7 +61,7 @@ export const Hero = () => {
               </Button>
             </div>
 
-            <div className="flex items-center gap-3 mt-8 text-sm text-slate-500">
+            <div className="flex items-center gap-3 mt-10 text-sm text-slate-500">
               <span className="flex items-center gap-1">
                 <span className="w-2 h-2 rounded-full bg-purple-main animate-pulse" aria-hidden="true" />
                 Consultas online
@@ -68,18 +71,37 @@ export const Hero = () => {
             </div>
           </div>
 
-          {/* Visual content */}
+          {/* Visual content — brand imagery */}
           <div className="relative h-[520px] lg:h-[640px] flex items-center justify-center">
+            {/* Main brand image: A Estrela card */}
             <Image
-              src="/images/hero-tarot.svg"
+              src="/images/brand/carta-estrela.png"
               alt={hero.imageAlt}
-              className="relative z-10 max-w-full max-h-full shadow-mystic rounded-2xl border border-white/40"
+              className="relative z-10 max-w-full max-h-full shadow-mystic drop-shadow-[0_0_40px_rgba(137,85,216,0.35)]"
               priority
-              width={900}
-              height={600}
+              width={500}
+              height={700}
               style={{ objectFit: "contain" }}
             />
-            {/* Decorative cards */}
+            {/* Decorative sun element */}
+            <Image
+              src="/images/brand/sol.png"
+              alt="Elemento solar da identidade visual"
+              className="absolute -top-8 -right-8 w-32 h-32 opacity-60 animate-pulse pointer-events-none"
+              width={256}
+              height={256}
+              style={{ objectFit: "contain" }}
+            />
+            {/* Decorative stars/symbols element */}
+            <Image
+              src="/images/brand/estrelas-simbolos.png"
+              alt="Estrelas e símbolos da identidade visual"
+              className="absolute -bottom-12 -left-12 w-12 h-96 opacity-50 pointer-events-none"
+              width={70}
+              height={470}
+              style={{ objectFit: "contain" }}
+            />
+            {/* Decorative glow cards */}
             <div className="absolute -top-10 -left-10 w-32 h-32 bg-gold-soft/20 rounded-full blur-xl pointer-events-none" />
             <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-violet/20 rounded-full blur-xl pointer-events-none" />
           </div>

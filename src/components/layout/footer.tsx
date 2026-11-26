@@ -24,8 +24,7 @@ export const Footer = () => {
               </span>
             </div>
             <p className="text-lavender text-sm leading-relaxed max-w-xs">
-              Consultas de tarô online, acolhedoras e profissionais. Conteúdo
-              demonstrativo — substitua pelos dados reais da profissional.
+              Consultas de tarô online, acolhedoras e profissionais.
             </p>
             <div className="flex gap-4 mt-2">
               <a
@@ -95,9 +94,6 @@ export const Footer = () => {
 
         <div className="mt-12 pt-8 border-t border-purple-dark/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-lilac-light/60">
           <p>{footerCopy.copyright}</p>
-          <p>
-            Conteúdo e valores demonstrativos. Não são dados reais.
-          </p>
         </div>
       </div>
     </footer>

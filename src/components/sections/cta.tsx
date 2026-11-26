@@ -1,11 +1,13 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { cta } from "@/data/content";
+import { contact } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 
 const whatsappHref = whatsappLink(
-  "5511999999999",
+  contact.whatsapp,
   "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta pelo WhatsApp.",
 );
 
@@ -18,6 +20,9 @@ export const CTA = () => {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-violet/30 blur-[140px] pointer-events-none" />
         <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[700px] h-[700px] rounded-full bg-gold-soft/20 blur-[120px] pointer-events-none" />
       </div>
+
+      {/* Decorative brand elements */}
+      <ImageBrandElements />
 
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         <div className="text-center">
@@ -56,3 +61,26 @@ export const CTA = () => {
     </section>
   );
 };
+
+function ImageBrandElements() {
+  return (
+    <>
+      <Image
+        src="/images/brand/mao-com-duas-cartas.png"
+        alt="Elemento decorativo mão com cartas"
+        className="absolute -top-20 -left-20 w-64 h-80 opacity-30 pointer-events-none"
+        width={500}
+        height={700}
+        style={{ objectFit: "contain" }}
+      />
+      <Image
+        src="/images/brand/carta-diabo.png"
+        alt="Elemento decorativo carta O Diabo"
+        className="absolute -bottom-20 -right-20 w-48 h-64 opacity-30 pointer-events-none"
+        width={500}
+        height={700}
+        style={{ objectFit: "contain" }}
+      />
+    </>
+  );
+}

@@ -19,31 +19,47 @@ export const About = () => {
           <div className="relative order-2 lg:order-1 mb-10 lg:mb-0">
             <div className="absolute -inset-4 bg-gradient-to-br from-purple-main to-violet rounded-2xl blur opacity-30" />
             <Image
-              src="/images/about-tarot.svg"
+              src="/images/brand/rosana-tarologa.jpg"
               alt={about.imageAlt}
-              className="relative z-10 w-full rounded-2xl border border-lilac-light/60 shadow-mystic"
+              className="relative z-10 w-full rounded-2xl border border-lilac-light/60 shadow-mystic object-cover"
               priority
-              width={700}
-              height={700}
-              style={{ objectFit: "cover" }}
+              width={800}
+              height={800}
+              style={{ objectFit: "cover", objectPosition: "center" }}
+            />
+            {/* Decorative subtle elements */}
+            <Image
+              src="/images/brand/ramo-direito.png"
+              alt="Elemento decorativo ramo"
+              className="absolute -top-8 -right-8 w-24 h-20 opacity-60 pointer-events-none"
+              width={108}
+              height={137}
+              style={{ objectFit: "contain" }}
+            />
+            <Image
+              src="/images/brand/ramo-esquerdo.png"
+              alt="Elemento decorativo ramo"
+              className="absolute -bottom-8 -left-8 w-24 h-20 opacity-60 pointer-events-none"
+              width={107}
+              height={137}
+              style={{ objectFit: "contain" }}
             />
           </div>
 
           {/* Text */}
-          <div className="order-1 lg:order-2 space-y-6 lg:space-y-8">
+          <div className="order-1 lg:order-2 space-y-6 lg:space-y-8 max-w-lg lg:max-w-none">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {about.kicker}
             </div>
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-purple-deep leading-tight">
               {about.heading}
             </h2>
-            <p className="text-slate-700 text-lg leading-relaxed">
-              {about.intro}
-            </p>
-            <p className="text-slate-700 text-lg leading-relaxed">
-              {about.body}
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
+            {about.body.map((paragraph, i) => (
+              <p key={i} className="text-slate-700 text-lg leading-relaxed">
+                {paragraph}
+              </p>
+            ))}
+            <div className="flex flex-col sm:flex-row gap-4 pt-6">
               <Button
                 asChild
                 variant="gold"

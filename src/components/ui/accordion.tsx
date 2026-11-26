@@ -7,6 +7,7 @@ export interface AccordionProps {
     id: string;
     title: string;
     content: string;
+    contentHtml?: boolean;
   }>;
 }
 
@@ -47,7 +48,7 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
                   expanded ? "rotate-180" : ""
                 } text-purple-main`}
               >
-                            +
+                +
               </span>
             </button>
             <div
@@ -57,7 +58,12 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
               hidden={!expanded}
               className="border-t border-lilac-light/50 px-6 pb-4 pt-2"
             >
-              <p className="text-slate-700 leading-relaxed">{item.content}</p>
+              <p
+                className="text-slate-700 leading-relaxed"
+                dangerouslySetInnerHTML={{
+                  __html: item.contentHtml ? item.content : item.content.replace(/\n/g, "<br />"),
+                }}
+              />
             </div>
           </div>
         );

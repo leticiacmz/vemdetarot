@@ -21,6 +21,7 @@ export const FAQ = () => {
             id: `faq-${index}`,
             title: item.q,
             content: item.a,
+            contentHtml: index === 2,
           }))}
         />
       </div>

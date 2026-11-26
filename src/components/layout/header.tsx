@@ -4,7 +4,7 @@ import { useEffect, useState, useCallback } from "react";
 import { Menu, X, Moon, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { navLinks } from "@/data/content";
-import { socialLinks } from "@/data/config";
+import { contact, socialLinks } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 
 export const Header = () => {
@@ -24,7 +24,7 @@ export const Header = () => {
   const closeMenu = useCallback(() => setIsOpen(false), []);
 
   const whatsappHref = whatsappLink(
-    "5511999999999",
+    contact.whatsapp,
     "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
   );
 
@@ -139,7 +139,10 @@ export const Header = () => {
                 Agendar consulta
               </Button>
               <a
-                href={whatsappHref}
+                href={whatsappLink(
+                  contact.whatsapp,
+                  "Olá! Gostaria de falar pelo WhatsApp sobre as consultas de tarô.",
+                )}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block py-4 text-lg font-medium text-purple-main hover:text-purple-dark transition-colors focus-visible:underline"
