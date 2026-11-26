@@ -38,7 +38,7 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
             >
               <h3
                 id={`faq-title-${item.id}`}
-                className="font-display text-display-base font-semibold text-purple-deep leading-snug tracking-tighter"
+                className="font-title text-title-base font-bold text-purple-deep leading-snug tracking-tighter"
               >
                 {item.title}
               </h3>

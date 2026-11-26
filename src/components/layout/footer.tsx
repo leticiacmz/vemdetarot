@@ -25,7 +25,7 @@ export const Footer = () => {
                 height={680}
                 style={{ objectFit: "contain" }}
               />
-              <span className="font-display text-xl font-bold tracking-tight">
+              <span className="font-title text-xl font-bold tracking-tight">
                 Vem de Tarot
               </span>
             </div>
@@ -64,7 +64,7 @@ export const Footer = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-display text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-body text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>

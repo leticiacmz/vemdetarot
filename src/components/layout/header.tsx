@@ -35,7 +35,7 @@ export const Header = () => {
           {/* Logo */}
           <a
             href="#inicio"
-            className="flex items-center gap-2 text-purple-deep font-display font-bold tracking-tight focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex items-center gap-2 text-purple-deep font-title font-bold tracking-tight focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             <Image
               src="/images/brand/mao-com-duas-cartas.png"
@@ -54,7 +54,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-display text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-body text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -63,7 +63,7 @@ export const Header = () => {
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-display text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="font-body text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <svg
                 className="w-4 h-4"
@@ -90,7 +90,7 @@ export const Header = () => {
             rel="noopener noreferrer"
             className="flex flex-col items-start gap-1 text-right"
           >
-            <span className="font-display text-display-sm font-normal text-purple-deep tracking-tighter leading-none">
+            <span className="font-title text-title-sm font-normal text-purple-deep tracking-tighter leading-none">
               Agende sua consulta
             </span>
             <span className="text-xs font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">
@@ -129,7 +129,7 @@ export const Header = () => {
           <div className="max-w-xl mx-auto pt-32 px-6 text-center">
             <a
               href="#inicio"
-              className="block py-4 text-2xl font-display font-bold text-purple-deep hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="block py-4 text-2xl font-title font-bold text-purple-deep hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               onClick={closeMenu}
             >
               Início
@@ -138,7 +138,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-display block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-body block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}
@@ -154,7 +154,7 @@ export const Header = () => {
                 rel="noopener noreferrer"
                 className="flex flex-col items-start gap-1 text-right w-full"
               >
-                <span className="font-display text-display-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
+                <span className="font-title text-title-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
                   Agende sua consulta
                 </span>
                 <span className="text-sm font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">

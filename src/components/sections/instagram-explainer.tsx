@@ -33,17 +33,17 @@ export const InstagramExplainer = () => {
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft mb-4 block">
               Conteúdo complementar
             </span>
-            <h2 className="font-display text-display-xl sm:text-display-2xl font-semibold text-purple-deep leading-tight tracking-tighter mb-6">
+            <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-6">
               {instagramExplainer.title}
             </h2>
-            <p className="text-slate-700 text-lg leading-relaxed mb-8 max-w-xl mx-auto">
+            <p className="text-body-base text-slate-700 leading-relaxed mb-8 max-w-xl mx-auto">
               {instagramExplainer.description}
             </p>
             <Link
               href={instagramExplainer.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-body font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               {instagramExplainer.cta}
               <ExternalLink className="w-4 h-4" />

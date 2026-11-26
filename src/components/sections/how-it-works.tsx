@@ -33,7 +33,7 @@ export const HowItWorks = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft">
             {howItWorks.kicker}
           </span>
-          <h2 className="font-display text-display-2xl sm:text-display-3xl font-semibold text-purple-deep leading-tight mt-4 tracking-tighter">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-4 tracking-tighter">
             {howItWorks.heading}
           </h2>
         </div>
@@ -58,13 +58,13 @@ export const HowItWorks = () => {
                 height={i === 0 ? 793 : i === 1 ? 655 : 693}
                 style={{ objectFit: "contain" }}
               />
-              <div className="w-10 h-10 rounded-full bg-purple-main flex items-center justify-center text-white font-serif text-lg font-bold mb-4 shadow-mystic relative z-10">
+              <div className="w-10 h-10 rounded-full bg-purple-main flex items-center justify-center text-white font-title text-lg font-bold mb-4 shadow-mystic relative z-10">
                 {step.number}
               </div>
-              <h3 className="font-display text-display-lg font-semibold text-purple-deep leading-tight tracking-tighter mb-3">
+              <h3 className="font-title text-title-lg font-bold text-purple-deep leading-tight tracking-tighter mb-3">
                 {step.title}
               </h3>
-              <p className="text-slate-700 text-sm leading-relaxed">
+              <p className="text-body-sm text-slate-700 leading-relaxed">
                 {step.description}
               </p>
             </article>

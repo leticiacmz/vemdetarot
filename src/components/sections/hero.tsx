@@ -33,14 +33,14 @@ export const Hero = () => {
             </div>
             <h1
               id="hero-heading"
-              className="font-display text-display-3xl md:text-display-4xl font-semibold text-purple-deep leading-tight tracking-tighter"
+              className="font-title text-title-3xl md:text-title-4xl font-bold text-purple-deep leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>
-            <p className="text-lg md:text-xl text-slate-700 leading-relaxed max-w-lg">
+            <p className="text-body-base text-slate-700 leading-relaxed max-w-lg">
               {hero.subheadline}
             </p>
-            <p className="text-lg md:text-xl text-slate-700 leading-relaxed mt-4 max-w-lg">
+            <p className="text-body-base text-slate-700 leading-relaxed mt-4 max-w-lg">
               {hero.subheadlineSecond}
             </p>
 
@@ -81,7 +81,7 @@ export const Hero = () => {
             <Image
               src="/images/brand/carta-torre.png"
               alt="Carta de tarot A Torre — elemento secundário"
-              className="relative z-20 max-w-full max-h-full opacity-90"
+              className="relative z-20 max-w-full max-h-full opacity-80 mask-[linear-gradient(to_bottom,black,transparent_70%)]"
               width={334}
               height={532}
               style={{
@@ -95,7 +95,7 @@ export const Hero = () => {
             <Image
               src="/images/brand/carta-estrela.png"
               alt={hero.imageAlt}
-              className="relative z-30 max-w-full max-h-full opacity-100 drop-shadow-[0_12px_24px_rgba(36,17,61,0.25)]"
+              className="relative z-30 max-w-full max-h-full opacity-100 drop-shadow-[0_20px_40px_rgba(36,17,61,0.25)] mask-[linear-gradient(to_bottom,black,transparent_75%)]"
               priority
               width={417}
               height={662}

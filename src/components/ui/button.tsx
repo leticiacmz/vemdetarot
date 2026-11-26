@@ -27,7 +27,7 @@ export const Button: React.FC<ButtonProps> = ({
   const isAnchor = Boolean(href || asChild);
 
   const base = cn(
-    "inline-flex items-center justify-center font-sans disabled:pointer-events-none disabled:opacity-50",
+    "inline-flex items-center justify-center font-body disabled:pointer-events-none disabled:opacity-50",
     className,
   );
 

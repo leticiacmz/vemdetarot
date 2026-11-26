@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ScrollToTop } from "@/components/ui/scroll-to-top";
-import { aethrim } from "@/app/fonts";
+import { abrilFatface, openSans } from "@/app/fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -43,7 +43,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR" className="h-full antialiased">
-      <body className={`${aethrim.className} min-h-full flex flex-col text-slate-900`}>
+      <body className={`${openSans.variable} ${abrilFatface.variable} min-h-full flex flex-col text-slate-900`}>
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

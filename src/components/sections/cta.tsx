@@ -29,10 +29,10 @@ export const CTA = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft/20 text-gold-soft text-xs font-medium border border-gold-soft/30 backdrop-blur-sm">
             {cta.kicker}
           </span>
-          <h2 className="font-display text-display-3xl md:text-display-4xl font-semibold text-white leading-tight tracking-tighter mt-4">
+          <h2 className="font-title text-title-3xl md:text-title-4xl font-bold text-white leading-tight tracking-tighter mt-4">
             {cta.heading}
           </h2>
-          <p className="text-lilac-light text-lg md:text-xl mt-6 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-body-base text-lilac-light leading-relaxed mt-6 max-w-2xl mx-auto">
             {cta.subheading}
           </p>
         </div>
@@ -52,7 +52,7 @@ export const CTA = () => {
           </Button>
           <Link
             href="#consultas"
-            className="flex items-center justify-center gap-2 px-8 py-4 text-sm font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex items-center justify-center gap-2 px-8 py-4 text-sm font-body font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             Ver consultas <span aria-hidden="true">→</span>
           </Link>

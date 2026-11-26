@@ -8,10 +8,10 @@ export const Testimonials = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
             {testimonials.kicker}
           </span>
-          <h2 className="font-display text-display-2xl sm:text-display-3xl font-semibold text-purple-deep leading-tight tracking-tighter mt-4">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight tracking-tighter mt-4">
             {testimonials.heading}
           </h2>
-          <p className="text-slate-600 text-lg leading-relaxed mt-4">
+          <p className="text-body-base text-slate-600 leading-relaxed mt-4">
             {testimonials.note}
           </p>
         </div>
