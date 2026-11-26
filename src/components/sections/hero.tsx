@@ -105,6 +105,15 @@ export const Hero = () => {
                 transformOrigin: "center",
               }}
             />
+            {/* Decorative sun element */}
+            <Image
+              src="/images/brand/sol.png"
+              alt="Elemento solar"
+              className="absolute -top-4 -right-4 w-32 h-32 opacity-50 pointer-events-none"
+              width={256}
+              height={256}
+              style={{ objectFit: "contain" }}
+            />
           </div>
         </div>
 

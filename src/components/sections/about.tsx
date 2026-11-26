@@ -33,7 +33,7 @@ export const About = () => {
               <Image
                 src="/images/brand/ramo-direito.png"
                 alt="Elemento decorativo ramo"
-                className="absolute -top-4 -right-4 w-16 h-13 opacity-40 pointer-events-none"
+                className="absolute -top-4 -right-4 w-20 h-16 opacity-50 pointer-events-none"
                 width={108}
                 height={137}
                 style={{ objectFit: "contain" }}
@@ -41,30 +41,38 @@ export const About = () => {
               <Image
                 src="/images/brand/ramo-esquerdo.png"
                 alt="Elemento decorativo ramo"
-                className="absolute -bottom-4 -left-4 w-16 h-13 opacity-40 pointer-events-none"
+                className="absolute -bottom-4 -left-4 w-20 h-16 opacity-50 pointer-events-none"
                 width={107}
                 height={137}
+                style={{ objectFit: "contain" }}
+              />
+              <Image
+                src="/images/brand/estrelas-simbolos.png"
+                alt="Estrelas e símbolos"
+                className="absolute -top-1/4 left-1/4 w-20 h-[200px] opacity-30 pointer-events-none"
+                width={70}
+                height={470}
                 style={{ objectFit: "contain" }}
               />
             </div>
           </div>
 
           {/* Text column — ~60% width */}
-          <div className="order-1 lg:order-2 space-y-6 max-w-xl">
+          <div className="order-1 lg:order-2 space-y-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {about.kicker}
             </div>
             <h2 className="font-display text-display-3xl md:text-display-4xl font-semibold text-purple-deep leading-tight tracking-tighter">
               {about.heading}
             </h2>
-            <div className="space-y-5">
+            <div className="space-y-6">
               {about.body.map((paragraph, i) => (
-                <p key={i} className="text-slate-700 text-base sm:text-lg leading-relaxed">
+                <p key={i} className="text-body-lg text-slate-700 leading-relaxed">
                   {paragraph}
                 </p>
               ))}
             </div>
-            <div className="flex flex-col sm:flex-row gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button
                 asChild
                 variant="gold"

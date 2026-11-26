@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState, useCallback } from "react";
 import { Menu, X } from "lucide-react";
 import { navLinks } from "@/data/content";
@@ -36,9 +37,14 @@ export const Header = () => {
             href="#inicio"
             className="flex items-center gap-2 text-purple-deep font-display font-bold tracking-tight focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
           >
-            <span className="w-8 h-8 rounded-full bg-purple-main flex items-center justify-center text-white text-xs font-bold shadow-mystic">
-              VT
-            </span>
+            <Image
+              src="/images/brand/mao-com-duas-cartas.png"
+              alt="Logo Vem de Tarot"
+              className="w-10 h-10 object-contain"
+              width={544}
+              height={680}
+              style={{ objectFit: "contain" }}
+            />
             <span>Vem de Tarot</span>
           </a>
 
@@ -48,7 +54,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-sans text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-display text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -57,7 +63,7 @@ export const Header = () => {
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-sans text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="font-display text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <svg
                 className="w-4 h-4"
@@ -132,7 +138,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-sans block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-display block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}

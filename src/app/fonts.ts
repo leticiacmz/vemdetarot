@@ -7,11 +7,3 @@ export const aethrim = localFont({
   style: "normal",
   weight: "400",
 });
-
-export const realMagic = localFont({
-  src: "../../public/fonts/Real Magic.otf",
-  display: "swap",
-  variable: "--font-real-magic",
-  style: "normal",
-  weight: "400",
-});

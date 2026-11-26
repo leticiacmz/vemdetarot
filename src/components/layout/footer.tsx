@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Phone, Mail } from "lucide-react";
 import { navLinks } from "@/data/content";
 import { contact, socialLinks } from "@/data/config";
@@ -16,9 +17,14 @@ export const Footer = () => {
           {/* Brand */}
           <div className="md:col-span-4 space-y-4">
             <div className="flex items-center gap-2">
-              <span className="w-8 h-8 rounded-full bg-gold-soft flex items-center justify-center text-purple-deep text-xs font-bold shadow-soft">
-                VT
-              </span>
+              <Image
+                src="/images/brand/mao-com-duas-cartas.png"
+                alt="Logo Vem de Tarot"
+                className="w-10 h-10 object-contain"
+                width={544}
+                height={680}
+                style={{ objectFit: "contain" }}
+              />
               <span className="font-display text-xl font-bold tracking-tight">
                 Vem de Tarot
               </span>
@@ -58,7 +64,7 @@ export const Footer = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-display text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>

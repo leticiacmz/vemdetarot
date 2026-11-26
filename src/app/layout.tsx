@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { ScrollToTop } from "@/components/ui/scroll-to-top";
-import { aethrim, realMagic } from "@/app/fonts";
+import { aethrim } from "@/app/fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -16,8 +16,14 @@ export const metadata: Metadata = {
   icons: [
     {
       rel: "icon",
-      type: "image/svg+xml",
-      url: "/favicon.svg",
+      type: "image/x-icon",
+      url: "/favicon.ico",
+    },
+    {
+      rel: "icon",
+      type: "image/png",
+      url: "/favicon.png",
+      sizes: "32x32",
     },
   ],
   openGraph: {
@@ -37,7 +43,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR" className="h-full antialiased">
-      <body className={`${realMagic.className} ${aethrim.className} min-h-full flex flex-col text-slate-900`}>
+      <body className={`${aethrim.className} min-h-full flex flex-col text-slate-900`}>
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
