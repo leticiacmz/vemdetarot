@@ -71,38 +71,40 @@ export const Hero = () => {
           </div>
 
           {/* Visual content — brand imagery */}
-          <div className="relative h-[480px] sm:h-[560px] lg:h-[620px] flex items-center justify-center">
-            {/* Main brand image: A Estrela card */}
+          <div className="relative h-[520px] sm:h-[620px] lg:h-[720px] flex items-center justify-center overflow-hidden">
+            {/* Efeito névoa roxa atrás das cartas */}
+            <div className="absolute inset-0 -z-1 bg-gradient-to-b from-purple-main/40 via-violet/20 to-transparent" />
+            <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full bg-violet/25 blur-[128px] pointer-events-none" />
+            <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full bg-purple-main/20 blur-[112px] pointer-events-none" />
+
+            {/* Carta secundária: A Torre — atrás, menor, rotação */}
+            <Image
+              src="/images/brand/carta-torre.png"
+              alt="Carta de tarot A Torre — elemento secundário"
+              className="relative z-20 max-w-full max-h-full opacity-90"
+              width={334}
+              height={532}
+              style={{
+                objectFit: "contain",
+                transform: "rotate(-6deg)",
+                transformOrigin: "center",
+              }}
+            />
+
+            {/* Carta principal: A Estrela — à frente, maior destaque */}
             <Image
               src="/images/brand/carta-estrela.png"
               alt={hero.imageAlt}
-              className="relative z-10 max-w-full max-h-full opacity-95"
+              className="relative z-30 max-w-full max-h-full opacity-100 drop-shadow-[0_12px_24px_rgba(36,17,61,0.25)]"
               priority
               width={417}
               height={662}
-              style={{ objectFit: "contain" }}
+              style={{
+                objectFit: "contain",
+                transform: "rotate(2deg)",
+                transformOrigin: "center",
+              }}
             />
-            {/* Decorative sun element */}
-            <Image
-              src="/images/brand/sol.png"
-              alt="Elemento solar da identidade visual"
-              className="absolute -top-6 -right-6 w-24 h-24 opacity-60 animate-pulse pointer-events-none"
-              width={256}
-              height={256}
-              style={{ objectFit: "contain" }}
-            />
-            {/* Decorative stars/symbols element */}
-            <Image
-              src="/images/brand/estrelas-simbolos.png"
-              alt="Estrelas e símbolos da identidade visual"
-              className="absolute -bottom-10 -left-10 w-10 h-80 opacity-50 pointer-events-none"
-              width={70}
-              height={470}
-              style={{ objectFit: "contain" }}
-            />
-            {/* Decorative glow cards */}
-            <div className="absolute -top-8 -left-8 w-24 h-24 bg-gold-soft/20 rounded-full blur-xl pointer-events-none" />
-            <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-violet/20 rounded-full blur-xl pointer-events-none" />
           </div>
         </div>
 

@@ -34,33 +34,34 @@ export const Consultations = () => {
                 key={modality.id}
                 className="relative flex flex-col sm:flex-row rounded-xl bg-white border border-lilac-light/60 shadow-card overflow-hidden transition-all duration-300 hover:shadow-mystic"
               >
-                {/* Card image area — left side on desktop */}
-                <div className="sm:w-[30%] flex-shrink-0 relative overflow-hidden bg-lilac-light/40">
-                  <Image
-                    src={modality.image}
-                    alt={modality.alt}
-                    className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 p-3 sm:p-4"
-                    loading="lazy"
-                    width={
-                      modality.image.includes("carta-estrela")
-                        ? 417
-                        : modality.image.includes("carta-forca")
-                          ? 452
-                          : 434
-                    }
-                    height={
-                      modality.image.includes("carta-estrela")
-                        ? 662
-                        : modality.image.includes("carta-forca")
-                          ? 706
-                          : 689
-                    }
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-purple-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                {/* Card image area — left side on desktop, floating image */}
+                <div className="sm:w-[30%] flex-shrink-0 relative overflow-hidden bg-transparent">
+                  <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-6">
+                    <Image
+                      src={modality.image}
+                      alt={modality.alt}
+                      className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 drop-shadow-[0_8px_16px_rgba(36,17,61,0.15)]"
+                      loading="lazy"
+                      width={
+                        modality.image.includes("carta-estrela")
+                          ? 417
+                          : modality.image.includes("carta-forca")
+                            ? 452
+                            : 434
+                      }
+                      height={
+                        modality.image.includes("carta-estrela")
+                          ? 662
+                          : modality.image.includes("carta-forca")
+                            ? 706
+                            : 689
+                      }
+                    />
+                  </div>
                 </div>
 
-                {/* Card content area — right side on desktop */}
-                <div className="p-5 sm:p-6 flex flex-col flex-1">
+                {/* Card content area — right side on desktop, right-aligned content */}
+                <div className="p-5 sm:p-6 flex flex-col flex-1 text-right sm:text-left">
                   <div className="flex items-start justify-between gap-2 mb-3">
                     <div className="flex flex-col">
                       <span className="text-xs font-medium text-purple-main bg-lilac-light/50 px-2.5 py-1 rounded-full border border-lavender/50">
@@ -71,7 +72,7 @@ export const Consultations = () => {
                       </h3>
                     </div>
                   </div>
-                  <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4 flex-1">
+                  <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
                     {modality.description}
                   </p>
 

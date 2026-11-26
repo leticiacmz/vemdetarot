@@ -34,7 +34,7 @@ export const Header = () => {
           {/* Logo */}
           <a
             href="#inicio"
-            className="flex items-center gap-2 text-purple-deep font-serif text-xl font-bold tracking-tight focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex items-center gap-2 text-purple-deep font-display font-bold tracking-tight focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             <span className="w-8 h-8 rounded-full bg-purple-main flex items-center justify-center text-white text-xs font-bold shadow-mystic">
               VT
@@ -48,7 +48,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-sans text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -57,7 +57,7 @@ export const Header = () => {
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="font-sans text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <svg
                 className="w-4 h-4"
@@ -123,7 +123,7 @@ export const Header = () => {
           <div className="max-w-xl mx-auto pt-32 px-6 text-center">
             <a
               href="#inicio"
-              className="block py-4 text-2xl font-serif font-bold text-purple-deep hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="block py-4 text-2xl font-display font-bold text-purple-deep hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               onClick={closeMenu}
             >
               Início
@@ -132,7 +132,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-sans block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}

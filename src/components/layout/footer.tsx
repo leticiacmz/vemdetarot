@@ -19,7 +19,7 @@ export const Footer = () => {
               <span className="w-8 h-8 rounded-full bg-gold-soft flex items-center justify-center text-purple-deep text-xs font-bold shadow-soft">
                 VT
               </span>
-              <span className="font-serif text-xl font-bold tracking-tight">
+              <span className="font-display text-xl font-bold tracking-tight">
                 Vem de Tarot
               </span>
             </div>

@@ -1,4 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+/* ==========================================================================
+   Vem de Tarot — Design System
+   Core palette: purple, violet, lavender, lilac, soft gold.
+   ========================================================================== */
 
 @import "tailwindcss";
 
@@ -18,10 +21,11 @@
   --color-gold-soft: #D7B875;
   --color-bg-light: #FAF7FF;
 
-  /* Typography */
-  --font-serif: var(--font-cormorant-garamond);
-  --font-sans: var(--font-dm-sans);
-  --font-display: var(--font-cormorant-garamond);
+  /* Typography — Local fonts */
+  --font-aethrim: var(--font-aethrim);
+  --font-real-magic: var(--font-real-magic);
+  --font-display: var(--font-aethrim);
+  --font-sans: var(--font-real-magic);
 
   /* Radii */
   --radius-xl: 1rem;
@@ -97,8 +101,8 @@ body {
 
 /* ==========================================================================
    Utilitários tipográficos
-   Cormorant Garamond para títulos (sofisticado, místico)
-   DM Sans para textos (legível, confortável)
+   Aethrim para títulos (sofisticado, místico)
+   Real Magic para textos (legível, confortável)
    ========================================================================== */
 .font-display {
   font-family: var(--font-display);

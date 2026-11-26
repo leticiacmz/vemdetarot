@@ -15,7 +15,7 @@ export const About = () => {
   return (
     <section id="sobre" className="py-16 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="lg:grid lg:grid-cols-12 lg:gap-10 items-center">
+        <div className="lg:grid lg:grid-cols-12 lg:gap-12 items-center">
           {/* Image column — ~40% width */}
           <div className="order-2 lg:order-1 mb-10 lg:mb-0 flex justify-center">
             <div className="relative max-w-[520px] w-full aspect-[3/4]">
@@ -50,7 +50,7 @@ export const About = () => {
           </div>
 
           {/* Text column — ~60% width */}
-          <div className="order-1 lg:order-2 space-y-6 max-w-none">
+          <div className="order-1 lg:order-2 space-y-6 max-w-xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {about.kicker}
             </div>
@@ -59,7 +59,7 @@ export const About = () => {
             </h2>
             <div className="space-y-5">
               {about.body.map((paragraph, i) => (
-                <p key={i} className="text-slate-700 text-base sm:text-lg leading-relaxed max-w-xl">
+                <p key={i} className="text-slate-700 text-base sm:text-lg leading-relaxed">
                   {paragraph}
                 </p>
               ))}
