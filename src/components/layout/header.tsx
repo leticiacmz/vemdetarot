@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, useCallback } from "react";
-import { Menu, X, Moon } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { navLinks } from "@/data/content";
 import { contact, socialLinks } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
@@ -60,7 +60,17 @@ export const Header = () => {
               rel="noopener noreferrer"
               className="text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
-              <Moon className="w-4 h-4" aria-hidden="true" />
+              <svg
+                className="w-4 h-4"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                viewBox="0 0 24 24"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01" />
+              </svg>
               <span>Instagram</span>
             </a>
           </div>
@@ -75,7 +85,7 @@ export const Header = () => {
             rel="noopener noreferrer"
             className="flex flex-col items-start gap-1 text-right"
           >
-            <span className="font-celestial text-celestial-sm font-normal text-purple-deep tracking-tighter leading-none">
+            <span className="font-display text-display-sm font-normal text-purple-deep tracking-tighter leading-none">
               Agende sua consulta
             </span>
             <span className="text-xs font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">
@@ -139,7 +149,7 @@ export const Header = () => {
                 rel="noopener noreferrer"
                 className="flex flex-col items-start gap-1 text-right w-full"
               >
-                <span className="font-celestial text-celestial-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
+                <span className="font-display text-display-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
                   Agende sua consulta
                 </span>
                 <span className="text-sm font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">

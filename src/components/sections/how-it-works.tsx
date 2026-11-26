@@ -33,7 +33,7 @@ export const HowItWorks = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft">
             {howItWorks.kicker}
           </span>
-          <h2 className="font-celestial text-celestial-2xl sm:text-celestial-3xl font-normal text-purple-deep leading-tight mt-4 tracking-tighter">
+          <h2 className="font-display text-display-2xl sm:text-display-3xl font-semibold text-purple-deep leading-tight mt-4 tracking-tighter">
             {howItWorks.heading}
           </h2>
         </div>
@@ -53,15 +53,15 @@ export const HowItWorks = () => {
                     : "/images/brand/carta-justica.png"
                 }
                 alt={`Elemento decorativo passo ${step.number}`}
-                className="absolute -top-12 -right-12 w-32 h-40 opacity-15 pointer-events-none"
-                width={500}
-                height={700}
+                className="absolute -top-10 -right-10 w-28 h-36 opacity-15 pointer-events-none"
+                width={350}
+                height={490}
                 style={{ objectFit: "contain" }}
               />
-              <div className="w-10 h-10 rounded-full bg-purple-main flex items-center justify-center text-white font-serif text-lg font-bold mb-5 shadow-mystic relative z-10">
+              <div className="w-10 h-10 rounded-full bg-purple-main flex items-center justify-center text-white font-serif text-lg font-bold mb-4 shadow-mystic relative z-10">
                 {step.number}
               </div>
-              <h3 className="font-celestial text-celestial-lg font-normal text-purple-deep leading-tight tracking-tighter mb-3">
+              <h3 className="font-display text-display-lg font-semibold text-purple-deep leading-tight tracking-tighter mb-3">
                 {step.title}
               </h3>
               <p className="text-slate-700 text-sm leading-relaxed">

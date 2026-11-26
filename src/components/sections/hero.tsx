@@ -34,7 +34,7 @@ export const Hero = () => {
             </div>
             <h1
               id="hero-heading"
-              className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight tracking-tighter"
+              className="font-display text-display-3xl md:text-display-4xl font-semibold text-purple-deep leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>
@@ -77,7 +77,7 @@ export const Hero = () => {
             <Image
               src="/images/brand/carta-estrela.png"
               alt={hero.imageAlt}
-              className="relative z-10 max-w-full max-h-full shadow-mystic drop-shadow-[0_0_40px_rgba(137,85,216,0.35)]"
+              className="relative z-10 max-w-full max-h-full opacity-95"
               priority
               width={500}
               height={700}

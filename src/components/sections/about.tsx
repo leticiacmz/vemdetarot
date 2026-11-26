@@ -15,25 +15,25 @@ export const About = () => {
   return (
     <section id="sobre" className="py-16 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="lg:grid lg:grid-cols-12 lg:gap-8 items-start">
-          {/* Image column — 35-40% width */}
-          <div className="order-2 lg:order-1 mb-8 lg:mb-0 flex justify-center">
-            <div className="relative max-w-[380px] w-full">
-              <div className="absolute -inset-4 bg-gradient-to-br from-purple-main to-violet rounded-xl blur opacity-25" />
+        <div className="lg:grid lg:grid-cols-12 lg:gap-10 items-center">
+          {/* Image column — ~40% width */}
+          <div className="order-2 lg:order-1 mb-10 lg:mb-0 flex justify-center">
+            <div className="relative max-w-[520px] w-full aspect-[3/4]">
+              <div className="absolute -inset-4 bg-gradient-to-br from-purple-main to-violet rounded-2xl blur opacity-25" />
               <Image
                 src="/images/brand/rosana-tarologa.jpg"
                 alt={about.imageAlt}
-                className="relative z-10 w-full rounded-xl border border-lilac-light/60 shadow-mystic object-cover"
+                className="relative z-10 w-full h-full rounded-2xl border border-lilac-light/60 shadow-mystic object-cover"
                 priority
-                width={400}
-                height={500}
+                width={520}
+                height={693}
                 style={{ objectFit: "cover", objectPosition: "center" }}
               />
-              {/* Decorative subtle elements — smaller */}
+              {/* Decorative subtle elements */}
               <Image
                 src="/images/brand/ramo-direito.png"
                 alt="Elemento decorativo ramo"
-                className="absolute -top-4 -right-4 w-12 h-10 opacity-40 pointer-events-none"
+                className="absolute -top-4 -right-4 w-16 h-13 opacity-40 pointer-events-none"
                 width={108}
                 height={137}
                 style={{ objectFit: "contain" }}
@@ -41,7 +41,7 @@ export const About = () => {
               <Image
                 src="/images/brand/ramo-esquerdo.png"
                 alt="Elemento decorativo ramo"
-                className="absolute -bottom-4 -left-4 w-12 h-10 opacity-40 pointer-events-none"
+                className="absolute -bottom-4 -left-4 w-16 h-13 opacity-40 pointer-events-none"
                 width={107}
                 height={137}
                 style={{ objectFit: "contain" }}
@@ -49,17 +49,17 @@ export const About = () => {
             </div>
           </div>
 
-          {/* Text column — 60-65% width */}
+          {/* Text column — ~60% width */}
           <div className="order-1 lg:order-2 space-y-6 max-w-none">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {about.kicker}
             </div>
-            <h2 className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight tracking-tighter">
+            <h2 className="font-display text-display-3xl md:text-display-4xl font-semibold text-purple-deep leading-tight tracking-tighter">
               {about.heading}
             </h2>
             <div className="space-y-5">
               {about.body.map((paragraph, i) => (
-                <p key={i} className="text-slate-700 text-base sm:text-lg leading-relaxed">
+                <p key={i} className="text-slate-700 text-base sm:text-lg leading-relaxed max-w-xl">
                   {paragraph}
                 </p>
               ))}

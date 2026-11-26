@@ -54,7 +54,7 @@ export const Footer = () => {
             <h3 className="text-sm font-semibold text-gold-soft tracking-wide uppercase">
               Navegação
             </h3>
-            {navLinks.map((link) => (
+            {navLinks.filter((link) => link.href !== "#inicio").map((link) => (
               <a
                 key={link.href}
                 href={link.href}
