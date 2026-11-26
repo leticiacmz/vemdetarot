@@ -2,6 +2,7 @@ import Image from "next/image";
 import { consultationsSection } from "@/data/content";
 import { consultations } from "@/data/consultations";
 import { pricePlaceholder } from "@/data/consultations";
+import { contact } from "@/data/config";
 import { Button } from "@/components/ui/button";
 import { whatsappLink } from "@/lib/utils";
 
@@ -25,7 +26,7 @@ export const Consultations = () => {
         <div className="grid md:grid-cols-3 gap-8 sm:gap-10">
           {consultations.map((modality) => {
             const whatsappHref = whatsappLink(
-              "5511999999999",
+              contact.whatsapp,
               modality.whatsappMessage,
             );
             return (

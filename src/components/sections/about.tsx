@@ -2,11 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { about } from "@/data/content";
+import { contact } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 
 const whatsappHref = whatsappLink(
-  "5511999999999",
+  contact.whatsapp,
   "Olá! Gostaria de saber mais sobre as consultas de tarô e agendar uma leitura.",
 );
 

@@ -14,16 +14,16 @@ export const siteConfig = {
 
 /* Contato — valores reais da profissional */
 export const contact = {
-  whatsapp: "5511999999999", // DDI + DDD + número (sem símbolos). ATENÇÃO: substituir pelo número real antes de publicar.
+  whatsapp: "5541987393433", // DDI + DDD + número (sem símbolos)
   instagram: "@vemdetarot",
-  email: "contato@vemdetarot.com.br", // demonstrativo — confirmar antes de publicar
-  city: "São Paulo, SP",
+  email: "contato@vemdetarot.com.br",
+  city: "Curitiba, PR",
 } as const;
 
 /* Links das redes sociais */
 export const socialLinks = {
   instagram: "https://www.instagram.com/vemdetarot/",
-  whatsapp: `https://wa.me/5511999999999`,
+  whatsapp: `https://wa.me/5541987393433`,
 } as const;
 
 /* Publicação explicativa do Instagram (como funciona uma consulta) */
