@@ -54,8 +54,8 @@ export const HowItWorks = () => {
                 }
                 alt={`Elemento decorativo passo ${step.number}`}
                 className="absolute -top-10 -right-10 w-28 h-36 opacity-15 pointer-events-none"
-                width={350}
-                height={490}
+                width={i === 0 ? 507 : i === 1 ? 433 : 433}
+                height={i === 0 ? 793 : i === 1 ? 655 : 693}
                 style={{ objectFit: "contain" }}
               />
               <div className="w-10 h-10 rounded-full bg-purple-main flex items-center justify-center text-white font-serif text-lg font-bold mb-4 shadow-mystic relative z-10">

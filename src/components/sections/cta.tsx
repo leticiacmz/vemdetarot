@@ -69,16 +69,16 @@ function ImageBrandElements() {
         src="/images/brand/mao-com-duas-cartas.png"
         alt="Elemento decorativo mão com cartas"
         className="absolute -top-20 -left-20 w-64 h-80 opacity-30 pointer-events-none"
-        width={500}
-        height={700}
+        width={544}
+        height={680}
         style={{ objectFit: "contain" }}
       />
       <Image
         src="/images/brand/carta-diabo.png"
         alt="Elemento decorativo carta O Diabo"
         className="absolute -bottom-20 -right-20 w-48 h-64 opacity-30 pointer-events-none"
-        width={500}
-        height={700}
+        width={434}
+        height={689}
         style={{ objectFit: "contain" }}
       />
     </>

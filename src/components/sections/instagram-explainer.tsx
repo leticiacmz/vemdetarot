@@ -16,8 +16,8 @@ export const InstagramExplainer = () => {
             src="/images/brand/carta-temperanca.png"
             alt="Elemento decorativo carta Temperança"
             className="absolute -right-6 -top-6 w-48 h-64 opacity-40 pointer-events-none"
-            width={500}
-            height={700}
+            width={425}
+            height={669}
             style={{ objectFit: "contain" }}
           />
           <Image

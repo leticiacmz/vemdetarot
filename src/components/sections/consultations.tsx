@@ -41,8 +41,20 @@ export const Consultations = () => {
                     alt={modality.alt}
                     className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 p-3 sm:p-4"
                     loading="lazy"
-                    width={350}
-                    height={490}
+                    width={
+                      modality.image.includes("carta-estrela")
+                        ? 417
+                        : modality.image.includes("carta-forca")
+                          ? 452
+                          : 434
+                    }
+                    height={
+                      modality.image.includes("carta-estrela")
+                        ? 662
+                        : modality.image.includes("carta-forca")
+                          ? 706
+                          : 689
+                    }
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-purple-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>

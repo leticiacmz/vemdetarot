@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { hero } from "@/data/content";
@@ -56,8 +55,8 @@ export const Hero = () => {
               >
                 {hero.primaryCta}
               </Button>
-              <Button variant="outline" size="lg" asChild>
-                <Link href="#consultas">{hero.secondaryCta}</Link>
+              <Button variant="outline" size="lg" href="#consultas">
+                {hero.secondaryCta}
               </Button>
             </div>
 
@@ -79,8 +78,8 @@ export const Hero = () => {
               alt={hero.imageAlt}
               className="relative z-10 max-w-full max-h-full opacity-95"
               priority
-              width={500}
-              height={700}
+              width={417}
+              height={662}
               style={{ objectFit: "contain" }}
             />
             {/* Decorative sun element */}
