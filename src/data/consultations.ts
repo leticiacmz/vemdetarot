@@ -1,101 +1,67 @@
 /* ==========================================================================
    Vem de Tarot — Consultas
-   Conteúdo demonstrativo. Substitua pelos valores reais da profissional.
+   Conteúdo real da profissional Rosana (Rô).
+   Três modalidades: perguntas avulsas, por tempo e tiragens fixas.
    ========================================================================== */
 
-export interface Consultation {
+export interface ConsultationModality {
   id: string;
   name: string;
   tagline: string;
   description: string;
-  duration: string;
-  price: string;
-  priceLabel: string;
-  includes: string[];
+  options: string[];
+  highlight?: string;
+  includes?: string[];
   whatsappMessage: string;
   image: string;
   alt: string;
 }
 
-export const consultations: Consultation[] = [
+export const consultations: ConsultationModality[] = [
   {
-    id: "uma-pergunta",
-    name: "Uma Pergunta",
-    tagline: "Foco em uma questão",
+    id: "perguntas-avulsas",
+    name: "Perguntas avulsas",
+    tagline: "Foco em questões pontuais",
     description:
-      "Uma leitura direta e objetiva para uma pergunta específica da sua vida. Ideal quando você precisa de clareza sobre um ponto em particular.",
-    duration: "20 min",
-    price: "89,00",
-    priceLabel: "por consulta",
-    includes: [
-      "1 questão específica",
-      "Leitura de 3 cartas",
-      "Orientação prática",
-    ],
+      "Você pode escolher entre uma, duas ou três perguntas. É uma opção para investigar questões mais pontuais, quando até três perguntas são suficientes para esclarecer suas dúvidas.",
+    options: ["1 pergunta", "2 perguntas", "3 perguntas"],
+    highlight: "Ideal para questões específicas",
     whatsappMessage:
-      "Olá! Gostaria de agendar a consulta 'Uma Pergunta' (20 min — R$ 89,00).",
-    image: "/images/consultation-uma-pergunta.jpg",
-    alt: "Cartas de tarô sobre pano roxo — consulta Uma Pergunta",
+      "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de perguntas avulsas (1, 2 ou 3 perguntas).",
+    image: "/images/brand/carta-estrela.png",
+    alt: "Carta de tarot A Estrela — modalidade perguntas avulsas",
   },
   {
-    id: "consulta-completa",
-    name: "Consulta Completa",
-    tagline: "Visão aprofundada",
+    id: "tiragem-por-tempo",
+    name: "Tiragem por tempo",
+    tagline: "Liberdade para explorar vários assuntos",
     description:
-      "Uma leitura completa que abrange diferentes áreas da sua vida, com exploração de desafios, oportunidades e caminhos possíveis.",
-    duration: "60 min",
-    price: "189,00",
-    priceLabel: "por consulta",
-    includes: [
-      "Várias áreas da vida",
-      "Leitura de 7 cartas",
-      "Análise detalhada",
-    ],
+      "Nessa modalidade, você escolhe a duração da consulta: 30 minutos, 40 minutos ou 1 hora. É ideal para quem tem várias dúvidas, quer explorar diferentes assuntos ou prefere ter mais liberdade para perguntar durante o atendimento.\n\nPara ter uma ideia, em 30 minutos geralmente conseguimos trabalhar até 6 perguntas; em 40 minutos, até 10; e em 1 hora, em torno de 12 a 14 perguntas. Mas essas quantidades são apenas uma estimativa, não uma regra! Já realizei consultas de 1 hora com apenas 6 perguntas, por exemplo.\n\nMinha dica é organizar suas perguntas por ordem de prioridade, assim conseguimos aproveitar melhor o tempo e começar pelo que é mais importante para você. E não precisa se limitar a um único assunto: você pode perguntar sobre relacionamentos, trabalho, vida financeira e qualquer outra questão que queira investigar.",
+    options: ["30 minutos", "40 minutos", "1 hora"],
+    highlight: "A quantidade de perguntas é uma estimativa, não uma regra",
     whatsappMessage:
-      "Olá! Gostaria de agendar a consulta 'Consulta Completa' (60 min — R$ 189,00).",
-    image: "/images/consultation-completa.jpg",
-    alt: "Espalhamento de cartas de tarô — consulta completa",
+      "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de tiragem por tempo (30, 40 ou 60 minutos).",
+    image: "/images/brand/carta-forca.png",
+    alt: "Carta de tarot A Força — modalidade tiragem por tempo",
   },
   {
-    id: "amor-relacionamentos",
-    name: "Amor e Relacionamentos",
-    tagline: "Questões do coração",
+    id: "tiragens-fixas",
+    name: "Tiragens fixas",
+    tagline: "Leituras prontas para situações específicas",
     description:
-      "Focada em assuntos afetivos, relacionamentos e parcerias. Uma leitura delicada para entender padrões, sentimentos e possibilidades no amor.",
-    duration: "45 min",
-    price: "149,00",
-    priceLabel: "por consulta",
-    includes: [
-      "Área afetiva",
-      "Leitura de 5 cartas",
-      "Visão do par",
-    ],
+      "São tiragens prontas, desenvolvidas para investigar situações específicas. Cada uma tem uma proposta e perguntas próprias, que já fazem parte da leitura. Se você está vivendo uma situação que se encaixa na proposta de alguma delas, essa pode ser a opção ideal para você.",
+    options: [],
+    highlight: "Tiragens com proposta e perguntas próprias",
     whatsappMessage:
-      "Olá! Gostaria de agendar a consulta 'Amor e Relacionamentos' (45 min — R$ 149,00).",
-    image: "/images/consultation-amor.jpg",
-    alt: "Cartas de tarô com elemento de amor — consulta afetiva",
-  },
-  {
-    id: "panorama-geral",
-    name: "Panorama Geral",
-    tagline: "O momento atual",
-    description:
-      "Uma leitura de orientação sobre o momento atual da sua vida, tendências próximas e áreas que merecem atenção nos próximos meses.",
-    duration: "40 min",
-    price: "129,00",
-    priceLabel: "por consulta",
-    includes: [
-      "Momento atual",
-      "Leitura de 6 cartas",
-      "Tendências próximas",
-    ],
-    whatsappMessage:
-      "Olá! Gostaria de agendar a consulta 'Panorama Geral' (40 min — R$ 129,00).",
-    image: "/images/consultation-panorama.jpg",
-    alt: "Cartas de tarô e luas — consulta panorama geral",
+      "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre as tiragens fixas disponíveis.",
+    image: "/images/brand/carta-diabo.png",
+    alt: "Carta de tarot O Diabo — modalidade tiragens fixas",
   },
 ] as const;
 
 /* Mensagem padrão de WhatsApp para uso geral */
 export const generalWhatsAppMessage =
   "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre as consultas e agendar uma leitura.";
+
+/* Chamada para quando não houver valores reais */
+export const pricePlaceholder = "Consulte valores pelo WhatsApp";
