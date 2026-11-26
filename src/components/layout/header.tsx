@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState, useCallback } from "react";
-import { Menu, X, Moon, Phone } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Menu, X, Moon } from "lucide-react";
 import { navLinks } from "@/data/content";
 import { contact, socialLinks } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
@@ -22,11 +21,6 @@ export const Header = () => {
   }, []);
 
   const closeMenu = useCallback(() => setIsOpen(false), []);
-
-  const whatsappHref = whatsappLink(
-    contact.whatsapp,
-    "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
-  );
 
   return (
     <header
@@ -71,21 +65,24 @@ export const Header = () => {
             </a>
           </div>
 
-          {/* Desktop CTA */}
+          {/* Desktop CTA - single scheduling area */}
           <div className="hidden md:flex items-center gap-3">
-            <Button variant="ghost" size="sm" onClick={closeMenu}>
-              Agendar consulta
-            </Button>
-            <Button
-              asChild
-              size="sm"
-              href={whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Phone className="w-4 h-4 mr-2" aria-hidden="true" />
-              WhatsApp
-            </Button>
+            <div className="text-right">
+              <div className="font-celestial text-celestial-sm font-normal text-purple-deep tracking-tighter leading-none">
+                Agende sua consulta
+              </div>
+              <a
+                href={whatsappLink(
+                  contact.whatsapp,
+                  "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-xs font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              >
+                WhatsApp
+              </a>
+            </div>
           </div>
 
           {/* Mobile menu button */}
@@ -135,21 +132,22 @@ export const Header = () => {
               </a>
             ))}
             <div className="mt-8 flex flex-col gap-3 items-center">
-              <Button variant="gold" size="lg" onClick={closeMenu}>
-                Agendar consulta
-              </Button>
-              <a
-                href={whatsappLink(
-                  contact.whatsapp,
-                  "Olá! Gostaria de falar pelo WhatsApp sobre as consultas de tarô.",
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block py-4 text-lg font-medium text-purple-main hover:text-purple-dark transition-colors focus-visible:underline"
-              >
-                <Phone className="w-5 h-5 inline mr-2" aria-hidden="true" />
-                Falar pelo WhatsApp
-              </a>
+              <div className="text-right w-full">
+                <div className="font-celestial text-celestial-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
+                  Agende sua consulta
+                </div>
+                <a
+                  href={whatsappLink(
+                    contact.whatsapp,
+                    "Olá! Gostaria de falar pelo WhatsApp sobre as consultas de tarô.",
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline"
+                >
+                  WhatsApp
+                </a>
+              </div>
             </div>
           </div>
         </div>

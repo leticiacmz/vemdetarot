@@ -34,14 +34,14 @@ export const Hero = () => {
             </div>
             <h1
               id="hero-heading"
-              className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-purple-deep leading-tight tracking-tight"
+              className="font-celestial text-celestial-4xl md:text-celestial-5xl lg:text-celestial-6xl font-normal text-purple-deep leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>
-            <p className="text-lg md:text-xl text-slate-700 leading-relaxed">
+            <p className="text-lg md:text-xl text-slate-700 leading-relaxed max-w-lg">
               {hero.subheadline}
             </p>
-            <p className="text-lg md:text-xl text-slate-700 leading-relaxed mt-4">
+            <p className="text-lg md:text-xl text-slate-700 leading-relaxed mt-4 max-w-lg">
               {hero.subheadlineSecond}
             </p>
 
@@ -72,7 +72,7 @@ export const Hero = () => {
           </div>
 
           {/* Visual content — brand imagery */}
-          <div className="relative h-[520px] lg:h-[640px] flex items-center justify-center">
+          <div className="relative h-[480px] sm:h-[560px] lg:h-[620px] flex items-center justify-center">
             {/* Main brand image: A Estrela card */}
             <Image
               src="/images/brand/carta-estrela.png"
@@ -87,7 +87,7 @@ export const Hero = () => {
             <Image
               src="/images/brand/sol.png"
               alt="Elemento solar da identidade visual"
-              className="absolute -top-8 -right-8 w-32 h-32 opacity-60 animate-pulse pointer-events-none"
+              className="absolute -top-6 -right-6 w-24 h-24 opacity-60 animate-pulse pointer-events-none"
               width={256}
               height={256}
               style={{ objectFit: "contain" }}
@@ -96,14 +96,14 @@ export const Hero = () => {
             <Image
               src="/images/brand/estrelas-simbolos.png"
               alt="Estrelas e símbolos da identidade visual"
-              className="absolute -bottom-12 -left-12 w-12 h-96 opacity-50 pointer-events-none"
+              className="absolute -bottom-10 -left-10 w-10 h-80 opacity-50 pointer-events-none"
               width={70}
               height={470}
               style={{ objectFit: "contain" }}
             />
             {/* Decorative glow cards */}
-            <div className="absolute -top-10 -left-10 w-32 h-32 bg-gold-soft/20 rounded-full blur-xl pointer-events-none" />
-            <div className="absolute -bottom-12 -right-12 w-40 h-40 bg-violet/20 rounded-full blur-xl pointer-events-none" />
+            <div className="absolute -top-8 -left-8 w-24 h-24 bg-gold-soft/20 rounded-full blur-xl pointer-events-none" />
+            <div className="absolute -bottom-10 -right-10 w-32 h-32 bg-violet/20 rounded-full blur-xl pointer-events-none" />
           </div>
         </div>
 

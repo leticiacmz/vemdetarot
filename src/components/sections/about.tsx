@@ -13,7 +13,7 @@ const whatsappHref = whatsappLink(
 
 export const About = () => {
   return (
-    <section id="sobre" className="py-20 sm:py-28 bg-white">
+    <section id="sobre" className="py-16 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
           {/* Image */}
@@ -24,15 +24,15 @@ export const About = () => {
               alt={about.imageAlt}
               className="relative z-10 w-full rounded-2xl border border-lilac-light/60 shadow-mystic object-cover"
               priority
-              width={800}
-              height={800}
+              width={700}
+              height={700}
               style={{ objectFit: "cover", objectPosition: "center" }}
             />
             {/* Decorative subtle elements */}
             <Image
               src="/images/brand/ramo-direito.png"
               alt="Elemento decorativo ramo"
-              className="absolute -top-8 -right-8 w-24 h-20 opacity-60 pointer-events-none"
+              className="absolute -top-6 -right-6 w-20 h-16 opacity-50 pointer-events-none"
               width={108}
               height={137}
               style={{ objectFit: "contain" }}
@@ -40,7 +40,7 @@ export const About = () => {
             <Image
               src="/images/brand/ramo-esquerdo.png"
               alt="Elemento decorativo ramo"
-              className="absolute -bottom-8 -left-8 w-24 h-20 opacity-60 pointer-events-none"
+              className="absolute -bottom-6 -left-6 w-20 h-16 opacity-50 pointer-events-none"
               width={107}
               height={137}
               style={{ objectFit: "contain" }}
@@ -52,7 +52,7 @@ export const About = () => {
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {about.kicker}
             </div>
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-purple-deep leading-tight">
+            <h2 className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight tracking-tighter">
               {about.heading}
             </h2>
             {about.body.map((paragraph, i) => (

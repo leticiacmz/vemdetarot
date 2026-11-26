@@ -7,7 +7,7 @@ export const InstagramExplainer = () => {
   return (
     <section
       id="instagram-explainer"
-      className="py-20 sm:py-28 bg-white border-y border-lilac-light/50"
+      className="py-16 sm:py-24 bg-white border-y border-lilac-light/50"
     >
       <div className="max-w-3xl mx-auto px-6">
         <div className="relative rounded-2xl overflow-hidden shadow-card border border-lilac-light/60 bg-lilac-light/40">
@@ -33,7 +33,7 @@ export const InstagramExplainer = () => {
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft mb-4 block">
               Conteúdo complementar
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-purple-deep leading-tight mb-6">
+            <h2 className="font-celestial text-celestial-2xl sm:text-celestial-3xl font-normal text-purple-deep leading-tight tracking-tighter mb-6">
               {instagramExplainer.title}
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed mb-8 max-w-xl mx-auto">

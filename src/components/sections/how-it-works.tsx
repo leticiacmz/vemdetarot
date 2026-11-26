@@ -27,13 +27,13 @@ const howItWorks = {
 
 export const HowItWorks = () => {
   return (
-    <section id="como-funciona" className="py-20 sm:py-28 bg-bg-light">
+    <section id="como-funciona" className="py-16 sm:py-24 bg-bg-light">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16 sm:mb-20">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft">
             {howItWorks.kicker}
           </span>
-          <h2 className="font-serif text-3xl md:text-4xl font-bold text-purple-deep mt-4 leading-tight">
+          <h2 className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight mt-4 tracking-tighter">
             {howItWorks.heading}
           </h2>
         </div>
@@ -53,18 +53,18 @@ export const HowItWorks = () => {
                     : "/images/brand/carta-justica.png"
                 }
                 alt={`Elemento decorativo passo ${step.number}`}
-                className="absolute -top-16 -right-16 w-40 h-52 opacity-20 pointer-events-none"
+                className="absolute -top-12 -right-12 w-32 h-40 opacity-15 pointer-events-none"
                 width={500}
                 height={700}
                 style={{ objectFit: "contain" }}
               />
-              <div className="w-12 h-12 rounded-full bg-purple-main flex items-center justify-center text-white font-serif text-xl font-bold mb-6 shadow-mystic relative z-10">
+              <div className="w-10 h-10 rounded-full bg-purple-main flex items-center justify-center text-white font-serif text-lg font-bold mb-5 shadow-mystic relative z-10">
                 {step.number}
               </div>
-              <h3 className="font-serif text-xl font-bold text-purple-deep mb-3 leading-tight">
+              <h3 className="font-celestial text-celestial-lg font-normal text-purple-deep leading-tight tracking-tighter mb-3">
                 {step.title}
               </h3>
-              <p className="text-slate-700 leading-relaxed">
+              <p className="text-slate-700 text-sm leading-relaxed">
                 {step.description}
               </p>
             </article>
