@@ -4,6 +4,7 @@
 
 /* ==========================================================================
    Celestial Sans — Fonte personalizada de destaque
+   @font-face declarado antes dos utilitários para garantir carregamento.
    ========================================================================== */
 @font-face {
   font-family: "Celestial Sans";
@@ -109,6 +110,7 @@ body {
 /* ==========================================================================
    Celestial Sans — Utilitários tipográficos
    Fonte de destaque para títulos curtos e chamadas de impacto.
+   Tamanhos contidos para evitar proporções exageradas.
    ========================================================================== */
 .font-celestial {
   font-family: var(--font-celestial);
@@ -117,7 +119,7 @@ body {
 .text-celestial-xs {
   font-family: var(--font-celestial);
   font-size: 0.875rem;
-  line-height: 1.2;
+  line-height: 1.25;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -125,7 +127,7 @@ body {
 .text-celestial-sm {
   font-family: var(--font-celestial);
   font-size: 1rem;
-  line-height: 1.2;
+  line-height: 1.25;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -133,8 +135,8 @@ body {
 .text-celestial-base {
   font-family: var(--font-celestial);
   font-size: 1.125rem;
-  line-height: 1.2;
-  letter-spacing: 0.05em;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
@@ -142,21 +144,21 @@ body {
   font-family: var(--font-celestial);
   font-size: 1.25rem;
   line-height: 1.2;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
 .text-celestial-xl {
   font-family: var(--font-celestial);
   font-size: 1.5rem;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 
 .text-celestial-2xl {
   font-family: var(--font-celestial);
-  font-size: 2rem;
+  font-size: 1.875rem;
   line-height: 1.15;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -173,23 +175,7 @@ body {
 .text-celestial-4xl {
   font-family: var(--font-celestial);
   font-size: 2.75rem;
-  line-height: 1.1;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-}
-
-.text-celestial-5xl {
-  font-family: var(--font-celestial);
-  font-size: 3.5rem;
   line-height: 1.05;
-  letter-spacing: 0.015em;
-  text-transform: uppercase;
-}
-
-.text-celestial-6xl {
-  font-family: var(--font-celestial);
-  font-size: 4.5rem;
-  line-height: 1;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
 }

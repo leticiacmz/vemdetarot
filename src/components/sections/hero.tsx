@@ -15,7 +15,7 @@ export const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-[70vh] sm:min-h-[85vh] flex items-center justify-center overflow-hidden"
+      className="relative min-h-[65vh] sm:min-h-[75vh] flex items-center justify-center overflow-hidden"
       aria-labelledby="hero-heading"
     >
       {/* Decorative background glow */}
@@ -34,7 +34,7 @@ export const Hero = () => {
             </div>
             <h1
               id="hero-heading"
-              className="font-celestial text-celestial-4xl md:text-celestial-5xl lg:text-celestial-6xl font-normal text-purple-deep leading-tight tracking-tighter"
+              className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>

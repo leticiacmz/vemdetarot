@@ -11,7 +11,7 @@ export const FAQ = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft">
             {faq.kicker}
           </span>
-          <h2 className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight tracking-tighter mt-4">
+          <h2 className="font-celestial text-celestial-2xl sm:text-celestial-3xl font-normal text-purple-deep leading-tight tracking-tighter mt-4">
             {faq.heading}
           </h2>
         </div>

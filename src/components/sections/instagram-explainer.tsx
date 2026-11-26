@@ -33,7 +33,7 @@ export const InstagramExplainer = () => {
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft mb-4 block">
               Conteúdo complementar
             </span>
-            <h2 className="font-celestial text-celestial-2xl sm:text-celestial-3xl font-normal text-purple-deep leading-tight tracking-tighter mb-6">
+            <h2 className="font-celestial text-celestial-xl sm:text-celestial-2xl font-normal text-purple-deep leading-tight tracking-tighter mb-6">
               {instagramExplainer.title}
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed mb-8 max-w-xl mx-auto">

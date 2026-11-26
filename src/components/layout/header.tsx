@@ -65,25 +65,23 @@ export const Header = () => {
             </a>
           </div>
 
-          {/* Desktop CTA - single scheduling area */}
-          <div className="hidden md:flex items-center gap-3">
-            <div className="text-right">
-              <div className="font-celestial text-celestial-sm font-normal text-purple-deep tracking-tighter leading-none">
-                Agende sua consulta
-              </div>
-              <a
-                href={whatsappLink(
-                  contact.whatsapp,
-                  "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-xs font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
-              >
-                WhatsApp
-              </a>
-            </div>
-          </div>
+          {/* Desktop CTA - single clickable scheduling button */}
+          <a
+            href={whatsappLink(
+              contact.whatsapp,
+              "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex flex-col items-start gap-1 text-right"
+          >
+            <span className="font-celestial text-celestial-sm font-normal text-purple-deep tracking-tighter leading-none">
+              Agende sua consulta
+            </span>
+            <span className="text-xs font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">
+              WhatsApp
+            </span>
+          </a>
 
           {/* Mobile menu button */}
           <button
@@ -132,22 +130,22 @@ export const Header = () => {
               </a>
             ))}
             <div className="mt-8 flex flex-col gap-3 items-center">
-              <div className="text-right w-full">
-                <div className="font-celestial text-celestial-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
+              <a
+                href={whatsappLink(
+                  contact.whatsapp,
+                  "Olá! Gostaria de falar pelo WhatsApp sobre as consultas de tarô.",
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-start gap-1 text-right w-full"
+              >
+                <span className="font-celestial text-celestial-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
                   Agende sua consulta
-                </div>
-                <a
-                  href={whatsappLink(
-                    contact.whatsapp,
-                    "Olá! Gostaria de falar pelo WhatsApp sobre as consultas de tarô.",
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline"
-                >
+                </span>
+                <span className="text-sm font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">
                   WhatsApp
-                </a>
-              </div>
+                </span>
+              </a>
             </div>
           </div>
         </div>

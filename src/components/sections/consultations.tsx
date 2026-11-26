@@ -22,8 +22,8 @@ export const Consultations = () => {
           </p>
         </div>
 
-        {/* Three modality cards */}
-        <div className="grid md:grid-cols-3 gap-8 sm:gap-10">
+        {/* Vertical stack of three modality boxes */}
+        <div className="space-y-6 sm:space-y-8 max-w-4xl mx-auto">
           {consultations.map((modality) => {
             const whatsappHref = whatsappLink(
               contact.whatsapp,
@@ -32,10 +32,10 @@ export const Consultations = () => {
             return (
               <article
                 key={modality.id}
-                className="group relative flex flex-col h-full rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden hover:shadow-mystic transition-all duration-300"
+                className="relative flex flex-col sm:flex-row rounded-xl bg-white border border-lilac-light/60 shadow-card overflow-hidden transition-all duration-300 hover:shadow-mystic"
               >
-                {/* Card header image */}
-                <div className="h-40 sm:h-48 relative overflow-hidden bg-lilac-light/40">
+                {/* Card image area — left side on desktop */}
+                <div className="sm:w-[35%] flex-shrink-0 relative overflow-hidden bg-lilac-light/40">
                   <Image
                     src={modality.image}
                     alt={modality.alt}
@@ -47,14 +47,17 @@ export const Consultations = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-purple-deep/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
 
-                <div className="p-6 sm:p-7 flex flex-col flex-1">
+                {/* Card content area — right side on desktop */}
+                <div className="p-6 sm:p-8 flex flex-col flex-1">
                   <div className="flex items-start justify-between gap-2 mb-3">
-                    <h3 className="font-celestial text-celestial-lg sm:text-celestial-xl font-normal text-purple-deep leading-tight tracking-tighter group-hover:text-purple-main transition-colors">
-                      {modality.name}
-                    </h3>
-                    <span className="text-xs font-medium text-purple-main bg-lilac-light/50 px-2.5 py-1 rounded-full border border-lavender/50">
-                      {modality.tagline}
-                    </span>
+                    <div className="flex flex-col">
+                      <span className="text-xs font-medium text-purple-main bg-lilac-light/50 px-2.5 py-1 rounded-full border border-lavender/50">
+                        {modality.tagline}
+                      </span>
+                      <h3 className="font-celestial text-celestial-lg sm:text-celestial-xl font-normal text-purple-deep leading-tight tracking-tighter mt-1.5">
+                        {modality.name}
+                      </h3>
+                    </div>
                   </div>
                   <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-5 flex-1">
                     {modality.description}
@@ -99,7 +102,7 @@ export const Consultations = () => {
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full"
+                      className="w-full sm:w-auto"
                     >
                       Conversar pelo WhatsApp
                     </Button>

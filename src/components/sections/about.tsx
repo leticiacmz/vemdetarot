@@ -15,52 +15,56 @@ export const About = () => {
   return (
     <section id="sobre" className="py-16 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
-          {/* Image */}
-          <div className="relative order-2 lg:order-1 mb-10 lg:mb-0">
-            <div className="absolute -inset-4 bg-gradient-to-br from-purple-main to-violet rounded-2xl blur opacity-30" />
-            <Image
-              src="/images/brand/rosana-tarologa.jpg"
-              alt={about.imageAlt}
-              className="relative z-10 w-full rounded-2xl border border-lilac-light/60 shadow-mystic object-cover"
-              priority
-              width={700}
-              height={700}
-              style={{ objectFit: "cover", objectPosition: "center" }}
-            />
-            {/* Decorative subtle elements */}
-            <Image
-              src="/images/brand/ramo-direito.png"
-              alt="Elemento decorativo ramo"
-              className="absolute -top-6 -right-6 w-20 h-16 opacity-50 pointer-events-none"
-              width={108}
-              height={137}
-              style={{ objectFit: "contain" }}
-            />
-            <Image
-              src="/images/brand/ramo-esquerdo.png"
-              alt="Elemento decorativo ramo"
-              className="absolute -bottom-6 -left-6 w-20 h-16 opacity-50 pointer-events-none"
-              width={107}
-              height={137}
-              style={{ objectFit: "contain" }}
-            />
+        <div className="lg:grid lg:grid-cols-12 lg:gap-8 items-start">
+          {/* Image column — 35-40% width */}
+          <div className="order-2 lg:order-1 mb-8 lg:mb-0 flex justify-center">
+            <div className="relative max-w-[380px] w-full">
+              <div className="absolute -inset-4 bg-gradient-to-br from-purple-main to-violet rounded-xl blur opacity-25" />
+              <Image
+                src="/images/brand/rosana-tarologa.jpg"
+                alt={about.imageAlt}
+                className="relative z-10 w-full rounded-xl border border-lilac-light/60 shadow-mystic object-cover"
+                priority
+                width={400}
+                height={500}
+                style={{ objectFit: "cover", objectPosition: "center" }}
+              />
+              {/* Decorative subtle elements — smaller */}
+              <Image
+                src="/images/brand/ramo-direito.png"
+                alt="Elemento decorativo ramo"
+                className="absolute -top-4 -right-4 w-12 h-10 opacity-40 pointer-events-none"
+                width={108}
+                height={137}
+                style={{ objectFit: "contain" }}
+              />
+              <Image
+                src="/images/brand/ramo-esquerdo.png"
+                alt="Elemento decorativo ramo"
+                className="absolute -bottom-4 -left-4 w-12 h-10 opacity-40 pointer-events-none"
+                width={107}
+                height={137}
+                style={{ objectFit: "contain" }}
+              />
+            </div>
           </div>
 
-          {/* Text */}
-          <div className="order-1 lg:order-2 space-y-6 lg:space-y-8 max-w-lg lg:max-w-none">
+          {/* Text column — 60-65% width */}
+          <div className="order-1 lg:order-2 space-y-6 max-w-none">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-medium border border-lavender/50">
               {about.kicker}
             </div>
             <h2 className="font-celestial text-celestial-3xl md:text-celestial-4xl font-normal text-purple-deep leading-tight tracking-tighter">
               {about.heading}
             </h2>
-            {about.body.map((paragraph, i) => (
-              <p key={i} className="text-slate-700 text-lg leading-relaxed">
-                {paragraph}
-              </p>
-            ))}
-            <div className="flex flex-col sm:flex-row gap-4 pt-6">
+            <div className="space-y-5">
+              {about.body.map((paragraph, i) => (
+                <p key={i} className="text-slate-700 text-base sm:text-lg leading-relaxed">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+            <div className="flex flex-col sm:flex-row gap-4 pt-2">
               <Button
                 asChild
                 variant="gold"
