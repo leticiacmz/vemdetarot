@@ -13,10 +13,10 @@ export const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-[65vh] sm:min-h-[70vh] lg:min-h-[75vh] flex items-center justify-center bg-purple-deep text-white overflow-hidden"
+      className="relative min-h-[65vh] sm:min-h-[70vh] lg:min-h-[75vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white"
       aria-labelledby="hero-heading"
     >
-      {/* Unified purple background with subtle glow */}
+      {/* Unified purple background glow */}
       <div className="absolute inset-0 -z-10">
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/20 blur-[140px] pointer-events-none" />

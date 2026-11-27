@@ -44,7 +44,7 @@ export const HowItWorks = () => {
               key={step.number}
               className="relative flex flex-col items-center text-center p-5 sm:p-7 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
             >
-              {/* Decorative card image floating outside card */}
+              {/* Decorative card image floating */}
               <Image
                 src={
                   i === 0

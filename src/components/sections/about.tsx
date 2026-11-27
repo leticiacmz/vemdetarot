@@ -80,7 +80,7 @@ export const About = () => {
               {about.body.map((paragraph, i) => (
                 <p
                   key={i}
-                  className="w-full font-body text-[1.0625rem] leading-[1.8] text-slate-700 sm:text-lg"
+                  className="w-full font-body text-body-base text-slate-700 leading-relaxed sm:text-base"
                 >
                   {paragraph}
                 </p>

@@ -11,11 +11,11 @@ export const Footer = () => {
 
   return (
     <footer className="bg-purple-deep text-white border-t border-purple-dark">
-      <div className="max-w-7xl mx-auto px-6 py-8 sm:py-12">
+      <div className="max-w-7xl mx-auto px-6 py-8 sm:py-14">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Brand */}
           <div className="md:col-span-4 space-y-4">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center justify-center gap-2">
               <Image
                 src="/images/brand/mao-com-duas-cartas.png"
                 alt="Logo Vem de Tarot"
@@ -26,7 +26,7 @@ export const Footer = () => {
               />
               <span className="site-brand font-bold">Vem de Tarot</span>
             </div>
-            <p className="text-lavender text-sm leading-relaxed max-w-xs">
+            <p className="text-lavender text-sm leading-relaxed text-center max-w-xs">
               Consultas de tarô online, acolhedoras e profissionais.
             </p>
             <div className="flex gap-4 mt-4 justify-center">

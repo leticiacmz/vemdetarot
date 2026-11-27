@@ -36,16 +36,13 @@ export const InstagramExplainer = () => {
             <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-5">
               {instagramExplainer.title}
             </h2>
-            <p className="text-body-base text-slate-700 leading-relaxed mb-7 max-w-xl mx-auto">
-              {instagramExplainer.description}
-            </p>
             <Link
               href={instagramExplainer.url}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-body font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
-              {instagramExplainer.cta}
+              Conheça melhor meu atendimento
               <ExternalLink className="w-4 h-4" />
             </Link>
           </div>

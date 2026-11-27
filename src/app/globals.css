@@ -36,7 +36,7 @@
   --shadow-card: 0 8px 24px -6px rgba(36, 17, 61, 0.08);
 
   /* Spacing — reduzido para escala mais compacta */
-  --space-section-y: 3.5rem;
+  --space-section-y: 3rem;
   --space-section-y-sm: 2rem;
 
   /* Gradients */
@@ -398,19 +398,15 @@ nav a {
 /* Transições suaves entre seções - gradientes que se misturam */
 .section-continuous {
   position: relative;
-  overflow: hidden;
 }
 
-.section-continuous::before {
+.section-continuous::after {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
-  opacity: 1;
+  opacity: 0;
   transition: opacity 0.8s ease;
 }
 

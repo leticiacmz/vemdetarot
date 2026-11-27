@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -7,6 +8,9 @@ import { navLinks } from "@/data/content";
 import { contact, socialLinks } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 
+const schedulingMessage =
+  "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.";
+
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -15,12 +19,19 @@ export const Header = () => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 10);
     };
+
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const closeMenu = useCallback(() => setIsOpen(false), []);
+
+  const whatsappHref = whatsappLink(
+    contact.whatsapp,
+    schedulingMessage,
+  );
 
   return (
     <header
@@ -31,16 +42,16 @@ export const Header = () => {
       }`}
     >
       <div className="relative z-20">
-        <nav className="flex items-center justify-between px-6 py-3 max-w-7xl mx-auto">
+        <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
           {/* Logo */}
           <a
             href="#inicio"
-            className="flex items-center gap-2 text-purple-deep font-title font-bold tracking-tight focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex items-center gap-2 font-title font-bold tracking-tight text-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             <Image
               src="/images/brand/mao-com-duas-cartas.png"
               alt="Logo Vem de Tarot"
-              className="w-9 h-9 object-contain"
+              className="h-9 w-9 object-contain"
               width={544}
               height={680}
               style={{ objectFit: "contain" }}
@@ -48,25 +59,26 @@ export const Header = () => {
             <span className="site-brand">Vem de Tarot</span>
           </a>
 
-          {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-8">
+          {/* Desktop navigation */}
+          <div className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="font-body text-sm font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-body text-sm font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
             ))}
+
             <a
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-body text-sm font-medium text-slate-700 hover:text-purple-main transition-colors flex items-center gap-1 focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="flex items-center gap-1 font-body text-sm font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <svg
-                className="w-4 h-4"
+                className="h-4 w-4"
                 aria-hidden="true"
                 fill="none"
                 stroke="currentColor"
@@ -80,19 +92,17 @@ export const Header = () => {
             </a>
           </div>
 
-          {/* Desktop CTA - single clickable scheduling button */}
-          <div className="flex flex-col items-center gap-1 text-right">
-            <span className="font-title text-title-xs font-normal text-purple-deep tracking-tighter leading-none">
+          {/* Desktop WhatsApp CTA */}
+          <div className="hidden flex-col items-center gap-1 text-center md:flex">
+            <span className="font-title text-title-xs font-normal leading-none tracking-tighter text-purple-deep">
               Agende sua consulta
             </span>
+
             <a
-              href={whatsappLink(
-                contact.whatsapp,
-                "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
-              )}
+              href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-1 px-4 py-2 text-sm font-body font-medium text-white border border-purple-main hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center rounded-full bg-purple-main px-5 py-2 text-sm font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               WhatsApp
             </a>
@@ -101,11 +111,15 @@ export const Header = () => {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsOpen((prev) => !prev)}
-            className="md:hidden p-2 text-purple-deep hover:bg-lilac-light rounded-lg focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="rounded-lg p-2 text-purple-deep transition-colors hover:bg-lilac-light focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2 md:hidden"
             aria-expanded={isOpen}
-            aria-label="Abrir menu"
+            aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
           >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isOpen ? (
+              <X className="h-6 w-6" />
+            ) : (
+              <Menu className="h-6 w-6" />
+            )}
           </button>
         </nav>
       </div>
@@ -115,51 +129,50 @@ export const Header = () => {
         <div
           className="fixed inset-0 z-50 bg-bg-light/95 backdrop-blur-md"
           onClick={closeMenu}
-          aria-hidden="true"
         >
-          <div className="absolute top-6 right-6">
+          <div className="absolute right-6 top-6">
             <button
               onClick={closeMenu}
-              className="p-2 text-purple-deep hover:bg-lilac-light rounded-lg focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="rounded-lg p-2 text-purple-deep transition-colors hover:bg-lilac-light focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               aria-label="Fechar menu"
             >
-              <X className="w-6 h-6" />
+              <X className="h-6 w-6" />
             </button>
           </div>
-          <div className="max-w-xl mx-auto pt-32 px-6 text-center">
+
+          <div className="mx-auto max-w-xl px-6 pt-32 text-center">
             <a
               href="#inicio"
-              className="block py-4 text-2xl font-title font-bold text-purple-deep hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="block py-4 font-title text-2xl font-bold text-purple-deep transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               onClick={closeMenu}
             >
               Início
             </a>
+
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="font-body block py-4 text-lg font-medium text-slate-700 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="block py-4 font-body text-lg font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}
               </a>
             ))}
-            <div className="mt-8 flex flex-col gap-3 items-center">
+
+            <div className="mt-8 flex flex-col items-center gap-3">
+              <span className="font-title text-title-base font-normal tracking-tighter text-purple-deep">
+                Agende sua consulta
+              </span>
+
               <a
-                href={whatsappLink(
-                  contact.whatsapp,
-                  "Olá! Gostaria de falar pelo WhatsApp sobre as consultas de tarô.",
-                )}
+                href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex flex-col items-start gap-1 text-right w-full"
+                className="inline-flex items-center justify-center rounded-full bg-purple-main px-7 py-3 text-sm font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                onClick={closeMenu}
               >
-                <span className="font-title text-title-base font-normal text-purple-deep tracking-tighter leading-none mb-1">
-                  Agende sua consulta
-                </span>
-                <span className="text-sm font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">
-                  WhatsApp
-                </span>
+                WhatsApp
               </a>
             </div>
           </div>
