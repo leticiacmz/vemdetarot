@@ -36,8 +36,8 @@
   --shadow-card: 0 8px 24px -6px rgba(36, 17, 61, 0.08);
 
   /* Spacing — reduzido para escala mais compacta */
-  --space-section-y: 4rem;
-  --space-section-y-sm: 2.5rem;
+  --space-section-y: 3.5rem;
+  --space-section-y-sm: 2rem;
 
   /* Gradients */
   --gradient-mystic: linear-gradient(
@@ -145,20 +145,20 @@ h6 {
 
 /* Nome da marca no cabeçalho e rodapé */
 .site-brand {
-  font-size: clamp(1.35rem, 2vw, 1.75rem);
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
   line-height: 1.05;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.01em;
   white-space: nowrap;
 }
 
 /* Títulos das seções — reduzidos e com tracking mais leve */
 .section-title {
-  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
   line-height: 1.12;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
 }
 
-/* Abril Fatface — tamanhos reduzidos e tracking mais leve */
+/* Abril Fatface — tamanhos reduzidos e tracking suave */
 .text-title-xs {
   font-family: var(--font-title);
   font-size: 0.9375rem;
@@ -209,7 +209,7 @@ h6 {
 
 .text-title-3xl {
   font-family: var(--font-title);
-  font-size: 2.625rem;
+  font-size: 2.5rem;
   line-height: 1.05;
   font-weight: 400;
   letter-spacing: 0.005em;
@@ -217,7 +217,7 @@ h6 {
 
 .text-title-4xl {
   font-family: var(--font-title);
-  font-size: clamp(2.75rem, 4vw, 3.75rem);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
   line-height: 1.02;
   font-weight: 400;
   letter-spacing: 0.005em;
@@ -338,14 +338,14 @@ nav a {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
   }
 }
 
 @keyframes fade-in-up {
   0% {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(15px);
   }
   100% {
     opacity: 1;
@@ -353,12 +353,27 @@ nav a {
   }
 }
 
+@keyframes gentle-pulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.02);
+  }
+}
+
 .floating-card {
-  animation: float-up 6s ease-in-out infinite;
+  animation: float-up 7s ease-in-out infinite;
 }
 
 .fade-in-up {
   animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.gentle-pulse {
+  animation: gentle-pulse 5s ease-in-out infinite;
 }
 
 /* Hover sutil para cards */
@@ -367,8 +382,8 @@ nav a {
 }
 
 .card-hover:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 24px 48px -12px rgba(36, 17, 61, 0.14);
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px -10px rgba(36, 17, 61, 0.12);
 }
 
 /* Hover para ilustrações */
@@ -377,10 +392,10 @@ nav a {
 }
 
 .illustration-hover:hover {
-  transform: scale(1.03) rotate(1deg);
+  transform: scale(1.02) rotate(0.5deg);
 }
 
-/* Transições suaves entre seções */
+/* Transições suaves entre seções - gradientes que se misturam */
 .section-transition {
   position: relative;
   overflow: hidden;
@@ -396,5 +411,16 @@ nav a {
 }
 
 .section-transition:hover::after {
-  opacity: 0.3;
+  opacity: 0.25;
+}
+
+/* Botões menores e mais delicados */
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+/* Links de navegação do cabeçalho mais sutis */
+.nav-link {
+  transition: color 0.3s ease;
 }

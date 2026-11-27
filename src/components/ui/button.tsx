@@ -41,9 +41,9 @@ export const Button: React.FC<ButtonProps> = ({
   }[variant];
 
   const sizeClass = {
-    default: "h-12 px-6 py-3 text-base font-medium rounded-full",
-    sm: "h-10 px-4 text-sm font-medium rounded-full",
-    lg: "h-14 px-8 py-3 text-lg font-medium rounded-full",
+    default: "h-10 px-5 py-2.5 text-base font-medium rounded-full",
+    sm: "h-9 px-4 text-sm font-medium rounded-full",
+    lg: "h-11 px-7 py-3 text-base font-medium rounded-full",
   }[size];
 
   if (isAnchor) {

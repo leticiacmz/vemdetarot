@@ -12,7 +12,7 @@ export const Footer = () => {
 
   return (
     <footer className="bg-purple-deep text-white border-t border-purple-dark">
-      <div className="max-w-7xl mx-auto px-6 py-10 sm:py-14">
+      <div className="max-w-7xl mx-auto px-6 py-8 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Brand */}
           <div className="md:col-span-4 space-y-4">

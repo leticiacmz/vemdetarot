@@ -5,9 +5,9 @@ import { faq } from "@/data/content";
 
 export const FAQ = () => {
   return (
-    <section id="faq" className="py-14 sm:py-20 bg-bg-light">
+    <section id="faq" className="py-12 sm:py-16 bg-bg-light">
       <div className="max-w-3xl mx-auto px-6">
-        <div className="text-center mb-12 sm:mb-16">
+        <div className="text-center mb-10 sm:mb-14">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
             {faq.kicker}
           </span>

@@ -31,7 +31,7 @@ export const Header = () => {
       }`}
     >
       <div className="relative z-20">
-        <nav className="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+        <nav className="flex items-center justify-between px-6 py-3 max-w-7xl mx-auto">
           {/* Logo */}
           <a
             href="#inicio"
@@ -40,7 +40,7 @@ export const Header = () => {
             <Image
               src="/images/brand/mao-com-duas-cartas.png"
               alt="Logo Vem de Tarot"
-              className="w-10 h-10 object-contain"
+              className="w-9 h-9 object-contain"
               width={544}
               height={680}
               style={{ objectFit: "contain" }}

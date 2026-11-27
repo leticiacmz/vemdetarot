@@ -8,22 +8,22 @@ import { whatsappLink } from "@/lib/utils";
 
 export const Consultations = () => {
   return (
-    <section id="consultas" className="bg-lilac-light/30 py-14 sm:py-24">
+    <section id="consultas" className="bg-lilac-light/30 py-12 sm:py-18">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-14 sm:mb-18">
+        <div className="text-center mb-12 sm:mb-16">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
             {consultationsSection.kicker}
           </span>
           <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-4 tracking-tighter">
             {consultationsSection.heading}
           </h2>
-          <p className="text-body-base text-slate-700 max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-body-base text-slate-700 max-w-2xl mx-auto mt-5 leading-relaxed">
             {consultationsSection.subheading}
           </p>
         </div>
 
         {/* Vertical stack of three modality boxes */}
-        <div className="space-y-6 sm:space-y-8 max-w-5xl mx-auto">
+        <div className="space-y-5 sm:space-y-7 max-w-5xl mx-auto">
           {consultations.map((modality) => {
             const whatsappHref = whatsappLink(
               contact.whatsapp,
@@ -35,8 +35,8 @@ export const Consultations = () => {
                 className="relative flex flex-col sm:flex-row rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden transition-all duration-300 hover:shadow-mystic"
               >
                 {/* Card content area — right side on desktop */}
-                <div className="p-6 sm:p-8 flex flex-col flex-1 text-right sm:text-left order-2 sm:order-2">
-                  <div className="flex items-end justify-between gap-2 mb-3 sm:items-start sm:justify-start">
+                <div className="p-5 sm:p-7 flex flex-col flex-1 text-right sm:text-left order-2 sm:order-2">
+                  <div className="flex items-end justify-between gap-2 mb-4 sm:items-start sm:justify-start">
                     <div className="flex flex-col">
                       <span className="text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-2.5 py-1 rounded-full border border-lavender/50">
                         {modality.tagline}
@@ -46,13 +46,13 @@ export const Consultations = () => {
                       </h3>
                     </div>
                   </div>
-                  <p className="text-body-sm text-slate-700 leading-relaxed mb-6">
+                  <p className="text-body-sm text-slate-700 leading-relaxed mb-5">
                     {modality.description}
                   </p>
 
                   {/* Options list */}
                   {modality.options.length > 0 && (
-                    <div className="mb-6">
+                    <div className="mb-5">
                       <span className="block text-xs font-body font-semibold text-slate-500 uppercase tracking-wider mb-2">
                         Opções disponíveis
                       </span>
@@ -69,7 +69,7 @@ export const Consultations = () => {
 
                   {/* Highlight */}
                   {modality.highlight && (
-                    <div className="mb-6 pl-4 border-l-2 border-purple-main bg-lilac-light/30 p-4 rounded-r-xl">
+                    <div className="mb-5 pl-4 border-l-2 border-purple-main bg-lilac-light/30 p-4 rounded-r-xl">
                       <p className="text-body-sm text-slate-700 leading-relaxed italic">
                         {modality.highlight}
                       </p>
@@ -130,7 +130,7 @@ export const Consultations = () => {
           })}
         </div>
 
-        <p className="text-center mt-12 text-xs text-slate-500">
+        <p className="text-center mt-10 text-xs text-slate-500">
           Os preços não são divulgados publicamente. Consulte os valores pelo WhatsApp.
         </p>
       </div>

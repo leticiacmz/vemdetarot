@@ -15,19 +15,17 @@ export const About = () => {
   return (
     <section
       id="sobre"
-      className="bg-white py-16 sm:py-24 lg:py-28"
+      className="bg-white py-14 sm:py-20 lg:py-24"
     >
       <div className="mx-auto w-full max-w-7xl px-6">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-14">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-12">
 
           {/* Fotografia e elementos decorativos — lado esquerdo */}
-          <div className="relative isolate mx-auto w-full max-w-[540px] lg:mx-0 lg:max-w-none">
+          <div className="relative isolate mx-auto w-full max-w-[520px] lg:mx-0 lg:max-w-none">
             {/* Iluminação atrás da fotografia */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-5 -z-10 rounded-[3rem] bg-gradient-to-br from-purple-main/15 via-violet/10 to-transparent blur-2xl"
-            />
-
+              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-purple-main/15 via-violet/10 to-transparent blur-2xl" />
             {/* Fotografia principal — fora de card, solta no fundo */}
             <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] shadow-mystic">
               <Image
@@ -35,9 +33,8 @@ export const About = () => {
                 alt={about.imageAlt}
                 fill
                 priority
-                sizes="(max-width: 1023px) 90vw, (max-width: 1279px) 42vw, 540px"
-                className="object-cover object-center illustration-hover"
-              />
+                sizes="(max-width: 1023px) 90vw, (max-width: 1279px) 42vw, 520px"
+                className="object-cover object-center illustration-hover" />
             </div>
 
             {/* Ramo superior direito */}
@@ -48,9 +45,7 @@ export const About = () => {
               width={108}
               height={137}
               sizes="108px"
-              className="pointer-events-none absolute -right-6 -top-6 z-20 h-24 w-20 select-none object-contain opacity-55"
-            />
-
+              className="pointer-events-none absolute -right-5 -top-5 z-20 h-20 w-16 select-none object-contain opacity-50" />
             {/* Ramo inferior esquerdo */}
             <Image
               src="/images/brand/ramo-esquerdo.png"
@@ -59,9 +54,7 @@ export const About = () => {
               width={107}
               height={137}
               sizes="107px"
-              className="pointer-events-none absolute -bottom-8 -left-7 z-20 h-24 w-20 select-none object-contain opacity-55"
-            />
-
+              className="pointer-events-none absolute -bottom-7 -left-6 z-20 h-20 w-16 select-none object-contain opacity-50" />
             {/* Estrelas e símbolos */}
             <Image
               src="/images/brand/estrelas-simbolos.png"
@@ -70,12 +63,11 @@ export const About = () => {
               width={70}
               height={470}
               sizes="70px"
-              className="pointer-events-none absolute -left-9 top-[15%] z-20 h-[200px] w-16 select-none object-contain opacity-35"
-            />
+              className="pointer-events-none absolute -left-8 top-[15%] z-20 h-[180px] w-14 select-none object-contain opacity-30" />
           </div>
 
           {/* Conteúdo textual — lado direito */}
-          <div className="min-w-0 w-full space-y-8 lg:py-4">
+          <div className="min-w-0 w-full space-y-7 lg:py-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-lavender/50 bg-lilac-light px-4 py-2 font-body text-xs font-medium text-purple-main">
               {about.kicker}
             </div>
@@ -84,7 +76,7 @@ export const About = () => {
               {about.heading}
             </h2>
 
-            <div className="w-full min-w-0 space-y-8">
+            <div className="w-full min-w-0 space-y-7">
               {about.body.map((paragraph, i) => (
                 <p
                   key={i}
@@ -99,21 +91,18 @@ export const About = () => {
               <Button
                 asChild
                 variant="gold"
-                size="lg"
+                size="sm"
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Phone
-                  className="mr-2 h-4 w-4"
-                  aria-hidden="true"
-                />
+                <Phone className="mr-2 h-4 w-4" aria-hidden="true" />
                 {about.cta}
               </Button>
 
               <Link
                 href="#consultas"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-purple-main px-6 py-3 font-body text-sm font-medium text-purple-main transition-colors hover:bg-purple-main hover:text-white focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-purple-main px-5 py-2.5 font-body text-sm font-medium text-purple-main transition-colors hover:bg-purple-main hover:text-white focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 Ver consultas
                 <span aria-hidden="true">→</span>

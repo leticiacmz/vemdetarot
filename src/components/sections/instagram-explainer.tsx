@@ -7,7 +7,7 @@ export const InstagramExplainer = () => {
   return (
     <section
       id="instagram-explainer"
-      className="py-14 sm:py-20 bg-white border-y border-lilac-light/50"
+      className="py-12 sm:py-16 bg-white border-y border-lilac-light/50"
     >
       <div className="max-w-3xl mx-auto px-6">
         <div className="relative rounded-2xl overflow-hidden shadow-card border border-lilac-light/60 bg-lilac-light/40">
@@ -15,7 +15,7 @@ export const InstagramExplainer = () => {
           <Image
             src="/images/brand/carta-temperanca.png"
             alt="Elemento decorativo carta Temperança"
-            className="absolute -right-4 -top-4 w-40 h-56 opacity-35 pointer-events-none"
+            className="absolute -right-3 -top-3 w-32 h-48 opacity-30 pointer-events-none"
             width={425}
             height={669}
             style={{ objectFit: "contain" }}
@@ -23,20 +23,20 @@ export const InstagramExplainer = () => {
           <Image
             src="/images/brand/sol.png"
             alt="Elemento solar decorativo"
-            className="absolute -left-4 -bottom-4 w-20 h-20 opacity-45 pointer-events-none"
+            className="absolute -left-3 -bottom-3 w-16 h-16 opacity-40 pointer-events-none"
             width={256}
             height={256}
             style={{ objectFit: "contain" }}
           />
 
-          <div className="relative z-10 p-8 sm:p-12 text-center">
+          <div className="relative z-10 p-6 sm:p-10 text-center">
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft mb-4 block">
               Conteúdo complementar
             </span>
-            <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-6">
+            <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-5">
               {instagramExplainer.title}
             </h2>
-            <p className="text-body-base text-slate-700 leading-relaxed mb-8 max-w-xl mx-auto">
+            <p className="text-body-base text-slate-700 leading-relaxed mb-7 max-w-xl mx-auto">
               {instagramExplainer.description}
             </p>
             <Link
@@ -50,7 +50,7 @@ export const InstagramExplainer = () => {
             </Link>
           </div>
         </div>
-        <p className="text-center mt-6 text-xs text-slate-500">
+        <p className="text-center mt-5 text-xs text-slate-500">
           Publicação no Instagram da profissional. Abre em uma nova aba.
         </p>
       </div>
