@@ -12,7 +12,7 @@ export const Footer = () => {
 
   return (
     <footer className="bg-purple-deep text-white border-t border-purple-dark">
-      <div className="max-w-7xl mx-auto px-6 py-12">
+      <div className="max-w-7xl mx-auto px-6 py-10 sm:py-14">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           {/* Brand */}
           <div className="md:col-span-4 space-y-4">
@@ -25,9 +25,7 @@ export const Footer = () => {
                 height={680}
                 style={{ objectFit: "contain" }}
               />
-              <span className="font-title text-xl font-bold tracking-tight">
-                Vem de Tarot
-              </span>
+              <span className="site-brand font-bold">Vem de Tarot</span>
             </div>
             <p className="text-lavender text-sm leading-relaxed max-w-xs">
               Consultas de tarô online, acolhedoras e profissionais.
@@ -57,7 +55,7 @@ export const Footer = () => {
 
           {/* Navigation */}
           <div className="md:col-span-3 space-y-3">
-            <h3 className="text-sm font-semibold text-gold-soft tracking-wide uppercase">
+            <h3 className="text-sm font-body font-semibold text-gold-soft tracking-wide uppercase">
               Navegação
             </h3>
             {navLinks.filter((link) => link.href !== "#inicio").map((link) => (
@@ -73,7 +71,7 @@ export const Footer = () => {
 
           {/* Contact */}
           <div className="md:col-span-5 space-y-4">
-            <h3 className="text-sm font-semibold text-gold-soft tracking-wide uppercase">
+            <h3 className="text-sm font-body font-semibold text-gold-soft tracking-wide uppercase">
               Contato
             </h3>
             <a
@@ -98,7 +96,7 @@ export const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-purple-dark/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-lilac-light/60">
+        <div className="mt-10 pt-8 border-t border-purple-dark/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-lilac-light/60">
           <p>{footerCopy.copyright}</p>
         </div>
       </div>

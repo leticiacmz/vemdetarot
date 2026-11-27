@@ -7,7 +7,7 @@ export const InstagramExplainer = () => {
   return (
     <section
       id="instagram-explainer"
-      className="py-16 sm:py-24 bg-white border-y border-lilac-light/50"
+      className="py-14 sm:py-20 bg-white border-y border-lilac-light/50"
     >
       <div className="max-w-3xl mx-auto px-6">
         <div className="relative rounded-2xl overflow-hidden shadow-card border border-lilac-light/60 bg-lilac-light/40">
@@ -15,7 +15,7 @@ export const InstagramExplainer = () => {
           <Image
             src="/images/brand/carta-temperanca.png"
             alt="Elemento decorativo carta Temperança"
-            className="absolute -right-6 -top-6 w-48 h-64 opacity-40 pointer-events-none"
+            className="absolute -right-4 -top-4 w-40 h-56 opacity-35 pointer-events-none"
             width={425}
             height={669}
             style={{ objectFit: "contain" }}
@@ -23,14 +23,14 @@ export const InstagramExplainer = () => {
           <Image
             src="/images/brand/sol.png"
             alt="Elemento solar decorativo"
-            className="absolute -left-6 -bottom-6 w-24 h-24 opacity-50 pointer-events-none"
+            className="absolute -left-4 -bottom-4 w-20 h-20 opacity-45 pointer-events-none"
             width={256}
             height={256}
             style={{ objectFit: "contain" }}
           />
 
           <div className="relative z-10 p-8 sm:p-12 text-center">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft mb-4 block">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft mb-4 block">
               Conteúdo complementar
             </span>
             <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-6">

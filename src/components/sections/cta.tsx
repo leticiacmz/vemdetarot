@@ -13,12 +13,12 @@ const whatsappHref = whatsappLink(
 
 export const CTA = () => {
   return (
-    <section className="py-20 sm:py-28 relative overflow-hidden">
+    <section className="py-20 sm:py-26 relative overflow-hidden">
       {/* Decorative gradient background */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-gradient-to-b from-purple-deep via-purple-dark to-purple-deep" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-violet/30 blur-[140px] pointer-events-none" />
-        <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[700px] h-[700px] rounded-full bg-gold-soft/20 blur-[120px] pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/25 blur-[120px] pointer-events-none" />
+        <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[600px] h-[600px] rounded-full bg-gold-soft/15 blur-[100px] pointer-events-none" />
       </div>
 
       {/* Decorative brand elements */}
@@ -26,7 +26,7 @@ export const CTA = () => {
 
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         <div className="text-center">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft/20 text-gold-soft text-xs font-medium border border-gold-soft/30 backdrop-blur-sm">
+          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft/20 text-gold-soft text-xs font-body font-medium border border-gold-soft/30 backdrop-blur-sm">
             {cta.kicker}
           </span>
           <h2 className="font-title text-title-3xl md:text-title-4xl font-bold text-white leading-tight tracking-tighter mt-4">

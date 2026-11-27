@@ -8,9 +8,9 @@ import { whatsappLink } from "@/lib/utils";
 
 export const Consultations = () => {
   return (
-    <section id="consultas" className="bg-lilac-light/30 py-16 sm:py-28">
+    <section id="consultas" className="bg-lilac-light/30 py-14 sm:py-24">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16 sm:mb-20">
+        <div className="text-center mb-14 sm:mb-18">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
             {consultationsSection.kicker}
           </span>
@@ -96,13 +96,13 @@ export const Consultations = () => {
                   </div>
                 </div>
 
-                {/* Card image area — left side on desktop, floating image */}
+                {/* Card image area — left side on desktop, floating illustration */}
                 <div className="sm:w-[35%] flex-shrink-0 relative overflow-hidden bg-transparent order-1 sm:order-1">
                   <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-8">
                     <Image
                       src={modality.image}
                       alt={modality.alt}
-                      className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 drop-shadow-[0_16px_32px_rgba(36,17,61,0.15)]"
+                      className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 drop-shadow-[0_16px_32px_rgba(36,17,61,0.15)] illustration-hover"
                       loading="lazy"
                       width={
                         modality.image.includes("carta-estrela")

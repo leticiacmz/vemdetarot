@@ -27,10 +27,10 @@ const howItWorks = {
 
 export const HowItWorks = () => {
   return (
-    <section id="como-funciona" className="py-16 sm:py-24 bg-bg-light">
+    <section id="como-funciona" className="py-14 sm:py-20 bg-bg-light">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16 sm:mb-20">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-medium border border-lavender/60 shadow-soft">
+        <div className="text-center mb-14 sm:mb-18">
+          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
             {howItWorks.kicker}
           </span>
           <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-4 tracking-tighter">
@@ -38,12 +38,13 @@ export const HowItWorks = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 sm:gap-12">
+        <div className="grid md:grid-cols-3 gap-8 sm:gap-10">
           {howItWorks.steps.map((step, i) => (
             <article
               key={step.number}
-              className="flex flex-col items-center text-center p-6 sm:p-8 rounded-2xl bg-white border border-lilac-light/60 shadow-card relative overflow-hidden"
+              className="relative flex flex-col items-center text-center p-6 sm:p-8 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
             >
+              {/* Decorative card image floating */}
               <Image
                 src={
                   i === 0
@@ -53,7 +54,7 @@ export const HowItWorks = () => {
                     : "/images/brand/carta-justica.png"
                 }
                 alt={`Elemento decorativo passo ${step.number}`}
-                className="absolute -top-10 -right-10 w-28 h-36 opacity-15 pointer-events-none"
+                className="absolute -top-8 -right-8 w-24 h-32 opacity-12 pointer-events-none illustration-hover"
                 width={i === 0 ? 507 : i === 1 ? 433 : 433}
                 height={i === 0 ? 793 : i === 1 ? 655 : 693}
                 style={{ objectFit: "contain" }}

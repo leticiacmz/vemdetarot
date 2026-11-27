@@ -45,7 +45,7 @@ export const Header = () => {
               height={680}
               style={{ objectFit: "contain" }}
             />
-            <span>Vem de Tarot</span>
+            <span className="site-brand">Vem de Tarot</span>
           </a>
 
           {/* Desktop nav */}
