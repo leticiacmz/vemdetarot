@@ -13,11 +13,11 @@ const whatsappHref = whatsappLink(
 
 export const CTA = () => {
   return (
-    <section className="py-20 sm:py-24 relative overflow-hidden">
+    <section className="py-20 sm:py-26 relative overflow-hidden">
       {/* Decorative gradient background */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-gradient-to-b from-purple-deep via-purple-dark to-purple-deep" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[640px] rounded-full bg-violet/20 blur-[110px] pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[640px] rounded-full bg-violet/25 blur-[120px] pointer-events-none" />
         <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[560px] h-[560px] rounded-full bg-gold-soft/12 blur-[90px] pointer-events-none" />
       </div>
 

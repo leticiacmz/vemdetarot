@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { ArrowDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { hero } from "@/data/content";
 import { contact } from "@/data/config";
@@ -14,17 +13,17 @@ export const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-[65vh] sm:min-h-[70vh] lg:min-h-[72vh] flex items-center justify-center bg-purple-deep text-white"
+      className="relative min-h-[65vh] sm:min-h-[70vh] lg:min-h-[75vh] flex items-center justify-center bg-purple-deep text-white overflow-hidden"
       aria-labelledby="hero-heading"
     >
-      {/* Decorative background glow — sutil e integrado */}
+      {/* Unified purple background with subtle glow */}
       <div className="absolute inset-0 -z-10">
         <div
           className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/20 blur-[140px] pointer-events-none" />
         <div
           className="absolute bottom-0 right-1/2 translate-x-1/2 w-[600px] h-[600px] rounded-full bg-purple-main/25 blur-[110px] pointer-events-none" />
         <div
-          className="absolute top-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-gold-soft/10 blur-[80px] pointer-events-none" />
+          className="absolute top-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-gold-soft/8 blur-[80px] pointer-events-none" />
       </div>
 
       <div className="relative z-10 w-full px-6 max-w-7xl mx-auto">
@@ -38,14 +37,14 @@ export const Hero = () => {
             </div>
             <h1
               id="hero-heading"
-              className="font-title text-title-3xl md:text-title-4xl font-bold text-purple-deep leading-tight tracking-tighter"
+              className="font-title text-title-3xl md:text-title-4xl font-bold text-white leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>
-            <p className="text-body-base text-slate-700 leading-relaxed max-w-lg">
+            <p className="text-body-base text-lilac-light leading-relaxed max-w-lg">
               {hero.subheadline}
             </p>
-            <p className="text-body-base text-slate-700 leading-relaxed mt-4 max-w-lg">
+            <p className="text-body-base text-lilac-light leading-relaxed mt-4 max-w-lg">
               {hero.subheadlineSecond}
             </p>
 
@@ -65,12 +64,12 @@ export const Hero = () => {
               </Button>
             </div>
 
-            <div className="flex items-center gap-3 mt-8 text-sm text-slate-500">
+            <div className="flex items-center gap-3 mt-8 text-sm text-slate-300">
               <span className="flex items-center gap-1">
                 <span className="w-2 h-2 rounded-full bg-purple-main animate-pulse" aria-hidden="true" />
                 Consultas online
               </span>
-              <span className="w-px h-4 bg-slate-300" aria-hidden="true" />
+              <span className="w-px h-4 bg-slate-500" aria-hidden="true" />
               <span>Atendimento pelo WhatsApp</span>
             </div>
           </div>
@@ -102,7 +101,7 @@ export const Hero = () => {
             <Image
               src="/images/brand/carta-estrela.png"
               alt={hero.imageAlt}
-              className="relative z-30 max-w-full max-h-full opacity-100 drop-shadow-[0_20px_40px_rgba(36,17,61,0.2)] mask-[linear-gradient(to_bottom,black,transparent_75%)] floating-card"
+              className="relative z-30 max-w-full max-h-full opacity-100 drop-shadow-[0_24px_48px_rgba(36,17,61,0.2)] mask-[linear-gradient(to_bottom,black,transparent_75%)] floating-card"
               priority
               width={375}
               height={596}
@@ -137,18 +136,6 @@ export const Hero = () => {
               style={{ objectFit: "contain" }}
             />
           </div>
-        </div>
-
-        <div className="mt-8 flex justify-center">
-          <a
-            href="#consultas"
-            className="flex flex-col items-center gap-2 text-slate-500 hover:text-purple-main transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
-          >
-            <ArrowDown className="w-5 h-5" aria-hidden="true" />
-            <span className="text-xs font-body font-medium uppercase tracking-wider">
-              Conhecer consultas
-            </span>
-          </a>
         </div>
       </div>
     </section>

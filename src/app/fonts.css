@@ -1,15 +1,15 @@
 
 /* ==========================================================================
    Vem de Tarot — Font faces
-   Abril Fatface: títulos e identidade da marca
+   Cormorant Garamond: títulos e identidade da marca
    Open Sans: textos gerais
    Arquivos servidos a partir de public/fonts/
    ========================================================================== */
 
-/* Abril Fatface — peso original 400 */
+/* Cormorant Garamond — peso original 400 */
 @font-face {
-  font-family: "Abril Fatface";
-  src: url("/fonts/AbrilFatface-Regular.ttf") format("truetype");
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/CormorantGaramond-Regular.ttf") format("truetype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;

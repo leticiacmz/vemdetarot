@@ -15,7 +15,7 @@ export const InstagramExplainer = () => {
           <Image
             src="/images/brand/carta-temperanca.png"
             alt="Elemento decorativo carta Temperança"
-            className="absolute -right-3 -top-3 w-32 h-48 opacity-30 pointer-events-none"
+            className="absolute -right-3 -top-3 w-32 h-48 opacity-30 pointer-events-none illustration-hover"
             width={425}
             height={669}
             style={{ objectFit: "contain" }}
@@ -23,7 +23,7 @@ export const InstagramExplainer = () => {
           <Image
             src="/images/brand/sol.png"
             alt="Elemento solar decorativo"
-            className="absolute -left-3 -bottom-3 w-16 h-16 opacity-40 pointer-events-none"
+            className="absolute -left-3 -bottom-3 w-16 h-16 opacity-40 pointer-events-none illustration-hover"
             width={256}
             height={256}
             style={{ objectFit: "contain" }}

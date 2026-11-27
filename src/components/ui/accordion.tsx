@@ -38,15 +38,13 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
             >
               <h3
                 id={`faq-title-${item.id}`}
-                className="font-title text-title-base font-bold text-purple-deep leading-snug tracking-tighter"
+                className="font-body text-title-base font-bold text-purple-deep leading-snug tracking-tighter"
               >
                 {item.title}
               </h3>
               <span
                 aria-hidden="true"
-                className={`w-6 h-6 shrink-0 transition-transform duration-300 ease-in-out ${
-                  expanded ? "rotate-180" : ""
-                } text-purple-main`}
+                className={`w-6 h-6 shrink-0 transition-transform duration-300 ease-in-out ${expanded ? "rotate-180" : ""} text-purple-main`}
               >
                 +
               </span>
@@ -61,7 +59,9 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
               <p
                 className="text-slate-700 leading-relaxed"
                 dangerouslySetInnerHTML={{
-                  __html: item.contentHtml ? item.content : item.content.replace(/\n/g, "<br />"),
+                  __html: item.contentHtml
+                    ? item.content
+                    : item.content.replace(/\n/g, "<br />"),
                 }}
               />
             </div>
