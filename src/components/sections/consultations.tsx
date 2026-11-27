@@ -96,7 +96,7 @@ export const Consultations = () => {
                   </div>
                 </div>
 
-                {/* Floating illustration — OUTSIDE the card */}
+                {/* Floating illustration — completely OUTSIDE the card */}
                 <div className="sm:w-[35%] flex-shrink-0 relative overflow-hidden bg-transparent order-1 sm:order-1">
                   <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-8">
                     <Image

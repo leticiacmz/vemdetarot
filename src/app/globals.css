@@ -36,8 +36,8 @@
   --shadow-card: 0 8px 24px -6px rgba(36, 17, 61, 0.08);
 
   /* Spacing — reduzido para escala mais compacta */
-  --space-section-y: 3rem;
-  --space-section-y-sm: 2rem;
+  --space-section-y: 2.5rem;
+  --space-section-y-sm: 1.5rem;
 
   /* Gradients */
   --gradient-mystic: linear-gradient(
@@ -88,7 +88,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5.5rem;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -145,7 +145,7 @@ h6 {
 
 /* Nome da marca no cabeçalho e rodapé */
 .site-brand {
-  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
   line-height: 1.05;
   letter-spacing: -0.01em;
   white-space: nowrap;
@@ -153,9 +153,9 @@ h6 {
 
 /* Títulos das seções — reduzidos e com tracking suave */
 .section-title {
-  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
   line-height: 1.12;
-  letter-spacing: 0;
+  letter-spacing: -0.005em;
 }
 
 /* Cormorant Garamond — tamanhos reduzidos e tracking suave */
@@ -164,47 +164,47 @@ h6 {
   font-size: 0.875rem;
   line-height: 1.15;
   font-weight: 400;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.008em;
 }
 
 .text-title-sm {
   font-family: var(--font-title);
-  font-size: 1.0625rem;
+  font-size: 1rem;
   line-height: 1.15;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 .text-title-base {
   font-family: var(--font-title);
-  font-size: 1.25rem;
+  font-size: 1.125rem;
   line-height: 1.15;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 .text-title-lg {
   font-family: var(--font-title);
-  font-size: 1.5rem;
+  font-size: 1.375rem;
   line-height: 1.12;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 .text-title-xl {
   font-family: var(--font-title);
-  font-size: 1.75rem;
+  font-size: 1.625rem;
   line-height: 1.1;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 .text-title-2xl {
   font-family: var(--font-title);
-  font-size: 2rem;
+  font-size: 1.875rem;
   line-height: 1.08;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 .text-title-3xl {
@@ -212,15 +212,15 @@ h6 {
   font-size: 2rem;
   line-height: 1.05;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 .text-title-4xl {
   font-family: var(--font-title);
-  font-size: clamp(2rem, 3vw, 2.75rem);
+  font-size: clamp(1.875rem, 3vw, 3rem);
   line-height: 1.02;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.004em;
 }
 
 /* ==========================================================================
@@ -338,14 +338,14 @@ nav a {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-6px);
+    transform: translateY(-5px);
   }
 }
 
 @keyframes fade-in-up {
   0% {
     opacity: 0;
-    transform: translateY(15px);
+    transform: translateY(12px);
   }
   100% {
     opacity: 1;
@@ -382,8 +382,8 @@ nav a {
 }
 
 .card-hover:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 16px 32px -10px rgba(36, 17, 61, 0.12);
+  transform: translateY(-2.5px);
+  box-shadow: 0 14px 28px -10px rgba(36, 17, 61, 0.1);
 }
 
 /* Hover para ilustrações */
@@ -392,12 +392,13 @@ nav a {
 }
 
 .illustration-hover:hover {
-  transform: scale(1.02) rotate(0.5deg);
+  transform: scale(1.015) rotate(0.4deg);
 }
 
-/* Transições suaves entre seções - gradientes que se misturam */
+/* Transições suaves entre seções - gradientes sutis */
 .section-continuous {
   position: relative;
+  overflow: hidden;
 }
 
 .section-continuous::after {
@@ -407,7 +408,7 @@ nav a {
   z-index: 0;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 0.8s ease;
+  transition: opacity 0.7s ease;
 }
 
 /* Botões menores e mais delicados */
