@@ -36,7 +36,7 @@ export const Consultations = () => {
               >
                 {/* Card content area — right side on desktop */}
                 <div className="p-5 sm:p-7 flex flex-col flex-1 text-right sm:text-left order-2 sm:order-2">
-                  <div className="flex items-end justify-between gap-2 mb-4 sm:items-start sm:justify-start">
+                  <div className="flex items-end justify-between gap-2 mb-3 sm:items-start sm:justify-start">
                     <div className="flex flex-col">
                       <span className="text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-2.5 py-1 rounded-full border border-lavender/50">
                         {modality.tagline}
@@ -96,7 +96,7 @@ export const Consultations = () => {
                   </div>
                 </div>
 
-                {/* Card image area — left side on desktop, floating illustration */}
+                {/* Card image area — floating illustration OUTSIDE card */}
                 <div className="sm:w-[35%] flex-shrink-0 relative overflow-hidden bg-transparent order-1 sm:order-1">
                   <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-8">
                     <Image

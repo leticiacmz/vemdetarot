@@ -81,22 +81,22 @@ export const Header = () => {
           </div>
 
           {/* Desktop CTA - single clickable scheduling button */}
-          <a
-            href={whatsappLink(
-              contact.whatsapp,
-              "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
-            )}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex flex-col items-start gap-1 text-right"
-          >
-            <span className="font-title text-title-sm font-normal text-purple-deep tracking-tighter leading-none">
+          <div className="flex flex-col items-center gap-1 text-right">
+            <span className="font-title text-title-xs font-normal text-purple-deep tracking-tighter leading-none">
               Agende sua consulta
             </span>
-            <span className="text-xs font-medium text-purple-main underline underline-offset-4 hover:text-purple-dark transition-colors focus-visible:underline">
+            <a
+              href={whatsappLink(
+                contact.whatsapp,
+                "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
+              )}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-1 px-4 py-2 text-sm font-body font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
+            >
               WhatsApp
-            </span>
-          </a>
+            </a>
+          </div>
 
           {/* Mobile menu button */}
           <button
