@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
@@ -15,26 +16,28 @@ export const About = () => {
   return (
     <section
       id="sobre"
-      className="bg-white py-14 sm:py-20 lg:py-24"
+      className="section-fade-to-light bg-white pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24"
     >
       <div className="mx-auto w-full max-w-7xl px-6">
-        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-12">
-
-          {/* Fotografia e elementos decorativos — lado esquerdo */}
-          <div className="relative isolate mx-auto w-full max-w-[520px] lg:mx-0 lg:max-w-none">
+		<div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-6">
+          {/* Fotografia e elementos decorativos */}
+          <div className="relative isolate mx-auto w-full max-w-[390px] lg:sticky lg:top-28 lg:mx-0 lg:ml-8">
             {/* Iluminação atrás da fotografia */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-purple-main/15 via-violet/10 to-transparent blur-2xl" />
-            {/* Fotografia principal — fora de card, solta no fundo */}
+              className="pointer-events-none absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-purple-main/15 via-violet/10 to-transparent blur-2xl"
+            />
+
+            {/* Fotografia principal */}
             <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] shadow-mystic">
               <Image
                 src="/images/brand/rosana-tarologa.jpg"
                 alt={about.imageAlt}
                 fill
                 priority
-                sizes="(max-width: 1023px) 90vw, (max-width: 1279px) 42vw, 520px"
-                className="object-cover object-center illustration-hover" />
+                sizes="(max-width: 1023px) 90vw, 390px"
+                className="object-cover object-center illustration-hover"
+              />
             </div>
 
             {/* Ramo superior direito */}
@@ -45,7 +48,9 @@ export const About = () => {
               width={108}
               height={137}
               sizes="108px"
-              className="pointer-events-none absolute -right-5 -top-5 z-20 h-20 w-16 select-none object-contain opacity-50" />
+              className="pointer-events-none absolute -right-5 -top-5 z-20 h-20 w-16 select-none object-contain opacity-50"
+            />
+
             {/* Ramo inferior esquerdo */}
             <Image
               src="/images/brand/ramo-esquerdo.png"
@@ -54,7 +59,9 @@ export const About = () => {
               width={107}
               height={137}
               sizes="107px"
-              className="pointer-events-none absolute -bottom-7 -left-6 z-20 h-20 w-16 select-none object-contain opacity-50" />
+              className="pointer-events-none absolute -bottom-7 -left-6 z-20 h-20 w-16 select-none object-contain opacity-50"
+            />
+
             {/* Estrelas e símbolos */}
             <Image
               src="/images/brand/estrelas-simbolos.png"
@@ -63,10 +70,11 @@ export const About = () => {
               width={70}
               height={470}
               sizes="70px"
-              className="pointer-events-none absolute -left-8 top-[15%] z-20 h-[180px] w-14 select-none object-contain opacity-30" />
+              className="pointer-events-none absolute -left-8 top-[15%] z-20 h-[180px] w-14 select-none object-contain opacity-30"
+            />
           </div>
 
-          {/* Conteúdo textual — lado direito */}
+          {/* Conteúdo textual */}
           <div className="min-w-0 w-full space-y-7 lg:py-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-lavender/50 bg-lilac-light px-4 py-2 font-body text-xs font-medium text-purple-main">
               {about.kicker}

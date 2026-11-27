@@ -1,87 +1,113 @@
+
 import Image from "next/image";
 import { consultationsSection } from "@/data/content";
-import { consultations } from "@/data/consultations";
-import { pricePlaceholder } from "@/data/consultations";
+import { consultations, pricePlaceholder } from "@/data/consultations";
 import { contact } from "@/data/config";
 import { Button } from "@/components/ui/button";
 import { whatsappLink } from "@/lib/utils";
 
 export const Consultations = () => {
   return (
-    <section id="consultas" className="bg-lilac-light/30 py-12 sm:py-18">
+    <section
+      id="consultas"
+      className="relative isolate bg-lilac-light/30 pt-10 pb-12 sm:pt-14 sm:pb-18 after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-5 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-white"
+    >
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-12 sm:mb-16">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
             {consultationsSection.kicker}
           </span>
+
           <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-4 tracking-tighter">
             {consultationsSection.heading}
           </h2>
+
           <p className="text-body-base text-slate-700 max-w-2xl mx-auto mt-5 leading-relaxed">
             {consultationsSection.subheading}
           </p>
         </div>
 
-        {/* Vertical stack of three modality boxes */}
-        <div className="space-y-5 sm:space-y-7 max-w-5xl mx-auto">
+        <div className="space-y-8 sm:space-y-10 max-w-5xl mx-auto">
           {consultations.map((modality) => {
             const whatsappHref = whatsappLink(
               contact.whatsapp,
               modality.whatsappMessage,
             );
+
+            const imageDimensions = modality.image.includes("carta-estrela")
+              ? { width: 417, height: 662 }
+              : modality.image.includes("carta-forca")
+                ? { width: 452, height: 706 }
+                : { width: 434, height: 689 };
+
             return (
-              <article
+              <div
                 key={modality.id}
-                className="relative flex flex-col sm:flex-row rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden transition-all duration-300 hover:shadow-mystic"
+                className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6"
               >
-                {/* Card content area — right side on desktop */}
-                <div className="p-5 sm:p-7 flex flex-col flex-1 text-right sm:text-left order-2 sm:order-2">
-                  <div className="flex items-end justify-between gap-2 mb-3 sm:items-start sm:justify-start">
-                    <div className="flex flex-col">
-                      <span className="text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-2.5 py-1 rounded-full border border-lavender/50">
-                        {modality.tagline}
-                      </span>
-                      <h3 className="font-title text-title-base sm:text-title-lg font-bold text-purple-deep leading-tight tracking-tighter mt-1.5">
-                        {modality.name}
-                      </h3>
-                    </div>
+                {/* Independent illustration */}
+                <div className="relative w-full sm:w-[30%] sm:flex-shrink-0 h-[190px] sm:h-[340px] flex items-center justify-center">
+                  <Image
+                    src={modality.image}
+                    alt={modality.alt}
+                    width={imageDimensions.width}
+                    height={imageDimensions.height}
+                    loading="lazy"
+                    className="w-full h-full object-contain drop-shadow-[0_16px_28px_rgba(36,17,61,0.16)] illustration-hover"
+                  />
+                </div>
+
+                {/* Consultation information */}
+                <article className="w-full min-w-0 flex-1 rounded-2xl bg-white border border-lilac-light/60 shadow-card p-5 sm:p-7 transition-shadow duration-300 hover:shadow-mystic">
+                  <div className="text-center mb-5">
+                    <span className="inline-flex text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-3 py-1 rounded-full border border-lavender/50">
+                      {modality.tagline}
+                    </span>
+
+                    <h3 className="font-title text-title-base sm:text-title-lg font-bold text-purple-deep leading-tight tracking-tighter mt-2">
+                      {modality.name}
+                    </h3>
                   </div>
-                  <p className="text-body-sm text-slate-700 leading-relaxed mb-5">
-                    {modality.description}
-                  </p>
 
-                  {/* Options list */}
-                  {modality.options.length > 0 && (
-                    <div className="mb-5">
-                      <span className="block text-xs font-body font-semibold text-slate-500 uppercase tracking-wider mb-2">
-                        Opções disponíveis
-                      </span>
-                      <ul className="space-y-1.5">
-                        {modality.options.map((option, i) => (
-                          <li key={i} className="flex items-center gap-2.5 text-sm font-body leading-relaxed">
-                            <span className="w-2 h-2 rounded-full bg-purple-main shrink-0" />
-                            {option}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
+                  <div className="text-left">
+                    <p className="text-body-sm text-slate-700 leading-relaxed mb-5">
+                      {modality.description}
+                    </p>
 
-                  {/* Highlight */}
-                  {modality.highlight && (
-                    <div className="mb-5 pl-4 border-l-2 border-purple-main bg-lilac-light/30 p-4 rounded-r-xl">
-                      <p className="text-body-sm text-slate-700 leading-relaxed italic">
-                        {modality.highlight}
-                      </p>
-                    </div>
-                  )}
+                    {modality.options.length > 0 && (
+                      <div className="mb-5">
+                        <span className="block text-xs font-body font-semibold text-slate-500 uppercase tracking-wider mb-2">
+                          Opções disponíveis
+                        </span>
 
-                  <div className="mt-auto pt-6 border-t border-lilac-light/50">
-                    <div className="flex items-baseline gap-2 mb-3">
-                      <span className="font-title text-title-xl font-bold text-purple-deep">
-                        {pricePlaceholder}
-                      </span>
-                    </div>
+                        <ul className="space-y-1.5">
+                          {modality.options.map((option, index) => (
+                            <li
+                              key={index}
+                              className="flex items-center gap-2.5 text-sm font-body leading-relaxed text-slate-700"
+                            >
+                              <span className="w-2 h-2 rounded-full bg-purple-main shrink-0" />
+                              {option}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {modality.highlight && (
+                      <div className="mb-5 pl-4 border-l-2 border-purple-main bg-lilac-light/30 p-4 rounded-r-xl">
+                        <p className="text-body-sm text-slate-700 leading-relaxed italic">
+                          {modality.highlight}
+                        </p>
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="mt-6 pt-5 border-t border-lilac-light/50">
+                    <p className="font-title text-title-lg sm:text-title-xl font-bold text-purple-deep mb-3">
+                      {pricePlaceholder}
+                    </p>
+
                     <Button
                       asChild
                       variant="default"
@@ -94,44 +120,15 @@ export const Consultations = () => {
                       Conversar pelo WhatsApp
                     </Button>
                   </div>
-                </div>
-
-                {/* Floating illustration — OUTSIDE the card */}
-                <div className="sm:w-[35%] flex-shrink-0 relative overflow-hidden bg-transparent order-1 sm:order-1">
-                  <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-8">
-                    <Image
-                      src={modality.image}
-                      alt={modality.alt}
-                      className="w-full h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 drop-shadow-[0_16px_32px_rgba(36,17,61,0.15)] illustration-hover"
-                      loading="lazy"
-                      width={
-                        modality.image.includes("carta-estrela")
-                          ? 417
-                          : modality.image.includes("carta-forca")
-                            ? 452
-                            : 434
-                      }
-                      height={
-                        modality.image.includes("carta-estrela")
-                          ? 662
-                          : modality.image.includes("carta-forca")
-                            ? 706
-                            : 689
-                      }
-                      style={{
-                        maskImage:
-                          "linear-gradient(to bottom, black 60%, transparent 100%)",
-                      }}
-                    />
-                  </div>
-                </div>
-              </article>
+                </article>
+              </div>
             );
           })}
         </div>
 
         <p className="text-center mt-10 text-xs text-slate-500">
-          Os preços não são divulgados publicamente. Consulte os valores pelo WhatsApp.
+          Os preços não são divulgados publicamente. Consulte os valores pelo
+          WhatsApp.
         </p>
       </div>
     </section>

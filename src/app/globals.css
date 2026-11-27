@@ -1,3 +1,4 @@
+
 /* ==========================================================================
    Vem de Tarot — Design System
    Identidade: Cormorant Garamond + Open Sans
@@ -35,7 +36,7 @@
   --shadow-mystic: 0 20px 40px -15px rgba(137, 85, 216, 0.18);
   --shadow-card: 0 8px 24px -6px rgba(36, 17, 61, 0.08);
 
-  /* Spacing — reduzido para escala mais compacta */
+  /* Spacing */
   --space-section-y: 3rem;
   --space-section-y-sm: 2rem;
 
@@ -151,14 +152,14 @@ h6 {
   white-space: nowrap;
 }
 
-/* Títulos das seções — reduzidos e com tracking suave */
+/* Títulos das seções */
 .section-title {
   font-size: clamp(1.6rem, 2.8vw, 2.4rem);
   line-height: 1.12;
   letter-spacing: 0;
 }
 
-/* Cormorant Garamond — tamanhos reduzidos e tracking suave */
+/* Cormorant Garamond — tamanhos */
 .text-title-xs {
   font-family: var(--font-title);
   font-size: 0.875rem;
@@ -395,20 +396,46 @@ nav a {
   transform: scale(1.02) rotate(0.5deg);
 }
 
-/* Transições suaves entre seções - gradientes que se misturam */
-.section-continuous {
-  position: relative;
+/* ==========================================================================
+   TRANSIÇÕES ENTRE SEÇÕES
+   Gradientes curtos, discretos e atrás do conteúdo.
+   ========================================================================== */
+
+.section-fade-to-white {
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 22px),
+    #FFFFFF 100%
+  );
 }
 
-.section-continuous::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.8s ease;
+.section-fade-to-light {
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 22px),
+    #FAF7FF 100%
+  );
 }
+
+.section-fade-to-dark {
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 22px),
+    #24113D 100%
+  );
+}
+
+.section-fade-to-consultations {
+  background-image: linear-gradient(
+    to bottom,
+    transparent calc(100% - 22px),
+    #F5F0FC 100%
+  );
+}
+
+/* ==========================================================================
+   ELEMENTOS AUXILIARES
+   ========================================================================== */
 
 /* Botões menores e mais delicados */
 .btn-sm {
