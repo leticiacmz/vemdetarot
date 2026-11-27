@@ -23,3 +23,21 @@
   font-weight: 400;
   font-display: swap;
 }
+
+/* Open Sans — peso Medium 500 */
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+/* Open Sans — peso SemiBold 600 */
+@font-face {
+  font-family: "Open Sans";
+  src: url("/fonts/OpenSans-SemiBold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
