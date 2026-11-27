@@ -15,7 +15,7 @@ export const About = () => {
   return (
     <section
       id="sobre"
-      className="bg-white py-12 sm:py-20 lg:py-24"
+      className="bg-white py-14 sm:py-20 lg:py-24"
     >
       <div className="mx-auto w-full max-w-7xl px-6">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-12">
@@ -80,7 +80,7 @@ export const About = () => {
               {about.body.map((paragraph, i) => (
                 <p
                   key={i}
-                  className="w-full font-body text-sm sm:text-base text-slate-700 leading-relaxed"
+                  className="w-full font-body text-body-base text-slate-700 leading-relaxed sm:text-base"
                 >
                   {paragraph}
                 </p>

@@ -13,22 +13,22 @@ export const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative isolate min-h-[65vh] sm:min-h-[70vh] lg:min-h-[72vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white"
+      className="relative min-h-[65vh] sm:min-h-[70vh] lg:min-h-[75vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white"
       aria-labelledby="hero-heading"
     >
-      {/* Background unificado — roxo profundo com iluminação sutil em todo o site */}
+      {/* Unified purple background glow */}
       <div className="absolute inset-0 -z-10">
         <div
-          className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/15 blur-[140px] pointer-events-none" />
+          className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/20 blur-[140px] pointer-events-none" />
         <div
-          className="absolute bottom-0 right-1/2 translate-x-1/2 w-[600px] h-[600px] rounded-full bg-purple-main/20 blur-[110px] pointer-events-none" />
+          className="absolute bottom-0 right-1/2 translate-x-1/2 w-[600px] h-[600px] rounded-full bg-purple-main/25 blur-[110px] pointer-events-none" />
         <div
           className="absolute top-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-gold-soft/8 blur-[80px] pointer-events-none" />
       </div>
 
       <div className="relative z-10 w-full px-6 max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          {/* Conteúdo textual */}
+          {/* Text content */}
           <div className="space-y-5 lg:space-y-7 max-w-lg lg:max-w-none">
             <div
               className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-body font-medium border border-lavender/50"
@@ -74,28 +74,14 @@ export const Hero = () => {
             </div>
           </div>
 
-          {/* Composição de cartas sobrepostas e flutuantes — fora de qualquer card */}
+          {/* Visual content — brand imagery imersiva */}
           <div className="relative h-[440px] sm:h-[520px] lg:h-[600px] flex items-center justify-center overflow-hidden">
-            {/* Névoa roxa atrás das cartas */}
+            {/* Efeito névoa roxa atrás das cartas */}
             <div className="absolute inset-0 -z-1 bg-gradient-to-b from-purple-main/25 via-violet/10 to-transparent" />
             <div
               className="absolute top-1/4 left-1/6 w-[480px] h-[480px] rounded-full bg-violet/15 blur-[120px] pointer-events-none" />
             <div
               className="absolute bottom-1/4 right-1/6 w-[400px] h-[400px] rounded-full bg-purple-main/15 blur-[90px] pointer-events-none" />
-
-            {/* Carta terciária: O Enforcado — discretamente atrás, menor */}
-            <Image
-              src="/images/brand/carta-enforcado.png"
-              alt="Carta de tarot O Enforcado — elemento terciário"
-              className="relative z-15 max-w-full max-h-full opacity-70 mask-[linear-gradient(to_bottom,black,transparent_50%)] floating-card"
-              width={220}
-              height={350}
-              style={{
-                objectFit: "contain",
-                transform: "rotate(-12deg)",
-                transformOrigin: "center",
-              }}
-            />
 
             {/* Carta secundária: A Torre — atrás, menor, rotação */}
             <Image
@@ -103,7 +89,7 @@ export const Hero = () => {
               alt="Carta de tarot A Torre — elemento secundário"
               className="relative z-20 max-w-full max-h-full opacity-80 mask-[linear-gradient(to_bottom,black,transparent_65%)] floating-card"
               width={300}
-              height={532}
+              height={478}
               style={{
                 objectFit: "contain",
                 transform: "rotate(-6deg)",
@@ -122,6 +108,20 @@ export const Hero = () => {
               style={{
                 objectFit: "contain",
                 transform: "rotate(2deg)",
+                transformOrigin: "center",
+              }}
+            />
+
+            {/* Carta terciária: O Enforcado — discretamente atrás, menor */}
+            <Image
+              src="/images/brand/carta-enforcado.png"
+              alt="Carta de tarot O Enforcado — elemento terciário"
+              className="relative z-15 max-w-full max-h-full opacity-70 mask-[linear-gradient(to_bottom,black,transparent_50%)] floating-card"
+              width={220}
+              height={350}
+              style={{
+                objectFit: "contain",
+                transform: "rotate(-12deg)",
                 transformOrigin: "center",
               }}
             />
