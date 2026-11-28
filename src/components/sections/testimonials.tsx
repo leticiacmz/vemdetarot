@@ -57,7 +57,7 @@ export const Testimonials = () => {
             {testimonialImages.map((src, index) => (
               <CarouselItem
                 key={src}
-                className="basis-full sm:basis-1/2 lg:basis-1/3"
+                className="basis-full sm:basis-1/2 lg:basis-1/2"
               >
                 <div className="relative h-[360px] sm:h-[400px] lg:h-[440px]">
                   <Image

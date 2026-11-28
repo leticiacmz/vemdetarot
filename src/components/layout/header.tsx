@@ -102,7 +102,7 @@ export const Header = () => {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-purple-main px-5 py-2 text-sm font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center rounded-full bg-purple-main px-4 py-1.5 text-sm font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               WhatsApp
             </a>
@@ -169,7 +169,7 @@ export const Header = () => {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full bg-purple-main px-7 py-3 text-sm font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="inline-flex items-center justify-center rounded-full bg-purple-main px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 WhatsApp

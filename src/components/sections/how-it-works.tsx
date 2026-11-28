@@ -38,11 +38,11 @@ export const HowItWorks = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
           {howItWorks.steps.map((step, i) => (
             <article
               key={step.number}
-              className="relative flex flex-col items-center text-center p-5 sm:p-7 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
+              className="relative flex flex-col items-center text-center p-4 sm:p-6 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
             >
               {/* Decorative card image floating */}
               <Image
