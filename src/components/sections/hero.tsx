@@ -69,7 +69,7 @@ export const Hero = () => {
             <div className="flex items-center gap-3 mt-6 text-sm text-slate-300">
               <span className="flex items-center gap-1">
                 <span
-                  className="w-2 h-2 rounded-full bg-purple-main animate-pulse"
+                  className="w-2 h-2 rounded-full bg-green-500 animate-pulse"
                   aria-hidden="true"
                 />
                 Consultas online

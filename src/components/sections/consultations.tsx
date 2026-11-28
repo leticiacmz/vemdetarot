@@ -106,10 +106,10 @@ export const Consultations = () => {
                   <div className="mt-6 pt-5 border-t border-lilac-light/50">
                     {modality.id === "tiragens-fixas" ? (
                       <>
-                        <p className="font-title text-title-lg font-bold text-purple-deep mb-3">
+                        <p className="font-title text-title-base font-bold text-purple-deep mb-5">
                           {pricePlaceholder}
                         </p>
-                        <p className="text-xs text-slate-500 mt-2">
+                        <p className="text-xs text-slate-500 mt-3">
                           Pagamento pode ser feito por Pix, PayPal ou cartão de
                           crédito, com acréscimo da taxa da administradora.
                         </p>
@@ -128,7 +128,7 @@ export const Consultations = () => {
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto"
+                      className="mt-3 w-full sm:w-auto"
                     >
                       Conversar pelo WhatsApp
                     </Button>

@@ -9,7 +9,7 @@ export const InstagramExplainer = () => {
       id="instagram-explainer"
       className="py-12 sm:py-16 bg-white border-y border-lilac-light/50"
     >
-      <div className="max-w-3xl mx-auto px-6">
+      <div className="max-w-4xl mx-auto px-6">
         <div className="relative rounded-2xl overflow-hidden shadow-card border border-lilac-light/60 bg-lilac-light/40">
           {/* Decorative element */}
           <Image
