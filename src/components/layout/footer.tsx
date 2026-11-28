@@ -12,10 +12,10 @@ export const Footer = () => {
   return (
     <footer className="bg-purple-deep text-white border-t border-purple-dark">
       <div className="max-w-7xl mx-auto px-6 py-8 sm:py-14">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
+        <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between md:gap-12">
           {/* Brand */}
-          <div className="md:col-span-4 space-y-4">
-            <div className="flex items-center justify-center gap-2">
+          <div className="space-y-4">
+            <div className="flex items-center gap-2">
               <Image
                 src="/images/brand/mao-com-duas-cartas.png"
                 alt="Logo Vem de Tarot"
@@ -26,56 +26,57 @@ export const Footer = () => {
               />
               <span className="site-brand font-bold">Vem de Tarot</span>
             </div>
-            <p className="text-lavender text-sm leading-relaxed text-center max-w-xs">
+            <p className="text-lavender text-sm leading-relaxed max-w-xs">
               Consultas de tarô online, acolhedoras e profissionais.
             </p>
-            <div className="flex gap-4 mt-4 justify-center">
-              <a
-                href={socialLinks.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full bg-purple-dark flex items-center justify-center text-white hover:bg-gold-soft hover:text-purple-deep transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
-                aria-label="Instagram"
-              >
-                <svg
-                  className="w-5 h-5"
-                  aria-hidden="true"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  viewBox="0 0 24 24"
-                >
-                  <rect width="20" height="20" x="2" y="2" rx="5" />
-                  <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01" />
-                </svg>
-              </a>
-            </div>
           </div>
 
-          {/* Contact */}
-          <div className="md:col-span-5 space-y-4">
-            <h3 className="text-sm font-body font-semibold text-gold-soft tracking-wide uppercase">
-              Contato
-            </h3>
+          {/* Contact and Instagram */}
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-6 md:shrink-0">
+            <div className="space-y-4">
+              <h3 className="text-sm font-body font-semibold text-gold-soft tracking-wide uppercase">
+                Contato
+              </h3>
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-body flex items-center gap-3 text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
+              >
+                <Phone className="w-5 h-5" aria-hidden="true" />
+                <span>{contact.whatsapp}</span>
+              </a>
+              <a
+                href={`mailto:${contact.email}`}
+                className="font-body flex items-center gap-3 text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
+              >
+                <Mail className="w-5 h-5" aria-hidden="true" />
+                <span>{contact.email}</span>
+              </a>
+              <p className="text-xs text-lilac-light/70">
+                {contact.city} • Consultas online
+              </p>
+            </div>
+
             <a
-              href={whatsappHref}
+              href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-body flex items-center gap-3 text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="w-10 h-10 shrink-0 rounded-full bg-purple-dark flex items-center justify-center text-white hover:bg-gold-soft hover:text-purple-deep transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
+              aria-label="Instagram"
             >
-              <Phone className="w-5 h-5" aria-hidden="true" />
-              <span>{contact.whatsapp}</span>
+              <svg
+                className="w-5 h-5"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                viewBox="0 0 24 24"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01" />
+              </svg>
             </a>
-            <a
-              href={`mailto:${contact.email}`}
-              className="font-body flex items-center gap-3 text-sm text-lilac-light hover:text-white transition-colors focus-visible:outline-gold-soft focus-visible:outline-2 focus-visible:outline-offset-2"
-            >
-              <Mail className="w-5 h-5" aria-hidden="true" />
-              <span>{contact.email}</span>
-            </a>
-            <p className="text-xs text-lilac-light/70">
-              {contact.city} • Consultas online
-            </p>
           </div>
         </div>
 

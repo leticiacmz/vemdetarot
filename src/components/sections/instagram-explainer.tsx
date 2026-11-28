@@ -30,9 +30,6 @@ export const InstagramExplainer = () => {
           />
 
           <div className="relative z-10 p-6 sm:p-10 text-center">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft mb-4 block">
-              Conteúdo complementar
-            </span>
             <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-5">
               {instagramExplainer.title}
             </h2>
@@ -47,9 +44,6 @@ export const InstagramExplainer = () => {
             </Link>
           </div>
         </div>
-        <p className="text-center mt-5 text-xs text-slate-500">
-          Publicação no Instagram da profissional. Abre em uma nova aba.
-        </p>
       </div>
     </section>
   );

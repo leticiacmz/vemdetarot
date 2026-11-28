@@ -52,7 +52,7 @@ export const CTA = () => {
           </Button>
           <Link
             href="#consultas"
-            className="flex items-center justify-center gap-2 px-7 py-3 text-sm font-body font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex h-8 items-center justify-center gap-2 px-3 text-xs font-body font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             Ver consultas <span aria-hidden="true">→</span>
           </Link>
