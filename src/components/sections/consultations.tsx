@@ -104,16 +104,17 @@ export const Consultations = () => {
                   </div>
 
                   <div className="mt-6 pt-5 border-t border-lilac-light/50">
-                    <p className="font-title text-title-lg sm:text-title-xl font-bold text-purple-deep mb-3">
-                      {pricePlaceholder}
-                    </p>
-                    {modality.id === "tiragem-por-tempo" && (
-                      <div className="space-y-1 mt-2">
-                        <p className="text-body-xs text-slate-500 font-medium">entre 5 e 7 perguntas*</p>
-                        <p className="text-body-xs text-slate-500 font-medium">entre 5 e 10 perguntas*</p>
-                        <p className="text-body-xs text-slate-500 font-medium">em torno de 12 a 14 perguntas*</p>
-                      </div>
+                    {modality.id === "tiragens-fixas" ? (
+                      <p className="font-title text-title-lg sm:text-title-xl font-bold text-purple-deep mb-3">
+                        {pricePlaceholder}
+                      </p>
+                    ) : (
+                      <p className="text-body-xs text-slate-500 mb-4">
+                        Pagamento pode ser feito por Pix, PayPal ou cartão de
+                        crédito, com acréscimo da taxa da administradora.
+                      </p>
                     )}
+
                     <Button
                       asChild
                       variant="default"
@@ -131,11 +132,6 @@ export const Consultations = () => {
             );
           })}
         </div>
-
-        <p className="text-center mt-10 text-xs text-slate-500">
-          Os preços não são divulgados publicamente. Consulte os valores pelo
-          WhatsApp.
-        </p>
       </div>
     </section>
   );

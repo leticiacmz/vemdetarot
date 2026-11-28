@@ -25,7 +25,11 @@ export const consultations: ConsultationModality[] = [
     tagline: "Foco em questões pontuais",
     description:
       "Uma leitura objetiva para esclarecer dúvidas e explorar questões específicas da sua vida.",
-    options: ["1 pergunta", "2 perguntas", "3 perguntas"],
+    options: [
+      "1 pergunta — R$ 70,00",
+      "2 perguntas — R$ 90,00",
+      "3 perguntas — R$ 120,00",
+    ],
     highlight: "Ideal para quem busca respostas mais direcionadas.",
     whatsappMessage:
       "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de perguntas avulsas (1, 2 ou 3 perguntas).",
@@ -39,12 +43,10 @@ export const consultations: ConsultationModality[] = [
     description:
       "Uma leitura mais aprofundada, em que você escolhe a duração e pode explorar diferentes questões no seu ritmo.",
     options: [
-      "30 minutos — em média, até 6 perguntas",
-      "40 minutos — em média, até 10 perguntas",
-      "1 hora — em média, 12 a 14 perguntas",
+      "30 minutos — R$ 170,00",
+      "40 minutos — R$ 220,00",
+      "60 minutos — R$ 280,00",
     ],
-    highlight:
-      "As quantidades são estimativas, não limites. Organize suas perguntas por prioridade e aproveite o tempo para explorar os assuntos mais importantes para você.",
     whatsappMessage:
       "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de tiragem por tempo (30, 40 ou 60 minutos).",
     image: "/images/brand/carta-forca.png",

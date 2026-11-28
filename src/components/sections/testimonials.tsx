@@ -36,9 +36,6 @@ export const Testimonials = () => {
           <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight tracking-tighter mt-4">
             {testimonials.heading}
           </h2>
-          <p className="text-body-base text-slate-600 leading-relaxed mt-4">
-            {testimonials.note}
-          </p>
         </div>
 
         <Carousel
@@ -49,7 +46,7 @@ export const Testimonials = () => {
             slidesToScroll: 1,
             breakpoints: {
               "(min-width: 640px)": { slidesToScroll: 2 },
-              "(min-width: 1024px)": { slidesToScroll: 3 },
+              "(min-width: 1024px)": { slidesToScroll: 2 },
             },
           }}
         >
@@ -64,7 +61,7 @@ export const Testimonials = () => {
                     src={src}
                     alt={`Depoimento ${String(index + 1).padStart(2, "0")}`}
                     fill
-                    sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+                    sizes="(max-width: 639px) 100vw, 50vw"
                     className="object-contain"
                   />
                 </div>

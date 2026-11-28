@@ -15,7 +15,7 @@ export const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative isolate min-h-[60vh] sm:min-h-[65vh] lg:min-h-[70vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-5 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-[#F5F0FC]"
+      className="relative isolate min-h-[60vh] sm:min-h-[65vh] lg:min-h-[70vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-4 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-[#F5F0FC]"
       aria-labelledby="hero-heading"
     >
       {/* Background glow */}
