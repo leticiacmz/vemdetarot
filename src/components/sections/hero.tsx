@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
+import { Phone } from "lucide-react";
 import { hero } from "@/data/content";
 import { contact } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
@@ -56,6 +57,7 @@ export const Hero = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
+                <Phone className="mr-1 h-4 w-4" aria-hidden="true" />
                 {hero.primaryCta}
               </Button>
 
