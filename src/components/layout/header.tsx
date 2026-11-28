@@ -65,7 +65,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-title text-sm font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-title text-base font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -153,7 +153,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="block py-4 font-title text-lg font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="block py-4 font-title text-xl font-medium text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}

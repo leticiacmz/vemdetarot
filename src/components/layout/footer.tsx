@@ -19,17 +19,15 @@ export const Footer = () => {
         <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-center md:gap-10">
           {/* Brand */}
           <div className="space-y-3">
-            <div className="flex items-center gap-2">
-              <Image
-                src="/images/brand/mao-com-duas-cartas.png"
-                alt="Logo Vem de Tarot"
-                className="w-10 h-10 object-contain"
-                width={544}
-                height={680}
-                style={{ objectFit: "contain" }}
-              />
-              <span className="site-brand font-bold">Vem de Tarot</span>
-            </div>
+            <Image
+              src="/images/brand/mao-com-duas-cartas.png"
+              alt="Logo Vem de Tarot"
+              className="w-10 h-10 object-contain"
+              width={544}
+              height={680}
+              style={{ objectFit: "contain" }}
+            />
+            <span className="site-brand font-bold">Vem de Tarot</span>
             <p className="text-lavender text-xs leading-relaxed max-w-xs">
               Consultas de tarô online, acolhedoras e profissionais.
             </p>

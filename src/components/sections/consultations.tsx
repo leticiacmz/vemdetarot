@@ -105,11 +105,17 @@ export const Consultations = () => {
 
                   <div className="mt-6 pt-5 border-t border-lilac-light/50">
                     {modality.id === "tiragens-fixas" ? (
-                      <p className="font-title text-title-lg sm:text-title-xl font-bold text-purple-deep mb-3">
-                        {pricePlaceholder}
-                      </p>
+                      <>
+                        <p className="font-title text-title-lg font-bold text-purple-deep mb-3">
+                          {pricePlaceholder}
+                        </p>
+                        <p className="text-xs text-slate-500 mt-2">
+                          Pagamento pode ser feito por Pix, PayPal ou cartão de
+                          crédito, com acréscimo da taxa da administradora.
+                        </p>
+                      </>
                     ) : (
-                      <p className="text-body-xs text-slate-500 mb-4">
+                      <p className="text-xs text-slate-500 mb-4">
                         Pagamento pode ser feito por Pix, PayPal ou cartão de
                         crédito, com acréscimo da taxa da administradora.
                       </p>
