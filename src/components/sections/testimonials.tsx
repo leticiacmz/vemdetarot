@@ -33,7 +33,7 @@ export const Testimonials = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-body font-medium border border-lavender/50">
             {testimonials.kicker}
           </span>
-          <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight tracking-tighter mt-4">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl font-extrabold text-purple-deep leading-tight tracking-tighter mt-4">
             {testimonials.heading}
           </h2>
         </div>
@@ -56,7 +56,7 @@ export const Testimonials = () => {
                 key={src}
                 className="basis-full sm:basis-1/2 lg:basis-1/2"
               >
-                <div className="relative h-[360px] sm:h-[400px] lg:h-[440px]">
+                <div className="relative h-[300px] sm:h-[340px] lg:h-[380px]">
                   <Image
                     src={src}
                     alt={`Depoimento ${String(index + 1).padStart(2, "0")}`}

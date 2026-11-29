@@ -35,7 +35,7 @@ export const Hero = () => {
 
             <h1
               id="hero-heading"
-              className="font-title text-title-3xl md:text-title-4xl font-bold text-white leading-tight tracking-tighter"
+              className="font-title text-title-3xl md:text-title-4xl font-extrabold text-white leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>

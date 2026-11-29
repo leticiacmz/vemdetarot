@@ -30,7 +30,7 @@ export const InstagramExplainer = () => {
           />
 
           <div className="relative z-10 p-6 sm:p-10 text-center">
-            <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-5 whitespace-nowrap">
+            <h2 className="font-title text-title-xl sm:text-title-2xl font-extrabold text-purple-deep leading-tight tracking-tighter mb-5 whitespace-nowrap">
               {instagramExplainer.title}
             </h2>
             <Link

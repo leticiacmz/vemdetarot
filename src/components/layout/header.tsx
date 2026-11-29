@@ -65,7 +65,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-title text-base font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-title text-lg font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -75,7 +75,7 @@ export const Header = () => {
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 font-title text-sm font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="flex items-center gap-1 font-title text-base font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <svg
                 className="h-4 w-4"
@@ -94,7 +94,7 @@ export const Header = () => {
 
           {/* Desktop WhatsApp CTA */}
           <div className="hidden flex-col items-center gap-1 text-center md:flex">
-            <span className="font-title text-title-xs font-normal leading-none tracking-tighter text-purple-deep">
+            <span className="font-title text-title-xs font-medium leading-none tracking-tighter text-purple-deep">
               Agende sua consulta
             </span>
 
@@ -161,7 +161,7 @@ export const Header = () => {
             ))}
 
             <div className="mt-8 flex flex-col items-center gap-3">
-              <span className="font-title text-title-base font-normal tracking-tighter text-purple-deep">
+              <span className="font-title text-title-base font-medium tracking-tighter text-purple-deep">
                 Agende sua consulta
               </span>
 

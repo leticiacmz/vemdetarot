@@ -18,7 +18,7 @@ export const Consultations = () => {
             {consultationsSection.kicker}
           </span>
 
-          <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-4 tracking-tighter">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl font-extrabold text-purple-deep leading-tight mt-4 tracking-tighter">
             {consultationsSection.heading}
           </h2>
 
@@ -64,7 +64,7 @@ export const Consultations = () => {
                       {modality.tagline}
                     </span>
 
-                    <h3 className="font-title text-title-base sm:text-title-lg font-bold text-purple-deep leading-tight tracking-tighter mt-2">
+                    <h3 className="font-title text-title-base sm:text-title-lg font-extrabold text-purple-deep leading-tight tracking-tighter mt-2">
                       {modality.name}
                     </h3>
                   </div>
