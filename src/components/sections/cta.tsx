@@ -29,7 +29,7 @@ export const CTA = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft/20 text-gold-soft text-xs font-body font-medium border border-gold-soft/30 backdrop-blur-sm">
             {cta.kicker}
           </span>
-          <h2 className="font-title text-title-3xl md:text-title-4xl font-extrabold text-white leading-tight tracking-tighter mt-4">
+          <h2 className="font-title text-title-3xl md:text-title-4xl text-white leading-tight mt-4">
             {cta.heading}
           </h2>
           <p className="text-body-base text-lilac-light leading-relaxed mt-5 max-w-2xl mx-auto">

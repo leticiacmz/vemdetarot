@@ -29,18 +29,18 @@ export const InstagramExplainer = () => {
             style={{ objectFit: "contain" }}
           />
 
-          <div className="relative z-10 p-6 sm:p-10 text-center">
-            <h2 className="font-title text-title-xl sm:text-title-2xl font-extrabold text-purple-deep leading-tight tracking-tighter mb-5 whitespace-nowrap">
+          <div className="relative z-10 p-8 sm:p-12 text-center">
+            <h2 className="font-title text-title-base sm:text-title-lg text-purple-deep leading-snug mb-6 whitespace-nowrap">
               {instagramExplainer.title}
             </h2>
             <Link
               href={instagramExplainer.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-body font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-body font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               Conheça melhor meu atendimento
-              <ExternalLink className="w-4 h-4" />
+              <ExternalLink className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>

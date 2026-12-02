@@ -18,7 +18,7 @@ export const Consultations = () => {
             {consultationsSection.kicker}
           </span>
 
-          <h2 className="font-title text-title-2xl sm:text-title-3xl font-extrabold text-purple-deep leading-tight mt-4 tracking-tighter">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl text-purple-deep leading-tight mt-4">
             {consultationsSection.heading}
           </h2>
 
@@ -59,12 +59,12 @@ export const Consultations = () => {
 
                 {/* Consultation information */}
                 <article className="w-full min-w-0 flex-1 rounded-2xl bg-white border border-lilac-light/60 shadow-card p-4 sm:p-6 transition-shadow duration-300 hover:shadow-mystic">
-                  <div className="text-center mb-5">
+                  <div className="text-left mb-5">
                     <span className="inline-flex text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-3 py-1 rounded-full border border-lavender/50">
                       {modality.tagline}
                     </span>
 
-                    <h3 className="font-title text-title-base sm:text-title-lg font-extrabold text-purple-deep leading-tight tracking-tighter mt-2">
+                    <h3 className="font-title text-title-base sm:text-title-lg text-purple-deep leading-tight mt-2">
                       {modality.name}
                     </h3>
                   </div>
@@ -106,7 +106,7 @@ export const Consultations = () => {
                   <div className="mt-6 pt-5 border-t border-lilac-light/50">
                     {modality.id === "tiragens-fixas" ? (
                       <>
-                        <p className="font-title text-title-base font-bold text-purple-deep mb-5">
+                        <p className="font-title text-title-xs text-purple-deep mb-5">
                           {pricePlaceholder}
                         </p>
                         <p className="text-xs text-slate-500 mt-3">
@@ -130,7 +130,7 @@ export const Consultations = () => {
                       rel="noopener noreferrer"
                       className="mt-3 w-full sm:w-auto"
                     >
-                      Conversar pelo WhatsApp
+                      Agende sua consulta
                     </Button>
                   </div>
                 </article>

@@ -28,7 +28,9 @@ export const Footer = () => {
                 height={680}
                 style={{ objectFit: "contain" }}
               />
-              <span className="site-brand font-bold">Vem de Tarot</span>
+              <span className="site-brand">
+                Vem de<br />Tarot
+              </span>
             </div>
             <p className="text-lavender text-xs leading-relaxed max-w-xs text-center">
               Consultas de tarô online, acolhedoras e profissionais.

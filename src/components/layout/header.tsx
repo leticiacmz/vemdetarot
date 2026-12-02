@@ -46,7 +46,7 @@ export const Header = () => {
           {/* Logo */}
           <a
             href="#inicio"
-            className="flex items-center gap-2 font-title font-bold tracking-tight text-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex items-center gap-2 text-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             <Image
               src="/images/brand/mao-com-duas-cartas.png"
@@ -56,7 +56,9 @@ export const Header = () => {
               height={680}
               style={{ objectFit: "contain" }}
             />
-            <span className="site-brand">Vem de Tarot</span>
+            <span className="site-brand">
+              Vem de<br />Tarot
+            </span>
           </a>
 
           {/* Desktop navigation */}
@@ -65,7 +67,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="font-title text-lg font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-body text-lg font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -75,7 +77,7 @@ export const Header = () => {
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 font-title text-base font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="flex items-center gap-1 font-body text-base font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <svg
                 className="h-4 w-4"
@@ -94,7 +96,7 @@ export const Header = () => {
 
           {/* Desktop WhatsApp CTA */}
           <div className="hidden flex-col items-center gap-1 text-center md:flex">
-            <span className="font-title text-title-xs font-medium leading-none tracking-tighter text-purple-deep">
+            <span className="btn-schedule text-purple-deep">
               Agende sua consulta
             </span>
 
@@ -102,7 +104,7 @@ export const Header = () => {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-purple-main px-4 py-1.5 text-sm font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center rounded-full bg-purple-main px-3.5 py-1.25 text-xs font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               WhatsApp
             </a>
@@ -143,7 +145,7 @@ export const Header = () => {
           <div className="mx-auto max-w-xl px-6 pt-32 text-center">
             <a
               href="#inicio"
-              className="block py-4 font-title text-2xl font-bold text-purple-deep transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="block py-4 font-body text-2xl font-semibold text-purple-deep transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               onClick={closeMenu}
             >
               Início
@@ -153,7 +155,7 @@ export const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="block py-4 font-title text-xl font-bold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="block py-4 font-body text-xl font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}
@@ -161,7 +163,7 @@ export const Header = () => {
             ))}
 
             <div className="mt-8 flex flex-col items-center gap-3">
-              <span className="font-title text-title-base font-medium tracking-tighter text-purple-deep">
+              <span className="btn-schedule text-purple-deep">
                 Agende sua consulta
               </span>
 
@@ -169,7 +171,7 @@ export const Header = () => {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full bg-purple-main px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="inline-flex items-center justify-center rounded-full bg-purple-main px-5 py-2 text-xs font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 WhatsApp
