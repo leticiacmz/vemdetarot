@@ -14,8 +14,8 @@ export default function Home() {
       <Consultations />
       <About />
       <HowItWorks />
-      <InstagramExplainer />
       <Testimonials />
+      <InstagramExplainer />
       <FAQ />
       <CTA />
     </>

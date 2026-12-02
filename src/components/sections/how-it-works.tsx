@@ -33,16 +33,16 @@ export const HowItWorks = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
             {howItWorks.kicker}
           </span>
-          <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-3 tracking-tighter">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl text-purple-deep leading-tight mt-3">
             {howItWorks.heading}
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
           {howItWorks.steps.map((step, i) => (
             <article
               key={step.number}
-              className="relative flex flex-col items-center text-center p-5 sm:p-7 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
+              className="relative flex flex-col items-center text-center p-4 sm:p-6 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
             >
               {/* Decorative card image floating */}
               <Image
@@ -59,10 +59,10 @@ export const HowItWorks = () => {
                 height={i === 0 ? 793 : i === 1 ? 655 : 693}
                 style={{ objectFit: "contain" }}
               />
-              <div className="w-9 h-9 rounded-full bg-purple-main flex items-center justify-center text-white font-title text-base font-bold mb-3 shadow-mystic relative z-10">
+              <div className="w-9 h-9 rounded-full bg-purple-main flex items-center justify-center text-white font-title text-base mb-3 shadow-mystic relative z-10">
                 {step.number}
               </div>
-              <h3 className="font-title text-title-base font-bold text-purple-deep leading-tight tracking-tighter mb-2">
+              <h3 className="font-title text-title-base text-purple-deep leading-tight mb-2">
                 {step.title}
               </h3>
               <p className="text-body-sm text-slate-700 leading-relaxed">

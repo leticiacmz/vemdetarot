@@ -10,7 +10,7 @@ export const Consultations = () => {
   return (
     <section
       id="consultas"
-      className="relative isolate bg-lilac-light/30 pt-10 pb-12 sm:pt-14 sm:pb-18 after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-5 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-white"
+      className="relative isolate bg-lilac-light/30 pt-10 pb-12 sm:pt-14 sm:pb-18 after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-4 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-[#FAF7FF]"
     >
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-12 sm:mb-16">
@@ -18,7 +18,7 @@ export const Consultations = () => {
             {consultationsSection.kicker}
           </span>
 
-          <h2 className="font-title text-title-2xl sm:text-title-3xl font-bold text-purple-deep leading-tight mt-4 tracking-tighter">
+          <h2 className="font-title text-title-2xl sm:text-title-3xl text-purple-deep leading-tight mt-4">
             {consultationsSection.heading}
           </h2>
 
@@ -27,7 +27,7 @@ export const Consultations = () => {
           </p>
         </div>
 
-        <div className="space-y-8 sm:space-y-10 max-w-5xl mx-auto">
+        <div className="space-y-6 sm:space-y-8 max-w-5xl mx-auto">
           {consultations.map((modality) => {
             const whatsappHref = whatsappLink(
               contact.whatsapp,
@@ -46,7 +46,7 @@ export const Consultations = () => {
                 className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6"
               >
                 {/* Independent illustration */}
-                <div className="relative w-full sm:w-[30%] sm:flex-shrink-0 h-[190px] sm:h-[340px] flex items-center justify-center">
+                <div className="relative w-full sm:w-[28%] sm:flex-shrink-0 h-[170px] sm:h-[300px] flex items-center justify-center">
                   <Image
                     src={modality.image}
                     alt={modality.alt}
@@ -58,13 +58,13 @@ export const Consultations = () => {
                 </div>
 
                 {/* Consultation information */}
-                <article className="w-full min-w-0 flex-1 rounded-2xl bg-white border border-lilac-light/60 shadow-card p-5 sm:p-7 transition-shadow duration-300 hover:shadow-mystic">
-                  <div className="text-center mb-5">
+                <article className="w-full min-w-0 flex-1 rounded-2xl bg-white border border-lilac-light/60 shadow-card p-4 sm:p-6 transition-shadow duration-300 hover:shadow-mystic">
+                  <div className="text-left mb-5">
                     <span className="inline-flex text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-3 py-1 rounded-full border border-lavender/50">
                       {modality.tagline}
                     </span>
 
-                    <h3 className="font-title text-title-base sm:text-title-lg font-bold text-purple-deep leading-tight tracking-tighter mt-2">
+                    <h3 className="font-title text-title-base sm:text-title-lg text-purple-deep leading-tight mt-2">
                       {modality.name}
                     </h3>
                   </div>
@@ -104,9 +104,22 @@ export const Consultations = () => {
                   </div>
 
                   <div className="mt-6 pt-5 border-t border-lilac-light/50">
-                    <p className="font-title text-title-lg sm:text-title-xl font-bold text-purple-deep mb-3">
-                      {pricePlaceholder}
-                    </p>
+                    {modality.id === "tiragens-fixas" ? (
+                      <>
+                        <p className="font-title text-title-xs text-purple-deep mb-5">
+                          {pricePlaceholder}
+                        </p>
+                        <p className="text-xs text-slate-500 mt-3">
+                          Pagamento pode ser feito por Pix, PayPal ou cartão de
+                          crédito, com acréscimo da taxa da administradora.
+                        </p>
+                      </>
+                    ) : (
+                      <p className="text-xs text-slate-500 mb-4">
+                        Pagamento pode ser feito por Pix, PayPal ou cartão de
+                        crédito, com acréscimo da taxa da administradora.
+                      </p>
+                    )}
 
                     <Button
                       asChild
@@ -115,9 +128,9 @@ export const Consultations = () => {
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto"
+                      className="mt-3 w-full sm:w-auto"
                     >
-                      Conversar pelo WhatsApp
+                      Agende sua consulta
                     </Button>
                   </div>
                 </article>
@@ -125,11 +138,6 @@ export const Consultations = () => {
             );
           })}
         </div>
-
-        <p className="text-center mt-10 text-xs text-slate-500">
-          Os preços não são divulgados publicamente. Consulte os valores pelo
-          WhatsApp.
-        </p>
       </div>
     </section>
   );

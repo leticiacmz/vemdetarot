@@ -19,7 +19,7 @@ export const About = () => {
       className="section-fade-to-light bg-white pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24"
     >
       <div className="mx-auto w-full max-w-7xl px-6">
-		<div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-6">
+		<div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-4">
           {/* Fotografia e elementos decorativos */}
           <div className="relative isolate mx-auto w-full max-w-[390px] lg:sticky lg:top-28 lg:mx-0 lg:ml-8">
             {/* Iluminação atrás da fotografia */}
@@ -75,7 +75,7 @@ export const About = () => {
           </div>
 
           {/* Conteúdo textual */}
-          <div className="min-w-0 w-full space-y-7 lg:py-4">
+          <div className="min-w-0 w-full space-y-6 lg:py-4">
             <div className="inline-flex items-center gap-2 rounded-full border border-lavender/50 bg-lilac-light px-4 py-2 font-body text-xs font-medium text-purple-main">
               {about.kicker}
             </div>
@@ -84,7 +84,7 @@ export const About = () => {
               {about.heading}
             </h2>
 
-            <div className="w-full min-w-0 space-y-7">
+            <div className="w-full min-w-0 space-y-6">
               {about.body.map((paragraph, i) => (
                 <p
                   key={i}
@@ -110,7 +110,7 @@ export const About = () => {
 
               <Link
                 href="#consultas"
-                className="inline-flex items-center justify-center gap-2 rounded-full border border-purple-main px-5 py-2.5 font-body text-sm font-medium text-purple-main transition-colors hover:bg-purple-main hover:text-white focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="inline-flex h-8 items-center justify-center gap-2 rounded-full border border-purple-main px-3 font-body text-xs font-medium text-purple-main transition-colors hover:bg-purple-main hover:text-white focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 Ver consultas
                 <span aria-hidden="true">→</span>

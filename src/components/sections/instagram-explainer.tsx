@@ -9,7 +9,7 @@ export const InstagramExplainer = () => {
       id="instagram-explainer"
       className="py-12 sm:py-16 bg-white border-y border-lilac-light/50"
     >
-      <div className="max-w-3xl mx-auto px-6">
+      <div className="max-w-4xl mx-auto px-6">
         <div className="relative rounded-2xl overflow-hidden shadow-card border border-lilac-light/60 bg-lilac-light/40">
           {/* Decorative element */}
           <Image
@@ -29,27 +29,21 @@ export const InstagramExplainer = () => {
             style={{ objectFit: "contain" }}
           />
 
-          <div className="relative z-10 p-6 sm:p-10 text-center">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft mb-4 block">
-              Conteúdo complementar
-            </span>
-            <h2 className="font-title text-title-xl sm:text-title-2xl font-bold text-purple-deep leading-tight tracking-tighter mb-5">
+          <div className="relative z-10 p-8 sm:p-12 text-center">
+            <h2 className="font-title text-title-base sm:text-title-lg text-purple-deep leading-snug mb-6 whitespace-nowrap">
               {instagramExplainer.title}
             </h2>
             <Link
               href={instagramExplainer.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-body font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-body font-medium text-purple-main bg-transparent border border-purple-main rounded-full hover:bg-purple-main hover:text-white transition-colors focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               Conheça melhor meu atendimento
-              <ExternalLink className="w-4 h-4" />
+              <ExternalLink className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>
-        <p className="text-center mt-5 text-xs text-slate-500">
-          Publicação no Instagram da profissional. Abre em uma nova aba.
-        </p>
       </div>
     </section>
   );

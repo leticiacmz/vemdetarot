@@ -17,8 +17,8 @@ export const CTA = () => {
       {/* Decorative gradient background */}
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-gradient-to-b from-purple-deep via-purple-dark to-purple-deep" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[640px] rounded-full bg-violet/20 blur-[120px] pointer-events-none" />
-        <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[560px] h-[560px] rounded-full bg-gold-soft/12 blur-[90px] pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[640px] h-[640px] rounded-full bg-violet/12 blur-[100px] pointer-events-none" />
+        <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[560px] h-[560px] rounded-full bg-gold-soft/8 blur-[80px] pointer-events-none" />
       </div>
 
       {/* Decorative brand elements */}
@@ -29,7 +29,7 @@ export const CTA = () => {
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-soft/20 text-gold-soft text-xs font-body font-medium border border-gold-soft/30 backdrop-blur-sm">
             {cta.kicker}
           </span>
-          <h2 className="font-title text-title-3xl md:text-title-4xl font-bold text-white leading-tight tracking-tighter mt-4">
+          <h2 className="font-title text-title-3xl md:text-title-4xl text-white leading-tight mt-4">
             {cta.heading}
           </h2>
           <p className="text-body-base text-lilac-light leading-relaxed mt-5 max-w-2xl mx-auto">
@@ -52,7 +52,7 @@ export const CTA = () => {
           </Button>
           <Link
             href="#consultas"
-            className="flex items-center justify-center gap-2 px-7 py-3 text-sm font-body font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex h-8 items-center justify-center gap-2 px-3 text-xs font-body font-medium text-white border border-white/30 rounded-full hover:bg-white/10 transition-colors focus-visible:outline-white focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             Ver consultas <span aria-hidden="true">→</span>
           </Link>

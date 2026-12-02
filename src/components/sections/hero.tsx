@@ -15,27 +15,27 @@ export const Hero = () => {
   return (
     <section
       id="inicio"
-      className="relative isolate min-h-[65vh] sm:min-h-[70vh] lg:min-h-[75vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-5 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-[#F5F0FC]"
+      className="relative isolate min-h-[60vh] sm:min-h-[65vh] lg:min-h-[70vh] flex items-center justify-center overflow-hidden bg-purple-deep text-white after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-4 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-[#F5F0FC]"
       aria-labelledby="hero-heading"
     >
       {/* Background glow */}
       <div className="absolute inset-0 -z-10 pointer-events-none">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/20 blur-[140px]" />
-        <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[600px] h-[600px] rounded-full bg-purple-main/25 blur-[110px]" />
-        <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-gold-soft/8 blur-[80px]" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-violet/10 blur-[120px]" />
+        <div className="absolute bottom-0 right-1/2 translate-x-1/2 w-[600px] h-[600px] rounded-full bg-purple-main/15 blur-[90px]" />
+        <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-gold-soft/4 blur-[60px]" />
       </div>
 
       <div className="relative z-10 w-full px-6 max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-14 items-center">
           {/* Text content */}
-          <div className="space-y-5 lg:space-y-7 max-w-lg lg:max-w-none">
+          <div className="space-y-4 lg:space-y-6 max-w-lg lg:max-w-none">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-body font-medium border border-lavender/50">
               {hero.kicker}
             </div>
 
             <h1
               id="hero-heading"
-              className="font-title text-title-3xl md:text-title-4xl font-bold text-white leading-tight tracking-tighter"
+              className="font-title text-title-3xl md:text-title-4xl font-extrabold text-white leading-tight tracking-tighter"
             >
               {hero.headline}
             </h1>
@@ -48,7 +48,7 @@ export const Hero = () => {
               {hero.subheadlineSecond}
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 pt-5">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 pt-4">
               <Button
                 asChild
                 variant="gold"
@@ -66,10 +66,10 @@ export const Hero = () => {
               </Button>
             </div>
 
-            <div className="flex items-center gap-3 mt-8 text-sm text-slate-300">
+            <div className="flex items-center gap-3 mt-6 text-sm text-slate-300">
               <span className="flex items-center gap-1">
                 <span
-                  className="w-2 h-2 rounded-full bg-purple-main animate-pulse"
+                  className="w-2 h-2 rounded-full bg-green-500 animate-pulse"
                   aria-hidden="true"
                 />
                 Consultas online
