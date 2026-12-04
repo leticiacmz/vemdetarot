@@ -54,7 +54,7 @@ export const HowItWorks = () => {
               className="relative flex flex-col items-start p-4 sm:p-5 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
               {/* Carta decorativa integrada ao fundo do card - discreta, nos cantos */}
-              <div className="how-step-art absolute right-2 top-2 z-0 w-[90px] h-[120px] opacity-15">
+              <div className="how-step-art absolute right-2 top-2 z-0 w-[90px] h-[120px]">
                 <Image
                   src={
                     i === 0
@@ -70,7 +70,7 @@ export const HowItWorks = () => {
                 />
               </div>
               <div className="relative z-10 w-full max-w-[32ch]">
-                <span className="how-step-number font-title text-title-lg text-purple-main mb-3 block">
+                <span className="how-step-number font-title text-title-lg text-purple-main mb-3 block" aria-hidden="true">
                   {step.number}
                 </span>
                 <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2 text-left">

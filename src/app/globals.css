@@ -490,25 +490,25 @@ nav a {
   transform-origin: center;
   transition: transform 2000ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 2000ms ease, opacity 2000ms ease;
   filter: drop-shadow(0 4px 12px rgba(36, 17, 61, 0.1));
-  opacity: 0.35;
+  opacity: 0.25;
 }
 
 .how-step-card:hover .how-step-card-image {
   transform: rotateY(360deg) scale(1.02);
   filter: drop-shadow(0 8px 20px rgba(109, 53, 181, 0.15)) brightness(1.05);
-  opacity: 0.55;
+  opacity: 0.40;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .how-step-card-image { transition: none; }
-  .how-step-card:hover .how-step-card-image { transform: none; opacity: 0.35; }
+  .how-step-card:hover .how-step-card-image { transform: none; opacity: 0.25; }
 }
 
-/* Número do passo - apenas o número, sem círculo, com pulsação luminosa */
+/* Número do passo - glifo da fonte La Obrige, com pulsação luminosa */
 .how-step-number {
-  font-family: "Montserrat", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 1.5rem;
+  font-family: "La Obrige", Georgia, serif;
+  font-weight: 400;
+  font-size: 1.75rem;
   line-height: 1;
   color: #6D35B5;
   text-shadow: 0 0 8px rgba(185, 154, 239, 0.3), 0 0 16px rgba(185, 154, 239, 0.15);
@@ -533,6 +533,14 @@ nav a {
 /* Card com alinhamento à esquerda */
 .how-step-card {
   align-items: flex-start !important;
+  transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
+  isolation: isolate;
+}
+
+.how-step-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(137, 85, 216, 0.42);
+  box-shadow: 0 18px 38px -15px rgba(36, 17, 61, 0.2), 0 0 24px rgba(185,154,239,.16);
 }
 
 /* Fundo atmosférico do hero: gradientes profundos e pontos de luz discretos. */
@@ -862,42 +870,6 @@ nav a {
   .consultation-card-branch { width: 3.5rem; }
 }
 
-.how-step-card {
-  transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
-  isolation: isolate;
-}
-
-.how-step-card::before {
-  content: "";
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  width: 82px;
-  height: 82px;
-  border-radius: 999px;
-  background: radial-gradient(circle, rgba(185,154,239,.2), rgba(185,154,239,0) 70%);
-  pointer-events: none;
-  z-index: 0;
-}
-
-.step-number-badge {
-  position: relative;
-  isolation: isolate;
-  animation: step-number-pulse 2.2s ease-in-out infinite;
-  transform-origin: center;
-}
-
-@keyframes step-number-pulse {
-  0%, 100% { filter: brightness(1); box-shadow: 0 8px 22px -8px rgba(137,85,216,.42); transform: scale(1); }
-  50% { filter: brightness(1.18); box-shadow: 0 0 0 5px rgba(215,184,117,.10), 0 0 22px rgba(215,184,117,.34); transform: scale(1.055); }
-}
-
-.how-step-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(137, 85, 216, 0.42);
-  box-shadow: 0 18px 38px -15px rgba(36, 17, 61, 0.2), 0 0 24px rgba(185,154,239,.16);
-}
-
 button,
 a[class*="rounded-full"] {
   transition-property: color, background-color, border-color, box-shadow, transform;
@@ -957,13 +929,11 @@ main {
   .hero-card-float,
   .hero-section::before,
   .hero-fireflies span,
-  .step-number-badge::after,
   .gentle-pulse,
   .fade-in-up {
     animation: none !important;
   }
   .how-step-card,
-  .step-number-badge::after,
   .consultation-card,
   .consultation-card-art,
   .card-hover {
@@ -1010,10 +980,6 @@ img[data-lightbox-src] { cursor: zoom-in; }
 }
 @media (min-width: 640px) {
   .section-wave { height: 3rem; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .step-number-badge { animation: none !important; }
 }
 
 /* Pontos de luz atmosféricos na chamada final, no mesmo estilo do hero. */
