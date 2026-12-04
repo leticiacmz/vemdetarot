@@ -47,6 +47,7 @@ export const HowItWorks = () => {
         viewBox="0 0 200 200" 
         preserveAspectRatio="none"
         aria-hidden="true"
+        style={{ width: "100%", height: "100%" }}
       >
         <path
           d="M 20 100 Q 50 50, 100 100 Q 150 150, 180 100"
