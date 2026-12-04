@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { SectionWave } from "@/components/ui/section-wave";
 
@@ -28,7 +29,10 @@ const howItWorks = {
 
 export const HowItWorks = () => {
   return (
-    <section id="como-funciona" className="relative py-10 sm:py-14 pb-14 sm:pb-18 bg-bg-light">
+    <section
+      id="como-funciona"
+      className="relative py-10 sm:py-14 pb-14 sm:pb-18 bg-bg-light"
+    >
       <Image
         src="/images/brand/sol.png"
         alt="Sol decorativo"
@@ -36,12 +40,23 @@ export const HowItWorks = () => {
         height={256}
         className="pointer-events-none absolute -right-3 top-1 z-0 w-20 opacity-25 sm:right-5 sm:w-24"
       />
+
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-9 sm:mb-11">
-          <div className="consultation-section-kicker" style={{ color: "#7650A8" }}>
-            <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
+          <div
+            className="consultation-section-kicker"
+            style={{ color: "#7650A8" }}
+          >
+            <span
+              className="consultation-section-symbol"
+              aria-hidden="true"
+              style={{ color: "#9A72D0" }}
+            >
+              6
+            </span>
             <span>{howItWorks.kicker}</span>
           </div>
+
           <h2 className="consultation-section-heading font-title text-title-lg sm:text-title-xl text-purple-deep leading-snug mt-4">
             {howItWorks.heading}
           </h2>
@@ -53,8 +68,7 @@ export const HowItWorks = () => {
               key={step.number}
               className="relative flex flex-col items-start p-4 sm:p-5 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
-              {/* Carta decorativa integrada ao fundo do card - discreta, nos cantos */}
-              <div className="how-step-art absolute right-2 top-2 z-0 w-[90px] h-[120px]">
+              <div className="how-step-art absolute right-0 bottom-0 z-0 w-[54px] h-[76px] overflow-hidden pointer-events-none">
                 <Image
                   src={
                     i === 0
@@ -63,19 +77,26 @@ export const HowItWorks = () => {
                       ? "/images/brand/carta-torre.png"
                       : "/images/brand/carta-justica.png"
                   }
-                  alt={`Carta decorativa do passo ${step.number}`}
-                  className="how-step-card-image w-full h-full object-contain"
+                  alt=""
+                  aria-hidden="true"
+                  className="how-step-card-image"
                   width={i === 0 ? 507 : 433}
                   height={i === 0 ? 793 : i === 1 ? 655 : 693}
                 />
               </div>
-              <div className="relative z-10 w-full max-w-[32ch]">
-                <span className="how-step-number font-title text-title-lg text-purple-main mb-3 block" aria-hidden="true">
+
+              <div className="relative z-10 w-full max-w-[32ch] pr-14">
+                <span
+                  className="how-step-number font-title text-purple-main mb-3 block"
+                  aria-hidden="true"
+                >
                   {step.number}
                 </span>
+
                 <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2 text-left">
                   {step.title}
                 </h3>
+
                 <p className="text-body-xs sm:text-body-sm text-slate-700 leading-relaxed text-left">
                   {step.description}
                 </p>
@@ -84,6 +105,7 @@ export const HowItWorks = () => {
           ))}
         </div>
       </div>
+
       <SectionWave fill="#FFFFFF" />
     </section>
   );

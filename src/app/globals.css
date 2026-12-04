@@ -1,6 +1,6 @@
-/* ==========================================================================
-   Vem de Tarot — Design System
-   Identidade: La Obrige (títulos, escrita normal) + Montserrat Regular 400 Italic (textos)
+﻿/* ==========================================================================
+   Vem de Tarot ÔÇö Design System
+   Identidade: La Obrige (t├¡tulos, escrita normal) + Montserrat Regular 400 Italic (textos)
    ========================================================================== */
 
 @import "tailwindcss";
@@ -68,7 +68,7 @@
 }
 
 /* ==========================================================================
-   VARIÁVEIS GLOBAIS
+   VARI├üVEIS GLOBAIS
    ========================================================================== */
 
 :root {
@@ -117,7 +117,7 @@ select {
   font-family: var(--font-body);
 }
 
-/* Títulos utilizam La Obrige por padrão — escrita normal */
+/* T├¡tulos utilizam La Obrige por padr├úo ÔÇö escrita normal */
 h1,
 h2,
 h3,
@@ -132,10 +132,10 @@ h6 {
 }
 
 /* ==========================================================================
-   CLASSES DE IDENTIDADE TIPOGRÁFICA
+   CLASSES DE IDENTIDADE TIPOGR├üFICA
    ========================================================================== */
 
-/* La Obrige — títulos e identidade da marca (escrita normal) */
+/* La Obrige ÔÇö t├¡tulos e identidade da marca (escrita normal) */
 .font-title,
 .font-display,
 .site-brand,
@@ -154,7 +154,7 @@ h6 {
   font-style: italic;
 }
 
-/* Nome da marca no cabeçalho e rodapé — duas linhas, mesmo tamanho, caixa alta */
+/* Nome da marca no cabe├ºalho e rodap├® ÔÇö duas linhas, mesmo tamanho, caixa alta */
 .site-brand {
   display: inline-flex;
   flex-direction: column;
@@ -175,14 +175,14 @@ h6 {
   text-align: center;
 }
 
-/* Títulos das seções */
+/* T├¡tulos das se├º├Áes */
 .section-title {
   font-size: clamp(1.25rem, 2vw, 1.75rem);
   line-height: 1.25;
   letter-spacing: 0.01em;
 }
 
-/* La Obrige — tamanhos de título (escrita normal) */
+/* La Obrige ÔÇö tamanhos de t├¡tulo (escrita normal) */
 .text-title-xs {
   font-family: var(--font-title);
   font-size: 0.75rem;
@@ -256,7 +256,7 @@ h6 {
 }
 
 /* ==========================================================================
-   MONTSERRAT REGULAR 400 ITALIC — TEXTOS
+   MONTSERRAT REGULAR 400 ITALIC ÔÇö TEXTOS
    ========================================================================== */
 
 .text-body-xs {
@@ -299,7 +299,7 @@ h6 {
   font-style: italic;
 }
 
-/* Montserrat Regular 400 Italic — pesos superiores usam o peso disponível (400) */
+/* Montserrat Regular 400 Italic ÔÇö pesos superiores usam o peso dispon├¡vel (400) */
 .text-body-semibold {
   font-weight: 400;
 }
@@ -308,7 +308,7 @@ h6 {
   font-weight: 400;
 }
 
-/* Exceção: botão "Agende sua consulta" — usa La Obrige, tamanho bem reduzido */
+/* Exce├º├úo: bot├úo "Agende sua consulta" ÔÇö usa La Obrige, tamanho bem reduzido */
 .btn-schedule {
   font-family: var(--font-title);
   font-weight: 400;
@@ -337,7 +337,7 @@ button {
   font-style: italic;
 }
 
-/* Links de navegação — fonte do corpo, escrita normal */
+/* Links de navega├º├úo ÔÇö fonte do corpo, escrita normal */
 nav a {
   font-family: var(--font-body);
   font-weight: 400;
@@ -346,7 +346,7 @@ nav a {
 }
 
 /* ==========================================================================
-   ACESSIBILIDADE E INTERAÇÃO
+   ACESSIBILIDADE E INTERA├ç├âO
    ========================================================================== */
 
 :focus-visible {
@@ -384,7 +384,7 @@ nav a {
 }
 
 /* ==========================================================================
-   ANIMAÇÕES SUTIS DE ENTRADA E HOVER
+   ANIMA├ç├òES SUTIS DE ENTRADA E HOVER
    ========================================================================== */
 
 @keyframes hand-sway {
@@ -482,68 +482,33 @@ nav a {
   70% { opacity: .55; transform: translate3d(-2px, -1px, 0) scale(.9); }
 }
 
-/* Carta decorativa integrada ao card - discreta, nos cantos */
+/* Carta decorativa integrada ao card - sem moldura */
 .how-step-card-image {
-  width: 100%;
-  height: 100%;
+  width: 76px;
+  height: 76px;
   object-fit: contain;
   transform-origin: center;
-  transition: transform 2000ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 2000ms ease, opacity 2000ms ease;
-  filter: drop-shadow(0 4px 12px rgba(36, 17, 61, 0.1));
-  opacity: 0.25;
+  transition: transform 600ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 600ms ease;
+  filter: drop-shadow(0 4px 12px rgba(36, 17, 61, 0.15));
 }
 
 .how-step-card:hover .how-step-card-image {
-  transform: rotateY(360deg) scale(1.02);
-  filter: drop-shadow(0 8px 20px rgba(109, 53, 181, 0.15)) brightness(1.05);
-  opacity: 0.40;
+  transform: rotateY(360deg) scale(1.05);
+  filter: drop-shadow(0 8px 20px rgba(109, 53, 181, 0.25)) brightness(1.05);
 }
 
 @media (prefers-reduced-motion: reduce) {
   .how-step-card-image { transition: none; }
-  .how-step-card:hover .how-step-card-image { transform: none; opacity: 0.25; }
+  .how-step-card:hover .how-step-card-image { transform: none; }
 }
 
-/* Número do passo - glifo da fonte La Obrige, com pulsação luminosa */
-.how-step-number {
-  font-family: "La Obrige", Georgia, serif;
-  font-weight: 400;
-  font-size: 1.75rem;
-  line-height: 1;
-  color: #6D35B5;
-  text-shadow: 0 0 8px rgba(185, 154, 239, 0.3), 0 0 16px rgba(185, 154, 239, 0.15);
-  animation: step-number-glow 2.8s ease-in-out infinite;
+/* Texto do passo alinhado ├á esquerda dentro do container centralizado */
+.how-step-text {
+  width: 100%;
+  max-width: 32ch;
 }
 
-@keyframes step-number-glow {
-  0%, 100% { 
-    opacity: 0.85; 
-    text-shadow: 0 0 4px rgba(185, 154, 239, 0.3), 0 0 8px rgba(185, 154, 239, 0.15); 
-  }
-  50% { 
-    opacity: 1; 
-    text-shadow: 0 0 12px rgba(185, 154, 239, 0.7), 0 0 24px rgba(185, 154, 239, 0.4), 0 0 32px rgba(215, 184, 117, 0.15); 
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .how-step-number { animation: none; }
-}
-
-/* Card com alinhamento à esquerda */
-.how-step-card {
-  align-items: flex-start !important;
-  transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
-  isolation: isolate;
-}
-
-.how-step-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(137, 85, 216, 0.42);
-  box-shadow: 0 18px 38px -15px rgba(36, 17, 61, 0.2), 0 0 24px rgba(185,154,239,.16);
-}
-
-/* Fundo atmosférico do hero: gradientes profundos e pontos de luz discretos. */
+/* Fundo atmosf├®rico do hero: gradientes profundos e pontos de luz discretos. */
 .hero-section {
   background:
     radial-gradient(ellipse at 78% 24%, rgba(137, 85, 216, 0.30), transparent 34%),
@@ -620,7 +585,7 @@ nav a {
   box-shadow: 0 16px 32px -10px rgba(36, 17, 61, 0.12);
 }
 
-/* Hover para ilustrações */
+/* Hover para ilustra├º├Áes */
 .illustration-hover {
   transition: transform 0.22s ease, opacity 0.22s ease;
 }
@@ -630,7 +595,7 @@ nav a {
 }
 
 /* ==========================================================================
-   MAGIC WAND CURSOR — Animated sparkly cursor
+   MAGIC WAND CURSOR ÔÇö Animated sparkly cursor
    Source: https://www.rw-designer.com/cursor-set/magic-wand (Magic_Wand_Busy.ani)
    3 frames, 32x32px, hotspot 15 15, 0.5s cycle
    ========================================================================== */
@@ -694,19 +659,19 @@ nav a {
    ELEMENTOS AUXILIARES
    ========================================================================== */
 
-/* Botões menores e mais delicados */
+/* Bot├Áes menores e mais delicados */
 .btn-sm {
   padding: 0.5rem 1rem;
   font-size: 0.875rem;
 }
 
-/* Links de navegação do cabeçalho mais sutis */
+/* Links de navega├º├úo do cabe├ºalho mais sutis */
 .nav-link {
   transition: color 0.3s ease;
 }
 
 /* ==========================================================================
-   AJUSTES DE PROPORÇÃO E MICROINTERAÇÕES
+   AJUSTES DE PROPOR├ç├âO E MICROINTERA├ç├òES
    ========================================================================== */
 
 .heading-punctuation {
@@ -772,7 +737,7 @@ nav a {
   filter: drop-shadow(0 15px 18px rgba(109,53,181,.18)) drop-shadow(0 0 13px rgba(185,154,239,.48)) brightness(1.045);
 }
 
-/* Marcador da seção: caractere 6 da fonte La Obrige, sem cápsula. */
+/* Marcador da se├º├úo: caractere 6 da fonte La Obrige, sem c├ípsula. */
 .consultation-section-kicker {
   display: inline-flex;
   align-items: center;
@@ -795,8 +760,8 @@ nav a {
   display: block;
 }
 
-/* O caractere 5 é o sol da própria La Obrige. Ele fica fora do fluxo do texto
-   para que a tagline e o título principal comecem exatamente no mesmo eixo. */
+/* O caractere 5 ├® o sol da pr├│pria La Obrige. Ele fica fora do fluxo do texto
+   para que a tagline e o t├¡tulo principal comecem exatamente no mesmo eixo. */
 .consultation-card-header {
   padding-left: 1.65rem;
 }
@@ -942,7 +907,7 @@ main {
 }
 
 
-/* Microbrilho nos botões principais, sem alterar suas cores de identidade. */
+/* Microbrilho nos bot├Áes principais, sem alterar suas cores de identidade. */
 a.inline-flex.rounded-full {
   position: relative;
   overflow: hidden;
@@ -971,10 +936,10 @@ a.inline-flex.rounded-full:hover::after {
 }
 
 
-/* Imagens que abrem a visualização ampliada. */
+/* Imagens que abrem a visualiza├º├úo ampliada. */
 img[data-lightbox-src] { cursor: zoom-in; }
 
-/* Ondas orgânicas um pouco mais presentes, sem invadir o conteúdo. */
+/* Ondas org├ónicas um pouco mais presentes, sem invadir o conte├║do. */
 .section-wave {
   height: 2.25rem;
 }
@@ -982,7 +947,8 @@ img[data-lightbox-src] { cursor: zoom-in; }
   .section-wave { height: 3rem; }
 }
 
-/* Pontos de luz atmosféricos na chamada final, no mesmo estilo do hero. */
+
+/* Pontos de luz atmosf├®ricos na chamada final, no mesmo estilo do hero. */
 .section-fireflies {
   position: absolute;
   inset: 4% 3%;
@@ -1029,7 +995,7 @@ img[data-lightbox-src] { cursor: zoom-in; }
 }
 
 
-/* Marcadores tipográficos da seção de consultas — símbolo 5 em posição natural. */
+/* Marcadores tipogr├íficos da se├º├úo de consultas ÔÇö s├¡mbolo 5 em posi├º├úo natural. */
 .consultation-section-kicker { display:inline-flex; align-items:center; gap:.55rem; color:#7650A8; font-family:"Montserrat",sans-serif; font-size:.78rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; }
 .consultation-card-header { padding-left:0; text-align:left; }
 .consultation-card-tagline { display:flex; align-items:center; justify-content:flex-start; gap:.7rem; width:100%; text-align:left; letter-spacing:.015em; }
@@ -1039,3 +1005,8 @@ img[data-lightbox-src] { cursor: zoom-in; }
 .consultation-card-header h3 { margin-top:.55rem; text-align:left; }
 @keyframes consultation-glyph-glow { 0%,100% { opacity:.82; text-shadow:0 0 4px rgba(185,154,239,.28),0 0 9px rgba(185,154,239,.12); } 50% { opacity:1; text-shadow:0 0 8px rgba(185,154,239,.76),0 0 17px rgba(185,154,239,.42),0 0 25px rgba(215,184,117,.22); } }
 @media (prefers-reduced-motion:reduce) { .consultation-section-symbol,.consultation-card-symbol { animation:none; } }
+
+
+
+
+
