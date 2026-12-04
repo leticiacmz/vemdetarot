@@ -482,94 +482,57 @@ nav a {
   70% { opacity: .55; transform: translate3d(-2px, -1px, 0) scale(.9); }
 }
 
-/* Carta decorativa integrada ao card - sem moldura */
+/* Carta decorativa integrada ao card - discreta, nos cantos */
 .how-step-card-image {
-  width: 76px;
-  height: 76px;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
   transform-origin: center;
-  transition: transform 600ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 600ms ease;
-  filter: drop-shadow(0 4px 12px rgba(36, 17, 61, 0.15));
+  transition: transform 800ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 800ms ease, opacity 800ms ease;
+  filter: drop-shadow(0 4px 12px rgba(36, 17, 61, 0.1));
+  opacity: 0.15;
 }
 
 .how-step-card:hover .how-step-card-image {
-  transform: rotateY(360deg) scale(1.05);
-  filter: drop-shadow(0 8px 20px rgba(109, 53, 181, 0.25)) brightness(1.05);
+  transform: rotateY(360deg) scale(1.02);
+  filter: drop-shadow(0 8px 20px rgba(109, 53, 181, 0.15)) brightness(1.02);
+  opacity: 0.25;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .how-step-card-image { transition: none; }
-  .how-step-card:hover .how-step-card-image { transform: none; }
+  .how-step-card:hover .how-step-card-image { transform: none; opacity: 0.15; }
 }
 
-/* Elemento decorativo do passo (bolinha com número) - refinada */
-.step-number-badge {
-  position: relative;
-  isolation: isolate;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #9A72D0, #6D35B5 70%);
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 
-    0 4px 16px -4px rgba(137, 85, 216, 0.4),
-    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+/* Número do passo - apenas o número, sem círculo, com pulsação luminosa */
+.how-step-number {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #6D35B5;
+  text-shadow: 0 0 8px rgba(185, 154, 239, 0.3), 0 0 16px rgba(185, 154, 239, 0.15);
+  animation: step-number-glow 2.8s ease-in-out infinite;
 }
 
-.step-number-badge::before {
-  content: "";
-  position: absolute;
-  inset: -2px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(154, 114, 208, 0.3);
-  animation: step-badge-ring-pulse 3s ease-in-out infinite;
-}
-
-.step-number-badge span {
-  position: relative;
-  z-index: 1;
-  font-family: "La Obrige", Georgia, serif;
-  font-weight: 400;
-  font-size: 1rem;
-  color: white;
-  text-shadow: 0 0 8px rgba(185, 154, 239, 0.6), 0 0 16px rgba(185, 154, 239, 0.3);
-  animation: step-badge-glyph-glow 2.5s ease-in-out infinite;
-}
-
-@keyframes step-badge-ring-pulse {
+@keyframes step-number-glow {
   0%, 100% { 
-    opacity: 0.4; 
-    transform: scale(1); 
-  }
-  50% { 
-    opacity: 0.8; 
-    transform: scale(1.15); 
-  }
-}
-
-@keyframes step-badge-glyph-glow {
-  0%, 100% { 
-    opacity: 0.9; 
-    text-shadow: 0 0 4px rgba(185, 154, 239, 0.4), 0 0 8px rgba(185, 154, 239, 0.2); 
+    opacity: 0.85; 
+    text-shadow: 0 0 4px rgba(185, 154, 239, 0.3), 0 0 8px rgba(185, 154, 239, 0.15); 
   }
   50% { 
     opacity: 1; 
-    text-shadow: 0 0 12px rgba(185, 154, 239, 0.9), 0 0 24px rgba(185, 154, 239, 0.5), 0 0 32px rgba(215, 184, 117, 0.2); 
+    text-shadow: 0 0 12px rgba(185, 154, 239, 0.7), 0 0 24px rgba(185, 154, 239, 0.4), 0 0 32px rgba(215, 184, 117, 0.15); 
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .step-number-badge::before,
-  .step-number-badge span { animation: none; }
+  .how-step-number { animation: none; }
 }
 
-/* Texto do passo alinhado à esquerda dentro do container centralizado */
-.how-step-text {
-  width: 100%;
-  max-width: 32ch;
+/* Card com alinhamento à esquerda */
+.how-step-card {
+  align-items: flex-start !important;
 }
 
 /* Fundo atmosférico do hero: gradientes profundos e pontos de luz discretos. */

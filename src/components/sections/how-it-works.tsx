@@ -6,19 +6,19 @@ const howItWorks = {
   heading: "Seu caminho até a leitura",
   steps: [
     {
-      number: "01",
+      number: "1",
       title: "Escolha sua consulta",
       description:
         "Veja as três modalidades disponíveis e identifique qual delas faz mais sentido para o seu momento.",
     },
     {
-      number: "02",
+      number: "2",
       title: "Entre em contato e agende",
       description:
         "Mande uma mensagem pelo WhatsApp com a consulta desejada. Vamos combinar o dia e o melhor horário para você.",
     },
     {
-      number: "03",
+      number: "3",
       title: "Receba sua leitura",
       description:
         "Consulta realizada online. Você recebe as fotos das cartas e áudios com as interpretações.",
@@ -51,10 +51,10 @@ export const HowItWorks = () => {
           {howItWorks.steps.map((step, i) => (
             <article
               key={step.number}
-              className="relative flex flex-col items-center text-center p-4 sm:p-5 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
+              className="relative flex flex-col items-start p-4 sm:p-5 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
-              {/* Carta decorativa integrada ao fundo do card */}
-              <div className="how-step-art absolute right-3 top-3 z-10">
+              {/* Carta decorativa integrada ao fundo do card - discreta, nos cantos */}
+              <div className="how-step-art absolute right-2 top-2 z-0 w-[90px] h-[120px] opacity-15">
                 <Image
                   src={
                     i === 0
@@ -64,18 +64,18 @@ export const HowItWorks = () => {
                       : "/images/brand/carta-justica.png"
                   }
                   alt={`Carta decorativa do passo ${step.number}`}
-                  className="how-step-card-image h-[76px] w-[52px] object-contain"
+                  className="how-step-card-image w-full h-full object-contain"
                   width={i === 0 ? 507 : 433}
                   height={i === 0 ? 793 : i === 1 ? 655 : 693}
                 />
               </div>
-              <div className="step-number-badge mb-3 shadow-mystic relative z-10">
-                <span>{step.number}</span>
-              </div>
-              <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2">
-                {step.title}
-              </h3>
-              <div className="how-step-text max-w-[32ch] mx-auto">
+              <div className="relative z-10 w-full max-w-[32ch]">
+                <span className="how-step-number font-title text-title-lg text-purple-main mb-3 block">
+                  {step.number}
+                </span>
+                <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2 text-left">
+                  {step.title}
+                </h3>
                 <p className="text-body-xs sm:text-body-sm text-slate-700 leading-relaxed text-left">
                   {step.description}
                 </p>
