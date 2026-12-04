@@ -90,7 +90,7 @@ export const HowItWorks = () => {
             >
               <div className="relative z-10 w-full max-w-[32ch] pr-14">
                 <span
-                  className="how-step-number inline-flex items-baseline gap-1 text-purple-main mb-3"
+                  className="how-step-number inline-flex items-baseline gap-2 text-purple-main mb-3"
                   aria-hidden="true"
                 >
                   <span className="font-body text-title-lg">{step.number}</span>
