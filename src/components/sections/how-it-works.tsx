@@ -14,7 +14,7 @@ const howItWorks = {
     },
     {
       number: "2",
-      title: "Entre em contato e agende",
+      title: "Agende sua consulta",
       description:
         "Mande uma mensagem pelo WhatsApp com a consulta desejada. Vamos combinar o dia e o melhor horário para você.",
     },
