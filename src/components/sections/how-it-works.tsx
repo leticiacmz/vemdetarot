@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SectionWave } from "@/components/ui/section-wave";
 
 const howItWorks = {
   kicker: "Como funciona",
@@ -20,58 +21,70 @@ const howItWorks = {
       number: "03",
       title: "Receba sua leitura",
       description:
-        "A consulta é realizada online, com acolhimento e sigilo. Você recebe as fotos das cartas e áudios com as interpretações.",
+        "Consulta realizada online. Você recebe as fotos das cartas e áudios com as interpretações.",
     },
   ],
 } as const;
 
 export const HowItWorks = () => {
   return (
-    <section id="como-funciona" className="py-12 sm:py-16 bg-bg-light">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-12 sm:mb-16">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
-            {howItWorks.kicker}
-          </span>
-          <h2 className="font-title text-title-2xl sm:text-title-3xl text-purple-deep leading-tight mt-3">
+    <section id="como-funciona" className="relative py-10 sm:py-14 pb-14 sm:pb-18 bg-bg-light">
+      <Image
+        src="/images/brand/sol.png"
+        alt="Sol decorativo"
+        width={256}
+        height={256}
+        className="pointer-events-none absolute -right-3 top-1 z-0 w-20 opacity-25 sm:right-5 sm:w-24"
+      />
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="text-center mb-9 sm:mb-11">
+          <div className="consultation-section-kicker" style={{ color: "#7650A8" }}>
+            <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
+            <span>{howItWorks.kicker}</span>
+          </div>
+          <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-tight mt-4">
             {howItWorks.heading}
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
+        <div className="grid md:grid-cols-3 gap-4 sm:gap-5 max-w-6xl mx-auto">
           {howItWorks.steps.map((step, i) => (
             <article
               key={step.number}
-              className="relative flex flex-col items-center text-center p-4 sm:p-6 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden"
+              className="relative flex flex-col items-center text-center p-4 sm:p-5 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
-              {/* Decorative card image floating */}
-              <Image
-                src={
-                  i === 0
-                    ? "/images/brand/carta-enforcado.png"
-                    : i === 1
-                    ? "/images/brand/carta-torre.png"
-                    : "/images/brand/carta-justica.png"
-                }
-                alt={`Elemento decorativo passo ${step.number}`}
-                className="absolute -top-6 -right-6 w-20 h-28 opacity-10 pointer-events-none illustration-hover"
-                width={i === 0 ? 507 : i === 1 ? 433 : 433}
-                height={i === 0 ? 793 : i === 1 ? 655 : 693}
-                style={{ objectFit: "contain" }}
-              />
-              <div className="w-9 h-9 rounded-full bg-purple-main flex items-center justify-center text-white font-title text-base mb-3 shadow-mystic relative z-10">
-                {step.number}
+              {/* Carta decorativa integrada ao fundo do card */}
+              <div className="how-step-art absolute right-3 top-3 z-10">
+                <Image
+                  src={
+                    i === 0
+                      ? "/images/brand/carta-enforcado.png"
+                      : i === 1
+                      ? "/images/brand/carta-torre.png"
+                      : "/images/brand/carta-justica.png"
+                  }
+                  alt={`Carta decorativa do passo ${step.number}`}
+                  className="how-step-card-image h-[76px] w-[52px] object-contain"
+                  width={i === 0 ? 507 : 433}
+                  height={i === 0 ? 793 : i === 1 ? 655 : 693}
+                />
               </div>
-              <h3 className="font-title text-title-base text-purple-deep leading-tight mb-2">
+              <div className="step-number-badge mb-3 shadow-mystic relative z-10">
+                <span>{step.number}</span>
+              </div>
+              <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2">
                 {step.title}
               </h3>
-              <p className="text-body-sm text-slate-700 leading-relaxed">
-                {step.description}
-              </p>
+              <div className="how-step-text max-w-[32ch] mx-auto">
+                <p className="text-body-xs sm:text-body-sm text-slate-700 leading-relaxed text-left">
+                  {step.description}
+                </p>
+              </div>
             </article>
           ))}
         </div>
       </div>
+      <SectionWave fill="#FFFFFF" />
     </section>
   );
 };
