@@ -6,6 +6,7 @@ import { about } from "@/data/content";
 import { contact } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import { SectionWave } from "@/components/ui/section-wave";
 
 const whatsappHref = whatsappLink(
   contact.whatsapp,
@@ -16,12 +17,12 @@ export const About = () => {
   return (
     <section
       id="sobre"
-      className="section-fade-to-light bg-white pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-16 lg:pb-24"
+      className="relative bg-white pt-10 pb-16 sm:pt-14 sm:pb-22 lg:pt-16 lg:pb-24"
     >
-      <div className="mx-auto w-full max-w-7xl px-6">
-		<div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-4">
+      <div className="mx-auto w-full max-w-7xl px-6 relative z-10">
+        <div className="grid grid-cols-1 items-start gap-7 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-5">
           {/* Fotografia e elementos decorativos */}
-          <div className="relative isolate mx-auto w-full max-w-[390px] lg:sticky lg:top-28 lg:mx-0 lg:ml-8">
+          <div className="relative isolate mx-auto w-full max-w-[350px] lg:sticky lg:top-28 lg:mx-auto lg:translate-x-5">
             {/* Iluminação atrás da fotografia */}
             <div
               aria-hidden="true"
@@ -37,6 +38,8 @@ export const About = () => {
                 priority
                 sizes="(max-width: 1023px) 90vw, 390px"
                 className="object-cover object-center illustration-hover"
+                data-lightbox-src="/images/brand/rosana-tarologa.jpg"
+                data-lightbox-alt={about.imageAlt}
               />
             </div>
 
@@ -48,7 +51,7 @@ export const About = () => {
               width={108}
               height={137}
               sizes="108px"
-              className="pointer-events-none absolute -right-5 -top-5 z-20 h-20 w-16 select-none object-contain opacity-50"
+              className="pointer-events-none absolute -right-5 -top-5 z-20 h-20 w-16 select-none object-contain opacity-60"
             />
 
             {/* Ramo inferior esquerdo */}
@@ -59,7 +62,7 @@ export const About = () => {
               width={107}
               height={137}
               sizes="107px"
-              className="pointer-events-none absolute -bottom-7 -left-6 z-20 h-20 w-16 select-none object-contain opacity-50"
+              className="pointer-events-none absolute -bottom-7 -left-6 z-20 h-20 w-16 select-none object-contain opacity-60"
             />
 
             {/* Estrelas e símbolos */}
@@ -70,21 +73,24 @@ export const About = () => {
               width={70}
               height={470}
               sizes="70px"
-              className="pointer-events-none absolute -left-8 top-[15%] z-20 h-[180px] w-14 select-none object-contain opacity-30"
+              className="pointer-events-none absolute -left-8 top-[15%] z-20 h-[180px] w-14 select-none object-contain opacity-40"
             />
           </div>
 
           {/* Conteúdo textual */}
-          <div className="min-w-0 w-full space-y-6 lg:py-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-lavender/50 bg-lilac-light px-4 py-2 font-body text-xs font-medium text-purple-main">
-              {about.kicker}
+          <div className="min-w-0 w-full space-y-4 lg:py-3 lg:pr-5 lg:pl-1">
+            <div className="text-center mb-9 sm:mb-11">
+              <div className="consultation-section-kicker" style={{ color: "#7650A8" }}>
+                <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
+                <span>{about.kicker}</span>
+              </div>
+
+              <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-snug mt-4">
+                {about.heading}
+              </h2>
             </div>
 
-            <h2 className="section-title max-w-none text-purple-deep">
-              {about.heading}
-            </h2>
-
-            <div className="w-full min-w-0 space-y-6">
+            <div className="w-full min-w-0 space-y-5">
               {about.body.map((paragraph, i) => (
                 <p
                   key={i}
@@ -103,8 +109,9 @@ export const About = () => {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
+                shimmer
               >
-                <Phone className="mr-2 h-4 w-4" aria-hidden="true" />
+                <Phone className="mr-2 h-4 w-4 fill-current" aria-hidden="true" />
                 {about.cta}
               </Button>
 
@@ -119,6 +126,7 @@ export const About = () => {
           </div>
         </div>
       </div>
+      <SectionWave fill="#FAF7FF" />
     </section>
   );
 };

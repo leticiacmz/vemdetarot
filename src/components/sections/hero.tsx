@@ -30,7 +30,7 @@ export const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-10 items-center">
           {/* Text content */}
           <div className="space-y-4 lg:space-y-5 max-w-xl lg:max-w-none">
-            <div className="text-center mb-4">
+            <div className="mb-4">
               <div className="consultation-section-kicker hero-kicker" style={{ color: "#D7B875" }}>
                 <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#D7B875" }}>6</span>
                 <span>{hero.kicker}</span>
@@ -39,7 +39,7 @@ export const Hero = () => {
 
             <h1
               id="hero-heading"
-              className="font-body text-title-xl md:text-title-2xl text-white leading-[1.7] tracking-tight font-medium"
+              className="font-body text-title-xl md:text-title-2xl text-white leading-[1.8] tracking-tight font-medium"
             >
               {hero.headline}
             </h1>
@@ -60,8 +60,9 @@ export const Hero = () => {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
+                shimmer
               >
-                <Phone className="mr-1 h-4 w-4" aria-hidden="true" />
+                <Phone className="mr-1 h-4 w-4 fill-current" aria-hidden="true" />
                 {hero.primaryCta}
               </Button>
 
