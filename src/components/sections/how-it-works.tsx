@@ -135,7 +135,7 @@ export const HowItWorks = () => {
               className="relative flex flex-col p-4 sm:p-6 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
               <div className="relative z-10 w-full max-w-[32ch] mx-auto px-4">
-                <h3 className="inline-flex items-baseline gap-1.5 text-purple-deep mb-3">
+                <h3 className="inline-flex items-baseline gap-1.5 mb-3" style={{ color: "#7650A8" }}>
                   <span className="font-body text-body-lg">{step.number}</span>
                   <span className="font-title text-title-sm">3</span>
                   <span className="font-title text-title-sm leading-snug">{step.title}</span>
