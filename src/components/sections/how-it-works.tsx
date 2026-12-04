@@ -41,6 +41,25 @@ export const HowItWorks = () => {
         className="pointer-events-none absolute -right-3 top-1 z-0 w-20 opacity-25 sm:right-5 sm:w-24"
       />
 
+      {/* Elemento decorativo de fundo - caminho ornamental sutil */}
+      <svg 
+        className="como-funciona-bg-accent" 
+        viewBox="0 0 200 200" 
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M 20 100 Q 50 50, 100 100 Q 150 150, 180 100"
+          fill="none"
+          stroke="#6D35B5"
+          strokeWidth="1.5"
+          strokeLinecap="round"
+          strokeDasharray="8 12"
+        />
+        <circle cx="20" cy="100" r="3" fill="#6D35B5" opacity="0.5" />
+        <circle cx="180" cy="100" r="3" fill="#6D35B5" opacity="0.5" />
+      </svg>
+
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-9 sm:mb-11">
           <div
@@ -63,34 +82,18 @@ export const HowItWorks = () => {
         </div>
 
         <div className="grid md:grid-cols-3 gap-4 sm:gap-5 max-w-6xl mx-auto">
-          {howItWorks.steps.map((step, i) => (
+          {howItWorks.steps.map((step) => (
             <article
               key={step.number}
               className="relative flex flex-col items-start p-4 sm:p-5 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
-              <div className="how-step-art absolute right-0 bottom-0 z-0 w-[54px] h-[76px] overflow-hidden pointer-events-none">
-                <Image
-                  src={
-                    i === 0
-                      ? "/images/brand/carta-enforcado.png"
-                      : i === 1
-                      ? "/images/brand/carta-torre.png"
-                      : "/images/brand/carta-justica.png"
-                  }
-                  alt=""
-                  aria-hidden="true"
-                  className="how-step-card-image"
-                  width={i === 0 ? 507 : 433}
-                  height={i === 0 ? 793 : i === 1 ? 655 : 693}
-                />
-              </div>
-
               <div className="relative z-10 w-full max-w-[32ch] pr-14">
                 <span
-                  className="how-step-number font-title text-purple-main mb-3 block"
+                  className="how-step-number inline-flex items-baseline gap-1 text-purple-main mb-3"
                   aria-hidden="true"
                 >
-                  {step.number}
+                  <span className="font-body text-title-lg">{step.number}</span>
+                  <span className="font-title text-title-lg">3</span>
                 </span>
 
                 <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2 text-left">
