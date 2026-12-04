@@ -3,7 +3,7 @@ import { SectionWave } from "@/components/ui/section-wave";
 
 const howItWorks = {
   kicker: "Como funciona",
-  heading: "Seu caminho até a leitura",
+  heading: "Siga seu caminho até a leitura",
   steps: [
     {
       number: "1",
@@ -42,7 +42,7 @@ export const HowItWorks = () => {
             <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
             <span>{howItWorks.kicker}</span>
           </div>
-          <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-tight mt-4">
+          <h2 className="consultation-section-heading font-title text-title-lg sm:text-title-xl text-purple-deep leading-snug mt-4">
             {howItWorks.heading}
           </h2>
         </div>
