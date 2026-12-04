@@ -135,16 +135,10 @@ export const HowItWorks = () => {
               className="relative flex flex-col p-4 sm:p-6 rounded-2xl bg-white border border-lilac-light/60 shadow-card overflow-hidden how-step-card"
             >
               <div className="relative z-10 w-full max-w-[32ch] mx-auto px-4">
-                <span
-                  className="how-step-number inline-flex items-baseline gap-2 text-purple-main mb-3"
-                  aria-hidden="true"
-                >
+                <h3 className="inline-flex items-baseline gap-1.5 text-purple-deep mb-3">
                   <span className="font-body text-body-lg">{step.number}</span>
-                  <span className="font-title text-title-lg">3</span>
-                </span>
-
-                <h3 className="font-title text-title-sm sm:text-title-base text-purple-deep leading-snug mb-2 text-left">
-                  {step.title}
+                  <span className="font-title text-title-sm">3</span>
+                  <span className="font-title text-title-sm leading-snug">{step.title}</span>
                 </h3>
 
                 <p className="text-body-xs sm:text-body-sm text-slate-700 leading-relaxed text-left">
