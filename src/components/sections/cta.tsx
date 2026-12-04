@@ -48,8 +48,9 @@ export const CTA = () => {
             target="_blank"
             rel="noopener noreferrer"
             className="text-purple-deep"
+            shimmer
           >
-            <Phone className="w-4 h-4 mr-2" aria-hidden="true" />
+            <Phone className="w-4 h-4 mr-2 fill-current" aria-hidden="true" />
             {cta.cta}
           </Button>
           <Link

@@ -1,24 +1,34 @@
-
 import Image from "next/image";
+import { Phone } from "lucide-react";
 import { consultationsSection } from "@/data/content";
 import { consultations, pricePlaceholder } from "@/data/consultations";
 import { contact } from "@/data/config";
 import { Button } from "@/components/ui/button";
 import { whatsappLink } from "@/lib/utils";
+import { SectionWave } from "@/components/ui/section-wave";
 
 export const Consultations = () => {
   return (
     <section
       id="consultas"
-      className="relative isolate bg-lilac-light/30 pt-10 pb-12 sm:pt-14 sm:pb-18 after:content-[''] after:absolute after:inset-x-0 after:bottom-0 after:h-4 after:pointer-events-none after:bg-gradient-to-b after:from-transparent after:to-[#FAF7FF]"
+      className="consultations-section relative isolate bg-[#F5EFFE] pt-10 pb-14 sm:pt-14 sm:pb-20"
     >
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-12 sm:mb-16">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-purple-main text-xs font-body font-medium border border-lavender/60 shadow-soft">
-            {consultationsSection.kicker}
-          </span>
+      <Image
+        src="/images/brand/ramo-direito.png"
+        alt=""
+        aria-hidden="true"
+        width={108}
+        height={137}
+        className="pointer-events-none absolute right-2 top-4 z-0 w-16 opacity-20 sm:right-8 sm:w-20"
+      />
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="text-center mb-9 sm:mb-11">
+          <div className="consultation-section-kicker">
+            <span className="consultation-section-symbol" aria-hidden="true">6</span>
+            <span>{consultationsSection.kicker}</span>
+          </div>
 
-          <h2 className="font-title text-title-2xl sm:text-title-3xl text-purple-deep leading-tight mt-4">
+          <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-tight mt-4">
             {consultationsSection.heading}
           </h2>
 
@@ -27,118 +37,115 @@ export const Consultations = () => {
           </p>
         </div>
 
-        <div className="space-y-6 sm:space-y-8 max-w-5xl mx-auto">
-          {consultations.map((modality) => {
-            const whatsappHref = whatsappLink(
-              contact.whatsapp,
-              modality.whatsappMessage,
-            );
-
-            const imageDimensions = modality.image.includes("carta-estrela")
-              ? { width: 417, height: 662 }
-              : modality.image.includes("carta-forca")
-                ? { width: 452, height: 706 }
-                : { width: 434, height: 689 };
+        <div className="space-y-5 sm:space-y-6 max-w-4xl mx-auto">
+          {consultations.map((modality, index) => {
+            const whatsappHref = whatsappLink(contact.whatsapp, modality.whatsappMessage);
 
             return (
-              <div
+              <article
                 key={modality.id}
-                className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6"
+                className="consultation-card consultation-card-layout relative isolate grid grid-cols-1 sm:grid-cols-[190px_minmax(0,1fr)] items-stretch gap-3 sm:gap-6 rounded-2xl border border-lilac-light/70 bg-white/95 p-4 sm:p-6"
               >
-                {/* Independent illustration */}
-                <div className="relative w-full sm:w-[28%] sm:flex-shrink-0 h-[170px] sm:h-[300px] flex items-center justify-center">
+                <Image
+                  src="/images/brand/estrelas-simbolos.png"
+                  alt=""
+                  aria-hidden="true"
+                  width={80}
+                  height={300}
+                  className={`consultation-card-stars pointer-events-none absolute z-0 w-10 sm:w-12 ${index % 2 === 0 ? "right-3 top-5" : "left-3 bottom-5"}`}
+                />
+                <Image
+                  src="/images/brand/ramo-esquerdo.png"
+                  alt=""
+                  aria-hidden="true"
+                  width={108}
+                  height={137}
+                  className={`consultation-card-branch pointer-events-none absolute z-0 w-16 sm:w-20 ${index % 2 === 0 ? "left-2 bottom-2" : "right-2 top-2"}`}
+                />
+
+                <div className="consultation-art-frame relative z-10 flex min-h-[190px] items-center justify-center sm:min-h-[270px] sm:px-2">
                   <Image
                     src={modality.image}
                     alt={modality.alt}
-                    width={imageDimensions.width}
-                    height={imageDimensions.height}
+                    width={500}
+                    height={800}
                     loading="lazy"
-                    className="w-full h-full object-contain drop-shadow-[0_16px_28px_rgba(36,17,61,0.16)] illustration-hover"
+                    className="consultation-card-art h-[190px] w-auto max-w-full object-contain sm:h-[260px]"
                   />
                 </div>
 
-                {/* Consultation information */}
-                <article className="w-full min-w-0 flex-1 rounded-2xl bg-white border border-lilac-light/60 shadow-card p-4 sm:p-6 transition-shadow duration-300 hover:shadow-mystic">
-                  <div className="text-left mb-5">
-                    <span className="inline-flex text-xs font-body font-medium text-purple-main bg-lilac-light/50 px-3 py-1 rounded-full border border-lavender/50">
-                      {modality.tagline}
-                    </span>
+                <div className="relative z-10 flex min-w-0 flex-col justify-center py-1 sm:py-2">
+                  <header className="consultation-card-header relative mb-3 sm:mb-4">
+					  <div className="consultation-card-tagline relative flex items-center justify-between text-sm font-body font-semibold text-purple-main sm:text-[0.95rem]">
+						<span>{modality.tagline}</span>
+						<span className="consultation-card-symbol ml-4 shrink-0" aria-hidden="true">
+						  5
+						</span>
+					  </div>
 
-                    <h3 className="font-title text-title-base sm:text-title-lg text-purple-deep leading-tight mt-2">
-                      {modality.name}
-                    </h3>
-                  </div>
+					  <h3 className="mt-2.5 text-left font-title text-title-base leading-[1.25] text-purple-deep sm:text-title-lg">
+						{modality.name}
+					  </h3>
+					</header>
 
-                  <div className="text-left">
-                    <p className="text-body-sm text-slate-700 leading-relaxed mb-5">
-                      {modality.description}
-                    </p>
+                  <p className="consultation-description mb-4 text-[0.875rem] leading-[1.75] text-slate-700 sm:text-[0.9rem]">
+                    {modality.description}
+                  </p>
 
-                    {modality.options.length > 0 && (
-                      <div className="mb-5">
-                        <span className="block text-xs font-body font-semibold text-slate-500 uppercase tracking-wider mb-2">
-                          Opções disponíveis
-                        </span>
+                  {modality.options.length > 0 && (
+                    <div className="mb-4">
+                      <span className="mb-2 block text-xs font-body font-semibold uppercase tracking-wider text-purple-main">
+                        Opções disponíveis
+                      </span>
+                      <ul className="space-y-2">
+                        {modality.options.map((option, optionIndex) => (
+                          <li key={optionIndex} className="flex items-center gap-2.5 text-sm font-body leading-relaxed text-slate-700">
+                            <span className="consultation-option-spark" aria-hidden="true">✦</span>
+                            <span>{option}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
 
-                        <ul className="space-y-1.5">
-                          {modality.options.map((option, index) => (
-                            <li
-                              key={index}
-                              className="flex items-center gap-2.5 text-sm font-body leading-relaxed text-slate-700"
-                            >
-                              <span className="w-2 h-2 rounded-full bg-purple-main shrink-0" />
-                              {option}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    )}
+                  {modality.highlight && (
+                    <div className="consultation-highlight mb-3 rounded-r-xl border-l-2 border-lavender bg-lilac-light/25 px-4 py-3">
+                      <p className="text-[0.82rem] leading-relaxed italic text-slate-700">
+                        {modality.highlight}
+                      </p>
+                    </div>
+                  )}
 
-                    {modality.highlight && (
-                      <div className="mb-5 pl-4 border-l-2 border-purple-main bg-lilac-light/30 p-4 rounded-r-xl">
-                        <p className="text-body-sm text-slate-700 leading-relaxed italic">
-                          {modality.highlight}
-                        </p>
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="mt-6 pt-5 border-t border-lilac-light/50">
-                    {modality.id === "tiragens-fixas" ? (
-                      <>
-                        <p className="font-title text-title-xs text-purple-deep mb-5">
-                          {pricePlaceholder}
-                        </p>
-                        <p className="text-xs text-slate-500 mt-3">
-                          Pagamento pode ser feito por Pix, PayPal ou cartão de
-                          crédito, com acréscimo da taxa da administradora.
-                        </p>
-                      </>
-                    ) : (
-                      <p className="text-xs text-slate-500 mb-4">
-                        Pagamento pode ser feito por Pix, PayPal ou cartão de
-                        crédito, com acréscimo da taxa da administradora.
+                  <div className="mt-2 border-t border-lilac-light/70 pt-4">
+                    {modality.id === "tiragens-fixas" && (
+                      <p className="mb-3 font-title text-title-xs text-purple-deep">
+                        {pricePlaceholder}
                       </p>
                     )}
-
+                    <p className="mb-3 text-[0.68rem] leading-relaxed text-slate-500">
+                      Pagamento pode ser feito por Pix, PayPal ou cartão de crédito, com acréscimo da taxa da administradora.
+                    </p>
                     <Button
                       asChild
-                      variant="default"
+                      variant="gold"
                       size="sm"
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-3 w-full sm:w-auto"
+                      className="w-full sm:w-auto"
+                      shimmer
                     >
+                      <Phone className="mr-1 h-4 w-4 fill-current" aria-hidden="true" />
                       Agende sua consulta
                     </Button>
                   </div>
-                </article>
-              </div>
+                </div>
+              </article>
             );
           })}
         </div>
       </div>
+      <SectionWave fill="#FFFFFF" />
     </section>
   );
 };
