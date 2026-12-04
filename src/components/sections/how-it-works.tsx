@@ -93,7 +93,7 @@ export const HowItWorks = () => {
                   className="how-step-number inline-flex items-baseline gap-2 text-purple-main mb-3"
                   aria-hidden="true"
                 >
-                  <span className="font-body text-title-lg">{step.number}</span>
+                  <span className="font-body text-body-lg">{step.number}</span>
                   <span className="font-title text-title-lg">3</span>
                 </span>
 
