@@ -33,8 +33,8 @@ export const consultations: ConsultationModality[] = [
     highlight: "Ideal para quem busca respostas mais direcionadas.",
     whatsappMessage:
       "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de perguntas avulsas (1, 2 ou 3 perguntas).",
-    image: "/images/brand/carta-estrela.png",
-    alt: "Carta de tarot A Estrela — modalidade perguntas avulsas",
+    image: "/images/brand/carta-justica.png",
+    alt: "Carta de tarot A Justiça — modalidade perguntas avulsas",
   },
   {
     id: "tiragem-por-tempo",

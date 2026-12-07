@@ -1,16 +1,7 @@
 
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
-import { Phone } from "lucide-react";
 import { hero } from "@/data/content";
-import { contact } from "@/data/config";
-import { whatsappLink } from "@/lib/utils";
 import { SectionWave } from "@/components/ui/section-wave";
-
-const whatsappHref = whatsappLink(
-  contact.whatsapp,
-  "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.",
-);
 
 export const Hero = () => {
   return (
@@ -39,7 +30,7 @@ export const Hero = () => {
 
             <h1
               id="hero-heading"
-              className="font-body text-title-xl md:text-title-2xl text-white leading-[1.8] tracking-tight font-medium"
+              className="font-body text-title-xl md:text-title-2xl text-white leading-[2.2] tracking-tight font-medium"
             >
               {hero.headline}
             </h1>
@@ -51,25 +42,6 @@ export const Hero = () => {
             <p className="text-body-base text-lilac-light leading-relaxed mt-4 max-w-lg">
               {hero.subheadlineSecond}
             </p>
-
-            <div className="flex flex-col sm:flex-row gap-3 sm:gap-5 pt-4">
-              <Button
-                asChild
-                variant="gold"
-                size="sm"
-                href={whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                shimmer
-              >
-                <Phone className="mr-1 h-4 w-4 fill-current" aria-hidden="true" />
-                {hero.primaryCta}
-              </Button>
-
-              <Button variant="outline" size="sm" href="#consultas">
-                {hero.secondaryCta}
-              </Button>
-            </div>
 
             <div className="flex items-center gap-3 mt-6 text-sm text-slate-300">
               <span className="flex items-center gap-1">

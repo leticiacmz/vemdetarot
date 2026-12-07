@@ -4,11 +4,11 @@
    ========================================================================== */
 
 export const navLinks = [
-  { href: "#inicio", label: "Início" },
-  { href: "#consultas", label: "Consultas" },
-  { href: "#sobre", label: "Sobre" },
-  { href: "#depoimentos", label: "Depoimentos" },
-  { href: "#faq", label: "FAQ" },
+  { href: "#consultas", label: "CONSULTA" },
+  { href: "#sobre", label: "SOBRE" },
+  { href: "#depoimentos", label: "DEPOIMENTOS" },
+  { href: "#faq", label: "DÚVIDAS" },
+  { href: "https://www.instagram.com/vemdetarot/", label: "INSTAGRAM" },
 ] as const;
 
 export const hero = {
@@ -58,7 +58,7 @@ export const testimonials = {
 } as const;
 
 export const faq = {
-  kicker: "Perguntas frequentes",
+  kicker: "Dúvidas",
   heading: "Dúvidas comuns",
   items: [
     {

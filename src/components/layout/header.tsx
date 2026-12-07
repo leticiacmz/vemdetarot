@@ -56,18 +56,19 @@ export const Header = () => {
               height={680}
               style={{ objectFit: "contain" }}
             />
-            <span className="site-brand">
-              Vem de<br />Tarot
+            <span className="site-brand" aria-label="Vem de Tarot">
+              <span>Vem de</span>
+              <span>Tarot</span>
             </span>
           </a>
 
           {/* Desktop navigation */}
-          <div className="hidden items-center gap-8 md:flex">
+          <div className="hidden items-center gap-5 lg:gap-6 md:flex">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="font-body text-lg font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="font-body text-[13px] font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
@@ -77,20 +78,9 @@ export const Header = () => {
               href={socialLinks.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 font-body text-base font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="font-body text-[13px] font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
-              <svg
-                className="h-4 w-4"
-                aria-hidden="true"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                viewBox="0 0 24 24"
-              >
-                <rect width="20" height="20" x="2" y="2" rx="5" />
-                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01" />
-              </svg>
-              <span>Instagram</span>
+<span>Instagram</span>
             </a>
           </div>
 
@@ -104,7 +94,7 @@ export const Header = () => {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-full bg-purple-main px-3.5 py-1.25 text-xs font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="inline-flex items-center justify-center rounded-full bg-purple-main px-3 py-[3px] text-[10px] leading-tight font-body font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-purple-deep hover:shadow-md focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               WhatsApp
             </a>
@@ -143,24 +133,25 @@ export const Header = () => {
           </div>
 
           <div className="mx-auto max-w-xl px-6 pt-32 text-center">
-            <a
-              href="#inicio"
-              className="block py-4 font-body text-2xl font-semibold text-purple-deep transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
-              onClick={closeMenu}
-            >
-              Início
-            </a>
-
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="block py-4 font-body text-xl font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="block py-4 font-body text-xl font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 {link.label}
               </a>
             ))}
+            <a
+              href={socialLinks.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block py-4 font-body text-xl font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+              onClick={closeMenu}
+            >
+              INSTAGRAM
+            </a>
 
             <div className="mt-8 flex flex-col items-center gap-3">
               <span className="btn-schedule text-purple-deep">
@@ -171,7 +162,7 @@ export const Header = () => {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full bg-purple-main px-5 py-2 text-xs font-body font-semibold text-white shadow-sm transition-colors duration-200 hover:bg-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                className="inline-flex items-center justify-center rounded-full bg-purple-main px-3 py-1 text-[10px] leading-tight font-body font-semibold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-purple-deep hover:shadow-md focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
                 WhatsApp

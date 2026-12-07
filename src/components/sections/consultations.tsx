@@ -92,6 +92,22 @@ export const Consultations = () => {
                     {modality.description}
                   </p>
 
+                  {modality.id === "tiragens-fixas" && (
+                    <p className="mb-4 text-[0.875rem] leading-[1.75] text-slate-700">
+                      Confira no nosso&nbsp;
+                      <a
+                        href="https://wa.me/c/554187393433"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline text-purple-main hover:text-purple-deep transition-colors"
+                        style={{ color: "#7650A8" }}
+                      >
+                        catálogo
+                      </a>{" "}
+                      as opções de tiragens fixas disponíveis.
+                    </p>
+                  )}
+
                   {modality.options.length > 0 && (
                     <div className="mb-4">
                       <span className="mb-2 block text-xs font-body font-semibold uppercase tracking-wider text-purple-main">
