@@ -143,15 +143,6 @@ export const Header = () => {
                 {link.label}
               </a>
             ))}
-            <a
-              href={socialLinks.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block py-4 font-body text-xl font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
-              onClick={closeMenu}
-            >
-              INSTAGRAM
-            </a>
 
             <div className="mt-8 flex flex-col items-center gap-3">
               <span className="btn-schedule text-purple-deep">
@@ -174,5 +165,6 @@ export const Header = () => {
     </header>
   );
 };
+
 
 

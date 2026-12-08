@@ -32,7 +32,8 @@ export const Hero = () => {
               id="hero-heading"
               className="font-body text-title-xl md:text-title-2xl text-white leading-[2.6] tracking-tight font-medium max-w-[38ch]"
             >
-              {hero.headline}
+              E se você pudesse olhar para a sua situação por outro ângulo
+              <span className="font-serif text-title-xl md:text-title-2xl text-white leading-[2.6] tracking-tight font-medium">?</span>
             </h1>
 
             <p className="text-body-base text-lilac-light leading-relaxed max-w-lg">

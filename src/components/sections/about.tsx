@@ -86,7 +86,8 @@ export const About = () => {
               </div>
 
               <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-snug mt-4">
-                {about.heading}
+                Quem está por trás das cartas
+                <span className="font-serif text-title-xl sm:text-title-2xl text-purple-deep leading-snug">?</span>
               </h2>
             </div>
 
