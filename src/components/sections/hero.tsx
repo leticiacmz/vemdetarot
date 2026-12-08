@@ -22,18 +22,47 @@ export const Hero = () => {
           {/* Text content */}
           <div className="space-y-4 lg:space-y-5 max-w-xl lg:max-w-none">
             <div className="mb-4">
-              <div className="consultation-section-kicker hero-kicker" style={{ color: "#D7B875" }}>
-                <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#D7B875" }}>6</span>
+              <div
+                className="consultation-section-kicker hero-kicker"
+                style={{ color: "#D7B875" }}
+              >
+                <span
+                  className="consultation-section-symbol"
+                  aria-hidden="true"
+                  style={{
+                    color: "#D7B875",
+                    fontSize: "1.2rem",
+                    lineHeight: 1,
+                    width: "1.2rem",
+                    height: "1.2rem",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    flexShrink: 0,
+                  }}
+                >
+                  6
+                </span>
                 <span>{hero.kicker}</span>
               </div>
             </div>
 
             <h1
               id="hero-heading"
-              className="font-body text-title-xl md:text-title-2xl text-white leading-[2.6] tracking-tight font-medium max-w-[38ch]"
+              className="font-body text-title-xl md:text-title-2xl text-white !leading-[1.70] tracking-tight font-medium max-w-[38ch]"
             >
-              E se você pudesse olhar para a sua situação por outro ângulo
-              <span className="font-serif text-title-xl md:text-title-2xl text-white leading-[2.6] tracking-tight font-medium">?</span>
+              {hero.headline.replace(/\?$/, "")}
+              <span
+                style={{
+                  fontFamily: "Georgia, 'Times New Roman', serif",
+                  fontWeight: 400,
+                  fontSize: "1.2em",
+                  display: "inline-block",
+                  lineHeight: 1,
+                }}
+              >
+                ?
+              </span>
             </h1>
 
             <p className="text-body-base text-lilac-light leading-relaxed max-w-lg">
@@ -65,8 +94,11 @@ export const Hero = () => {
           {/* Overlapping tarot cards */}
           <div className="relative h-[320px] sm:h-[380px] lg:h-[440px] max-w-[480px] w-full mx-auto flex items-center justify-center hero-card-stage">
             <div className="absolute inset-0 rounded-full bg-violet/10 blur-[100px] pointer-events-none" />
+
             <div className="hero-fireflies" aria-hidden="true">
-              {Array.from({ length: 14 }, (_, index) => <span key={index} />)}
+              {Array.from({ length: 14 }, (_, index) => (
+                <span key={index} />
+              ))}
             </div>
 
             {/* Temperança — à esquerda, ao fundo */}
@@ -117,6 +149,7 @@ export const Hero = () => {
           </div>
         </div>
       </div>
+
       <SectionWave fill="#F5EFFE" />
     </section>
   );

@@ -53,7 +53,7 @@ export const instagramExplainer = {
 
 export const testimonials = {
   kicker: "Depoimentos",
-  heading: "O que dizem sobre as consultas",
+  heading: "O que dizem sobre as consultas?",
   cards: [],
 } as const;
 

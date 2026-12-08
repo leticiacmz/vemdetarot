@@ -5,11 +5,11 @@ import Image from "next/image";
 import { useEffect, useState, useCallback } from "react";
 import { Menu, X } from "lucide-react";
 import { navLinks } from "@/data/content";
-import { contact, socialLinks } from "@/data/config";
+import { contact } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 
 const schedulingMessage =
-  "OlÃ¡! Vi o site Vem de Tarot e gostaria de agendar uma consulta.";
+  "Oii! Vi o site Vem de Tarot e gostaria de agendar uma consulta.";
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -33,6 +33,11 @@ export const Header = () => {
     schedulingMessage,
   );
 
+  const headerLinks = [
+    { href: "#inicio", label: "INÍCIO" },
+    ...navLinks,
+  ];
+
   return (
     <header
       className={`sticky top-0 z-40 transition-all duration-300 ${
@@ -42,11 +47,11 @@ export const Header = () => {
       }`}
     >
       <div className="relative z-20">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
+        <nav className="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-3 lg:grid lg:grid-cols-[1fr_auto_1fr]">
           {/* Logo */}
           <a
             href="#inicio"
-            className="flex items-center gap-2 text-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="flex items-center gap-2 text-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2 lg:justify-self-start"
           >
             <Image
               src="/images/brand/mao-com-duas-cartas.png"
@@ -56,6 +61,7 @@ export const Header = () => {
               height={680}
               style={{ objectFit: "contain" }}
             />
+
             <span className="site-brand" aria-label="Vem de Tarot">
               <span>Vem de</span>
               <span>Tarot</span>
@@ -63,29 +69,28 @@ export const Header = () => {
           </a>
 
           {/* Desktop navigation */}
-          <div className="hidden items-center gap-5 lg:gap-6 md:flex">
-            {navLinks.map((link) => (
+          <div className="hidden items-center gap-5 lg:gap-6 md:flex lg:justify-self-center">
+            {headerLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="font-body text-[13px] font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
+                target={
+                  link.href.startsWith("https://") ? "_blank" : undefined
+                }
+                rel={
+                  link.href.startsWith("https://")
+                    ? "noopener noreferrer"
+                    : undefined
+                }
+                className="nav-link font-body text-[12px] font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
               >
                 {link.label}
               </a>
             ))}
-
-            <a
-              href={socialLinks.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-body text-[13px] font-semibold text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
-            >
-<span>Instagram</span>
-            </a>
           </div>
 
           {/* Desktop WhatsApp CTA */}
-          <div className="hidden flex-col items-center gap-1 text-center md:flex">
+          <div className="hidden self-center flex-col items-center justify-center gap-1 text-center md:flex lg:justify-self-end">
             <span className="btn-schedule text-purple-deep">
               Agende sua consulta
             </span>
@@ -133,10 +138,18 @@ export const Header = () => {
           </div>
 
           <div className="mx-auto max-w-xl px-6 pt-32 text-center">
-            {navLinks.map((link) => (
+            {headerLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
+                target={
+                  link.href.startsWith("https://") ? "_blank" : undefined
+                }
+                rel={
+                  link.href.startsWith("https://")
+                    ? "noopener noreferrer"
+                    : undefined
+                }
                 className="block py-4 font-body text-xl font-semibold uppercase text-slate-700 transition-colors hover:text-purple-main focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2"
                 onClick={closeMenu}
               >
@@ -165,6 +178,3 @@ export const Header = () => {
     </header>
   );
 };
-
-
-

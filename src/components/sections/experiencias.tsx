@@ -39,7 +39,7 @@ export const Experiencias = () => {
             <div className="text-center mb-6 sm:mb-8">
               <h2 className="consultation-section-heading font-title text-title-sm sm:text-title-base text-purple-deep leading-snug max-w-5xl mx-auto whitespace-nowrap sm:whitespace-normal">
                 Quer entender melhor como funciona uma consulta comigo
-                <span className="font-serif text-title-sm sm:text-title-base text-purple-deep leading-snug">?</span>
+                <span className="font-body text-title-sm sm:text-title-base text-purple-deep leading-snug">?</span>
               </h2>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">

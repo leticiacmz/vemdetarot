@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { testimonials } from "@/data/content";
+import { SectionWave } from "@/components/ui/section-wave";
 import {
   Carousel,
   CarouselContent,
@@ -27,14 +28,16 @@ const testimonialImages = [
 
 export const Testimonials = () => {
   return (
-    <section id="depoimentos" className="py-12 sm:py-16 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-12 sm:mb-16 max-w-xl mx-auto">
-          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-lilac-light text-purple-main text-xs font-body font-medium border border-lavender/50">
-            {testimonials.kicker}
-          </span>
-          <h2 className="font-title text-title-2xl sm:text-title-3xl text-purple-deep leading-tight mt-4">
+    <section id="depoimentos" className="relative py-12 sm:py-16 bg-white">
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="text-center mb-9 sm:mb-11">
+          <div className="consultation-section-kicker" style={{ color: "#7650A8" }}>
+            <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
+            <span>{testimonials.kicker}</span>
+          </div>
+          <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-tight mt-4">
             {testimonials.heading}
+            <span className="font-body text-title-xl sm:text-title-2xl text-purple-deep leading-tight">?</span>
           </h2>
         </div>
 
@@ -56,13 +59,15 @@ export const Testimonials = () => {
                 key={src}
                 className="basis-full sm:basis-1/2 lg:basis-1/2"
               >
-                <div className="relative h-[300px] sm:h-[340px] lg:h-[380px]">
+                <div className="relative h-[250px] sm:h-[285px] lg:h-[320px]">
                   <Image
                     src={src}
                     alt={`Depoimento ${String(index + 1).padStart(2, "0")}`}
                     fill
                     sizes="(max-width: 639px) 100vw, 50vw"
-                    className="object-contain"
+                    className="object-contain cursor-zoom-in"
+                    data-lightbox-src={src}
+                    data-lightbox-alt={`Depoimento ${String(index + 1).padStart(2, "0")}`}
                   />
                 </div>
               </CarouselItem>
@@ -75,6 +80,7 @@ export const Testimonials = () => {
           </div>
         </Carousel>
       </div>
+      <SectionWave fill="#F1E8FC" />
     </section>
   );
 };
