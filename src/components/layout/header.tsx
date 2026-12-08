@@ -1,4 +1,4 @@
-
+﻿
 "use client";
 
 import Image from "next/image";
@@ -9,7 +9,7 @@ import { contact, socialLinks } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 
 const schedulingMessage =
-  "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta.";
+  "OlÃ¡! Vi o site Vem de Tarot e gostaria de agendar uma consulta.";
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -174,3 +174,4 @@ export const Header = () => {
     </header>
   );
 };
+

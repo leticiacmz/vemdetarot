@@ -58,7 +58,7 @@ export const testimonials = {
 } as const;
 
 export const faq = {
-  kicker: "Dúvidas",
+  kicker: "Perguntas frequentes",
   heading: "Dúvidas comuns",
   items: [
     {
