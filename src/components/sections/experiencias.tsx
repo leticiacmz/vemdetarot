@@ -37,7 +37,7 @@ export const Experiencias = () => {
 
           <div className="relative z-10 p-6 sm:p-9 text-center">
             <div className="text-center mb-6 sm:mb-8">
-              <h2 className="consultation-section-heading font-title text-title-base sm:text-title-lg text-purple-deep leading-snug max-w-4xl mx-auto">
+              <h2 className="consultation-section-heading font-title text-title-sm sm:text-title-base text-purple-deep leading-snug max-w-5xl mx-auto whitespace-nowrap sm:whitespace-normal">
                 {instagramExplainer.title}
               </h2>
             </div>
