@@ -90,7 +90,7 @@ export const Header = () => {
           </div>
 
           {/* Desktop WhatsApp CTA */}
-          <div className="hidden self-center flex-col items-center justify-center gap-1 text-center md:flex lg:justify-self-end">
+          <div className="hidden self-center flex-col items-center justify-center gap-2 text-center md:flex lg:justify-self-end">
             <span className="btn-schedule text-purple-deep">
               Agende sua consulta
             </span>

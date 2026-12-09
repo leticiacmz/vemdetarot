@@ -23,8 +23,8 @@ export const Consultations = () => {
       />
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-9 sm:mb-11">
-          <div className="consultation-section-kicker">
-            <span className="consultation-section-symbol" aria-hidden="true">6</span>
+          <div className="section-kicker">
+            <span className="section-symbol section-symbol-glow" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
             <span>{consultationsSection.kicker}</span>
           </div>
 
@@ -76,19 +76,19 @@ export const Consultations = () => {
 
                 <div className="relative z-10 flex min-w-0 flex-col justify-center py-1 sm:py-2">
                   <header className="consultation-card-header relative mb-3 sm:mb-4">
-					  <div className="consultation-card-tagline relative flex items-center justify-between text-sm font-body font-semibold text-purple-main sm:text-[0.95rem]">
-						<span>{modality.tagline}</span>
-						<span className="consultation-card-symbol ml-4 shrink-0" aria-hidden="true">
-						  5
-						</span>
-					  </div>
+                    <div className="consultation-card-tagline relative flex items-center justify-between text-sm font-body font-semibold text-purple-main sm:text-[0.95rem]">
+                      <span>{modality.tagline}</span>
+                      <span className="consultation-card-symbol ml-4 shrink-0" aria-hidden="true">
+                        5
+                      </span>
+                    </div>
 
-					  <h3 className="mt-2.5 text-left font-title text-title-base leading-[1.25] text-purple-deep sm:text-title-lg">
-						{modality.name}
-					  </h3>
-					</header>
+                    <h3 className="mt-4 text-left font-title text-title-base leading-[1.25] text-purple-deep sm:text-title-lg">
+                      {modality.name}
+                    </h3>
+                  </header>
 
-                  <p className="consultation-description mb-4 text-[0.875rem] leading-[1.75] text-slate-700 sm:text-[0.9rem]">
+                  <p className="consultation-description mt-2 mb-4 text-[0.875rem] leading-[1.75] text-slate-700 sm:text-[0.9rem]">
                     {modality.description}
                   </p>
 

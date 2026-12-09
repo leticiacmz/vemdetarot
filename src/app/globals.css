@@ -837,13 +837,13 @@ nav a.nav-link {
 
 @keyframes section-symbol-glow {
   0%, 100% {
-    opacity: 0.88;
-    text-shadow: 0 0 2px currentColor, 0 0 6px currentColor;
+    opacity: 0.95;
+    text-shadow: 0 0 1px rgba(215, 184, 117, 0.3), 0 0 3px rgba(215, 184, 117, 0.15);
   }
 
   50% {
-    opacity: 0.97;
-    text-shadow: 0 0 4px currentColor, 0 0 10px currentColor;
+    opacity: 0.99;
+    text-shadow: 0 0 2px rgba(215, 184, 117, 0.45), 0 0 5px rgba(215, 184, 117, 0.22);
   }
 }
 
@@ -861,7 +861,7 @@ nav a.nav-link {
 
 /* Brilho suave ao redor do caractere + pulsação muito discreta. */
 .section-symbol-glow {
-  text-shadow: 0 0 2px currentColor, 0 0 6px currentColor;
+  text-shadow: 0 0 1px rgba(215, 184, 117, 0.3), 0 0 3px rgba(215, 184, 117, 0.15);
   animation: section-symbol-glow 2.8s ease-in-out infinite;
 }
 

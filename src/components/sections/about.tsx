@@ -80,14 +80,26 @@ export const About = () => {
           {/* Conteúdo textual */}
           <div className="min-w-0 w-full space-y-4 lg:py-3 lg:pr-5 lg:pl-1">
             <div className="text-center mb-9 sm:mb-11">
-              <div className="consultation-section-kicker" style={{ color: "#7650A8" }}>
-                <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
+              <div className="section-kicker" style={{ color: "#7650A8" }}>
+                <span className="section-symbol section-symbol-glow" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
                 <span>{about.kicker}</span>
               </div>
 
               <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-snug mt-4">
                 Quem está por trás das cartas
-                <span className="font-body text-title-xl sm:text-title-2xl text-purple-deep leading-snug">?</span>
+                <span
+                  className="text-purple-deep"
+                  style={{
+                    fontFamily: "Georgia, 'Times New Roman', serif",
+                    fontWeight: 400,
+                    fontSize: "1.2em",
+                    lineHeight: 1,
+                    display: "inline-block",
+                    verticalAlign: "-0.04em",
+                  }}
+                >
+                  ?
+                </span>
               </h2>
             </div>
 
