@@ -3,10 +3,6 @@ import { Phone, Mail } from "lucide-react";
 import { contact, socialLinks } from "@/data/config";
 import { whatsappLink } from "@/lib/utils";
 
-const footerCopy = {
-  copyright: "Vem de Tarot. Todos os direitos reservados.",
-};
-
 export const Footer = () => {
   const whatsappHref = whatsappLink(
     contact.whatsapp,
@@ -14,7 +10,7 @@ export const Footer = () => {
   );
 
   return (
-    <footer className="bg-purple-deep text-white border-t border-purple-dark">
+    <footer className="bg-purple-deep text-white">
       <div className="max-w-7xl mx-auto px-6 py-8 sm:py-12">
         <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-center md:gap-10">
           {/* Brand */}
@@ -28,8 +24,9 @@ export const Footer = () => {
                 height={680}
                 style={{ objectFit: "contain" }}
               />
-              <span className="site-brand">
-                Vem de<br />Tarot
+              <span className="site-brand" aria-label="Vem de Tarot">
+                <span>Vem de</span>
+                <span>Tarot</span>
               </span>
             </div>
             <p className="text-lavender text-xs leading-relaxed max-w-xs text-center">
@@ -85,8 +82,8 @@ export const Footer = () => {
           </a>
         </div>
 
-        <div className="mt-8 pt-6 border-t border-purple-dark/50 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-lilac-light/60">
-          <p>{footerCopy.copyright}</p>
+        <div className="mt-8 pt-6 border-t border-purple-dark/50 text-center text-xs text-lilac-light/70">
+          <p>© {new Date().getFullYear()} Vem de Tarot. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>
