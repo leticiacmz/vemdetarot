@@ -649,13 +649,13 @@ nav a.nav-link {
 
 @keyframes magic-wand-cursor {
   0%, 33.233333333333%, 100% {
-    cursor: url(/cursors/magic-wand/magic-wand-1.png) 15 15, auto;
+    cursor: url(/vemdetarot/cursors/magic-wand/magic-wand-1.png) 15 15, auto;
   }
   33.333333333333%, 66.566666666667% {
-    cursor: url(/cursors/magic-wand/magic-wand-2.png) 15 15, auto;
+    cursor: url(/vemdetarot/cursors/magic-wand/magic-wand-2.png) 15 15, auto;
   }
   66.666666666667%, 99.9% {
-    cursor: url(/cursors/magic-wand/magic-wand-3.png) 15 15, auto;
+    cursor: url(/vemdetarot/cursors/magic-wand/magic-wand-3.png) 15 15, auto;
   }
 }
 

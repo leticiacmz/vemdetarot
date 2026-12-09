@@ -8,7 +8,7 @@
 /* La Obrige — títulos */
 @font-face {
   font-family: "La Obrige";
-  src: url("/fonts/LaObrige.otf") format("opentype");
+  src: url("/vemdetarot/fonts/LaObrige.otf") format("opentype");
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -17,7 +17,7 @@
 /* Montserrat — Regular 400 Italic */
 @font-face {
   font-family: "Montserrat";
-  src: url("/fonts/Montserrat-RegularItalic.ttf") format("truetype");
+  src: url("/vemdetarot/fonts/Montserrat-RegularItalic.ttf") format("truetype");
   font-style: italic;
   font-weight: 400;
   font-display: swap;

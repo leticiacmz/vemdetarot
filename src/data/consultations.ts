@@ -33,7 +33,7 @@ export const consultations: ConsultationModality[] = [
     highlight: "Ideal para quem busca respostas mais direcionadas.",
     whatsappMessage:
       "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de perguntas avulsas (1, 2 ou 3 perguntas).",
-    image: "/images/brand/carta-justica.png",
+    image: "/vemdetarot/images/brand/carta-justica.png",
     alt: "Carta de tarot A Justiça — modalidade perguntas avulsas",
   },
   {
@@ -49,7 +49,7 @@ export const consultations: ConsultationModality[] = [
     ],
     whatsappMessage:
       "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre a modalidade de tiragem por tempo (30, 40 ou 60 minutos).",
-    image: "/images/brand/carta-forca.png",
+    image: "/vemdetarot/images/brand/carta-forca.png",
     alt: "Carta de tarot A Força — modalidade tiragem por tempo",
   },
   {
@@ -63,7 +63,7 @@ export const consultations: ConsultationModality[] = [
       "Uma opção para quem se identifica com a proposta de alguma tiragem disponível.",
     whatsappMessage:
       "Olá! Vi o site Vem de Tarot e gostaria de saber mais sobre as tiragens fixas disponíveis.",
-    image: "/images/brand/carta-diabo.png",
+    image: "/vemdetarot/images/brand/carta-diabo.png",
     alt: "Carta de tarot O Diabo — modalidade tiragens fixas",
   },
 ] as const;

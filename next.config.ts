@@ -1,8 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* Static export for Cloudflare Pages */
+  /* Static export for GitHub Pages */
   output: "export",
+  basePath: "/vemdetarot",
 
   /* Disable image optimization for static export compatibility */
   images: {

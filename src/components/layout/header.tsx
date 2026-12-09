@@ -54,7 +54,7 @@ export const Header = () => {
             className="flex items-center gap-2 text-purple-deep focus-visible:outline-purple-main focus-visible:outline-2 focus-visible:outline-offset-2 lg:justify-self-start"
           >
             <Image
-              src="/images/brand/mao-com-duas-cartas.png"
+              src="/vemdetarot/images/brand/mao-com-duas-cartas.png"
               alt="Logo Vem de Tarot"
               className="h-9 w-9 object-contain"
               width={544}

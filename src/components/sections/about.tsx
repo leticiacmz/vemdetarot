@@ -32,20 +32,20 @@ export const About = () => {
             {/* Fotografia principal */}
             <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[2rem] shadow-mystic">
               <Image
-                src="/images/brand/rosana-tarologa.jpg"
+                src="/vemdetarot/images/brand/rosana-tarologa.jpg"
                 alt={about.imageAlt}
                 fill
                 priority
                 sizes="(max-width: 1023px) 90vw, 390px"
                 className="object-cover object-center illustration-hover"
-                data-lightbox-src="/images/brand/rosana-tarologa.jpg"
+                data-lightbox-src="/vemdetarot/images/brand/rosana-tarologa.jpg"
                 data-lightbox-alt={about.imageAlt}
               />
             </div>
 
             {/* Ramo superior direito */}
             <Image
-              src="/images/brand/ramo-direito.png"
+              src="/vemdetarot/images/brand/ramo-direito.png"
               alt=""
               aria-hidden="true"
               width={108}
@@ -56,7 +56,7 @@ export const About = () => {
 
             {/* Ramo inferior esquerdo */}
             <Image
-              src="/images/brand/ramo-esquerdo.png"
+              src="/vemdetarot/images/brand/ramo-esquerdo.png"
               alt=""
               aria-hidden="true"
               width={107}
@@ -67,7 +67,7 @@ export const About = () => {
 
             {/* Estrelas e símbolos */}
             <Image
-              src="/images/brand/estrelas-simbolos.png"
+              src="/vemdetarot/images/brand/estrelas-simbolos.png"
               alt=""
               aria-hidden="true"
               width={70}

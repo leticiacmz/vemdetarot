@@ -12,18 +12,18 @@ import {
 } from "@/components/ui/carousel";
 
 const testimonialImages = [
-  "/images/testimonials/01.jpeg",
-  "/images/testimonials/02.jpeg",
-  "/images/testimonials/03.jpeg",
-  "/images/testimonials/04.jpeg",
-  "/images/testimonials/05.jpeg",
-  "/images/testimonials/06.jpeg",
-  "/images/testimonials/07.jpeg",
-  "/images/testimonials/08.jpeg",
-  "/images/testimonials/09.jpeg",
-  "/images/testimonials/10.jpeg",
-  "/images/testimonials/11.jpeg",
-  "/images/testimonials/12.jpeg",
+  "/vemdetarot/images/testimonials/01.jpeg",
+  "/vemdetarot/images/testimonials/02.jpeg",
+  "/vemdetarot/images/testimonials/03.jpeg",
+  "/vemdetarot/images/testimonials/04.jpeg",
+  "/vemdetarot/images/testimonials/05.jpeg",
+  "/vemdetarot/images/testimonials/06.jpeg",
+  "/vemdetarot/images/testimonials/07.jpeg",
+  "/vemdetarot/images/testimonials/08.jpeg",
+  "/vemdetarot/images/testimonials/09.jpeg",
+  "/vemdetarot/images/testimonials/10.jpeg",
+  "/vemdetarot/images/testimonials/11.jpeg",
+  "/vemdetarot/images/testimonials/12.jpeg",
 ];
 
 export const Testimonials = () => {

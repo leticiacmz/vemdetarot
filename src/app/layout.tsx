@@ -16,12 +16,12 @@ export const metadata: Metadata = {
     {
       rel: "icon",
       type: "image/x-icon",
-      url: "/favicon.ico",
+      url: "/vemdetarot/favicon.ico",
     },
     {
       rel: "icon",
       type: "image/png",
-      url: "/favicon.png",
+      url: "/vemdetarot/favicon.png",
       sizes: "32x32",
     },
   ],

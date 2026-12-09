@@ -69,7 +69,7 @@ function ImageBrandElements() {
   return (
     <>
       <Image
-        src="/images/brand/mao-com-duas-cartas.png"
+        src="/vemdetarot/images/brand/mao-com-duas-cartas.png"
         alt="Elemento decorativo mão com cartas"
         className="pointer-events-none absolute top-6 left-4 sm:left-8 w-28 h-40 sm:w-36 sm:h-48 z-0 opacity-[0.09] blur-[0.4px] mix-blend-screen hand-sway"
         width={544}
@@ -77,7 +77,7 @@ function ImageBrandElements() {
         style={{ objectFit: "contain", transformOrigin: "center bottom" }}
       />
       <Image
-        src="/images/brand/carta-justica.png"
+        src="/vemdetarot/images/brand/carta-justica.png"
         alt="Elemento decorativo carta A Justiça"
         className="pointer-events-none absolute bottom-4 right-4 sm:right-8 w-24 h-36 sm:w-32 sm:h-44 z-0 opacity-[0.08] blur-[0.5px] mix-blend-screen"
         width={425}

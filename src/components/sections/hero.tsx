@@ -85,7 +85,7 @@ export const Hero = () => {
             {/* Temperança — à esquerda, ao fundo */}
             <div className="hero-card-float hero-card-float-left absolute left-[3%] sm:left-[8%] top-[20%] z-[1] w-[32%] max-w-[180px]">
               <Image
-                src="/images/brand/carta-temperanca.png"
+                src="/vemdetarot/images/brand/carta-temperanca.png"
                 alt="Carta de tarot A Temperança"
                 width={220}
                 height={350}
@@ -97,7 +97,7 @@ export const Hero = () => {
             {/* A Torre — à direita, ao fundo */}
             <div className="hero-card-float hero-card-float-right absolute right-[3%] sm:right-[8%] top-[14%] z-[1] w-[38%] max-w-[230px]">
               <Image
-                src="/images/brand/carta-torre.png"
+                src="/vemdetarot/images/brand/carta-torre.png"
                 alt="Carta de tarot A Torre"
                 width={300}
                 height={478}
@@ -109,7 +109,7 @@ export const Hero = () => {
             {/* A Estrela — centralizada em primeiro plano */}
             <div className="hero-card-float hero-card-float-center relative z-10 w-[46%] max-w-[290px]">
               <Image
-                src="/images/brand/carta-estrela.png"
+                src="/vemdetarot/images/brand/carta-estrela.png"
                 alt="Carta de tarot A Estrela"
                 width={375}
                 height={596}
@@ -121,7 +121,7 @@ export const Hero = () => {
 
             {/* Decorative sun */}
             <Image
-              src="/images/brand/sol.png"
+              src="/vemdetarot/images/brand/sol.png"
               alt="Elemento solar"
               width={256}
               height={256}

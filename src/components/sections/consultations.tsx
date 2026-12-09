@@ -14,7 +14,7 @@ export const Consultations = () => {
       className="consultations-section relative isolate bg-[#F5EFFE] pt-10 pb-14 sm:pt-14 sm:pb-20"
     >
       <Image
-        src="/images/brand/ramo-direito.png"
+        src="/vemdetarot/images/brand/ramo-direito.png"
         alt=""
         aria-hidden="true"
         width={108}
@@ -47,7 +47,7 @@ export const Consultations = () => {
                 className="consultation-card consultation-card-layout relative isolate grid grid-cols-1 sm:grid-cols-[190px_minmax(0,1fr)] items-stretch gap-3 sm:gap-6 rounded-2xl border border-lilac-light/70 bg-white/95 p-4 sm:p-6"
               >
                 <Image
-                  src="/images/brand/estrelas-simbolos.png"
+                  src="/vemdetarot/images/brand/estrelas-simbolos.png"
                   alt=""
                   aria-hidden="true"
                   width={80}
@@ -55,7 +55,7 @@ export const Consultations = () => {
                   className={`consultation-card-stars pointer-events-none absolute z-0 w-10 sm:w-12 ${index % 2 === 0 ? "right-3 top-5" : "left-3 bottom-5"}`}
                 />
                 <Image
-                  src="/images/brand/ramo-esquerdo.png"
+                  src="/vemdetarot/images/brand/ramo-esquerdo.png"
                   alt=""
                   aria-hidden="true"
                   width={108}

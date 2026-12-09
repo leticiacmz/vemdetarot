@@ -13,13 +13,13 @@ export const Experiencias = () => {
     >
       <div aria-hidden="true" className="pointer-events-none absolute -left-12 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-violet/15 blur-[85px]" />
       <div aria-hidden="true" className="pointer-events-none absolute -right-10 bottom-0 h-72 w-72 rounded-full bg-gold-soft/10 blur-[90px]" />
-      <Image src="/images/brand/ramo-direito.png" alt="" width={108} height={137} className="pointer-events-none absolute -left-2 bottom-2 z-0 w-28 opacity-[0.13] sm:left-8 sm:w-36" />
-      <Image src="/images/brand/sol.png" alt="" width={256} height={256} className="pointer-events-none absolute -right-5 top-0 z-0 w-24 opacity-[0.12] sm:right-8 sm:w-32" />
+      <Image src="/vemdetarot/images/brand/ramo-direito.png" alt="" width={108} height={137} className="pointer-events-none absolute -left-2 bottom-2 z-0 w-28 opacity-[0.13] sm:left-8 sm:w-36" />
+      <Image src="/vemdetarot/images/brand/sol.png" alt="" width={256} height={256} className="pointer-events-none absolute -right-5 top-0 z-0 w-24 opacity-[0.12] sm:right-8 sm:w-32" />
       <div className="max-w-3xl mx-auto px-6 relative z-10">
         <div className="relative rounded-2xl overflow-hidden shadow-[0_18px_48px_-24px_rgba(36,17,61,0.28)] bg-gradient-to-br from-white via-[#F9F4FF] to-[#E9DDFB]">
           {/* Decorative element */}
           <Image
-            src="/images/brand/carta-temperanca.png"
+            src="/vemdetarot/images/brand/carta-temperanca.png"
             alt="Elemento decorativo carta Temperança"
             className="pointer-events-none absolute -right-2 -top-5 w-24 h-36 opacity-[0.13] blur-[0.3px]"
             width={425}
@@ -27,7 +27,7 @@ export const Experiencias = () => {
             style={{ objectFit: "contain" }}
           />
           <Image
-            src="/images/brand/sol.png"
+            src="/vemdetarot/images/brand/sol.png"
             alt="Elemento solar decorativo"
             className="pointer-events-none absolute -left-3 -bottom-3 w-16 h-16 opacity-[0.22]"
             width={256}
