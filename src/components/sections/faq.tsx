@@ -9,14 +9,14 @@ export const FAQ = () => {
   return (
     <section id="faq" className="relative py-12 pb-10 sm:py-14 sm:pb-12 bg-bg-light">
       <Image
-        src="/images/brand/ramo-esquerdo.png"
+        src="/vemdetarot/images/brand/ramo-esquerdo.png"
         alt="Ramo ornamental"
         width={107}
         height={137}
         className="pointer-events-none absolute left-1 top-10 z-0 w-16 opacity-20 sm:left-8 sm:w-20"
       />
       <Image
-        src="/images/brand/sol.png"
+        src="/vemdetarot/images/brand/sol.png"
         alt="Sol decorativo"
         width={256}
         height={256}
@@ -24,8 +24,8 @@ export const FAQ = () => {
       />
       <div className="max-w-3xl mx-auto px-6 relative z-10">
         <div className="text-center mb-9 sm:mb-11">
-          <div className="consultation-section-kicker" style={{ color: "#7650A8" }}>
-            <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
+          <div className="section-kicker" style={{ color: "#7650A8" }}>
+            <span className="section-symbol section-symbol-glow" aria-hidden="true" style={{ color: "#9A72D0" }}>6</span>
             <span>{faq.kicker}</span>
           </div>
         </div>
