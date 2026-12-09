@@ -12,10 +12,10 @@ const whatsappHref = whatsappLink(
   "Olá! Vi o site Vem de Tarot e gostaria de agendar uma consulta pelo WhatsApp.",
 );
 
-export const CTA = () => {
+export const Contact = () => {
   return (
-    <section className="cta-section relative isolate overflow-hidden py-12 sm:py-14">
-{/* Decorative gradient background */}
+    <section className="contact-section relative isolate overflow-hidden py-12 sm:py-14">
+      {/* Decorative gradient background */}
       <div className="absolute inset-0 -z-10 pointer-events-none">
         <div className="absolute inset-0 bg-[#24113D]" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,rgba(137,85,216,0.16)_0%,rgba(215,184,117,0.05)_34%,transparent_58%)]" />
@@ -27,8 +27,7 @@ export const CTA = () => {
 
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         <div className="text-center mb-9 sm:mb-11">
-          <div className="consultation-section-kicker" style={{ color: "#D7B875" }}>
-            <span className="consultation-section-symbol" aria-hidden="true" style={{ color: "#D7B875" }}>6</span>
+          <div className="section-kicker" style={{ color: "#D7B875" }}>
             <span>{cta.kicker}</span>
           </div>
           <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-white leading-tight mt-4">

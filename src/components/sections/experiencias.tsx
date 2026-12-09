@@ -9,7 +9,7 @@ export const Experiencias = () => {
   return (
     <section
       id="experiencias"
-      className="instagram-explainer-section relative isolate overflow-hidden py-10 pb-14 sm:py-14 sm:pb-16 bg-[#F1E8FC]"
+      className="experiencias-section relative isolate overflow-hidden py-10 pb-14 sm:py-14 sm:pb-16 bg-[#F1E8FC]"
     >
       <div aria-hidden="true" className="pointer-events-none absolute -left-12 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-violet/15 blur-[85px]" />
       <div aria-hidden="true" className="pointer-events-none absolute -right-10 bottom-0 h-72 w-72 rounded-full bg-gold-soft/10 blur-[90px]" />

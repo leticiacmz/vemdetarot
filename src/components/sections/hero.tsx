@@ -22,27 +22,7 @@ export const Hero = () => {
           {/* Text content */}
           <div className="space-y-4 lg:space-y-5 max-w-xl lg:max-w-none">
             <div className="mb-4">
-              <div
-                className="consultation-section-kicker hero-kicker"
-                style={{ color: "#D7B875" }}
-              >
-                <span
-                  className="consultation-section-symbol"
-                  aria-hidden="true"
-                  style={{
-                    color: "#D7B875",
-                    fontSize: "1.2rem",
-                    lineHeight: 1,
-                    width: "1.2rem",
-                    height: "1.2rem",
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    flexShrink: 0,
-                  }}
-                >
-                  6
-                </span>
+              <div className="section-kicker" style={{ color: "#D7B875" }}>
                 <span>{hero.kicker}</span>
               </div>
             </div>
@@ -57,8 +37,9 @@ export const Hero = () => {
                   fontFamily: "Georgia, 'Times New Roman', serif",
                   fontWeight: 400,
                   fontSize: "1.2em",
-                  display: "inline-block",
                   lineHeight: 1,
+                  display: "inline-block",
+                  verticalAlign: "-0.04em",
                 }}
               >
                 ?

@@ -5,7 +5,7 @@ import { HowItWorks } from "@/components/sections/how-it-works";
 import { Experiencias } from "@/components/sections/experiencias";
 import { Testimonials } from "@/components/sections/testimonials";
 import { FAQ } from "@/components/sections/faq";
-import { CTA } from "@/components/sections/cta";
+import { Contact } from "@/components/sections/contact";
 
 export default function Home() {
   return (
@@ -17,7 +17,7 @@ export default function Home() {
       <Testimonials />
       <Experiencias />
       <FAQ />
-      <CTA />
+      <Contact />
     </>
   );
 }
