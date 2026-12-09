@@ -17,7 +17,7 @@ export const Footer = () => {
           <div className="flex flex-col items-center space-y-3">
             <div className="flex items-center gap-2">
               <Image
-                src="/images/brand/mao-com-duas-cartas.png"
+                src="/vemdetarot/images/brand/mao-com-duas-cartas.png"
                 alt="Logo Vem de Tarot"
                 className="w-10 h-10 object-contain"
                 width={544}
