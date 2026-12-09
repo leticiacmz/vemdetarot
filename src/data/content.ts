@@ -4,7 +4,7 @@
    ========================================================================== */
 
 export const navLinks = [
-  { href: "#consultas", label: "CONSULTA" },
+  { href: "#consultas", label: "CONSULTAS" },
   { href: "#sobre", label: "SOBRE" },
   { href: "#depoimentos", label: "DEPOIMENTOS" },
   { href: "#faq", label: "DÚVIDAS" },
@@ -53,7 +53,7 @@ export const instagramExplainer = {
 
 export const testimonials = {
   kicker: "Depoimentos",
-  heading: "O que dizem sobre as consultas?",
+  heading: "O que dizem sobre as consultas",
   cards: [],
 } as const;
 

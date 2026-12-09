@@ -37,19 +37,6 @@ export const Testimonials = () => {
           </div>
           <h2 className="consultation-section-heading font-title text-title-xl sm:text-title-2xl text-purple-deep leading-tight mt-4">
             {testimonials.heading}
-            <span
-              className="text-purple-deep"
-              style={{
-                fontFamily: "Georgia, 'Times New Roman', serif",
-                fontWeight: 400,
-                fontSize: "1.2em",
-                lineHeight: 1,
-                display: "inline-block",
-                verticalAlign: "-0.04em",
-              }}
-            >
-              ?
-            </span>
           </h2>
         </div>
 
